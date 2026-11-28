@@ -1,0 +1,86 @@
+{
+ "titulo": "SAC ou Price: R$ 284 mil de diferença",
+ "tipo": "carrossel",
+ "legenda": "A mesma dívida pode custar R$ 284 mil a mais só pela tabela que você escolhe.\nNo financiamento, SAC e Price são as duas formas mais comuns de pagar o banco. Na SAC, a parcela começa maior e cai todo mês. Na Price, ela é fixa, mas você paga mais juros no total. Fizemos a conta com R$ 400 mil em 30 anos, a 11% ao ano (exemplo, sem TR, seguros e taxas).\n\nVocê escolheria a parcela menor agora ou os juros menores no total? Salve para consultar depois e mande para quem está procurando imóvel.\n\nSAC vs Price: on a R$ 400,000 loan over 30 years at 11% a year, SAC saves about R$ 284,000 in interest.\n\nFonte: Serasa, guia SAC e Price, atualizado em 11/11. Cálculo próprio do Imobiliário Brasil, 28/11.\nFotos: Tofan Teodor, Jack Baxter, David Kuvaev / Unsplash. Imagens ilustrativas.\n\n#imobiliariobrasil #financiamentoimobiliario #tabelasac #tabelaprice #comprarimovel",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1787504390569-e8cdc484641a?ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8N3x8YXBhcnRtZW50JTIwYmFsY29ueSUyMHZpZXd8ZW58MXwxfHx8MTc5NTkwMjUyNHww&ixlib=rb-4.1.0",
+   "rotulo": "Guia",
+   "titulo": "SAC ou Price:<br>R$ 284 mil de diferença",
+   "marca": false
+  },
+  {
+   "t": "numero",
+   "rotulo": "Guia",
+   "n": "R$ 284 mil",
+   "titulo": "a menos de juros<br>pela tabela SAC",
+   "texto": "Financiamento de R$ 400 mil em 30 anos, a 11% ao ano. Na SAC, os juros somam R$ 631 mil. Na Price, R$ 915 mil. Mesma dívida, mesmo prazo."
+  },
+  {
+   "t": "lista",
+   "rotulo": "Guia",
+   "titulo": "Como cada tabela funciona",
+   "itens": [
+    [
+     "SAC.",
+     "Você abate o mesmo valor da dívida todo mês. A parcela começa alta e cai até o fim."
+    ],
+    [
+     "Price.",
+     "A parcela é igual do primeiro ao último mês. No começo, quase tudo é juro."
+    ],
+    [
+     "Por que a SAC custa menos.",
+     "A dívida diminui mais rápido, então os juros incidem sobre um saldo menor."
+    ]
+   ]
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1755288268839-4c24e1afb620?ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8OXx8bW9kZXJuJTIwaG91c2UlMjBrZXlzfGVufDF8MXx8fDE3OTU5MDI1MjN8MA&ixlib=rb-4.1.0",
+   "credito": "Foto: Jack Baxter / Unsplash",
+   "legenda": "A tabela muda o preço final da chave."
+  },
+  {
+   "t": "lista",
+   "rotulo": "No exemplo",
+   "titulo": "As parcelas, lado a lado",
+   "itens": [
+    [
+     "SAC, 1ª parcela.",
+     "R$ 4.605, caindo todo mês até cerca de R$ 1.121."
+    ],
+    [
+     "Price, todas.",
+     "R$ 3.653, fixas por 30 anos."
+    ],
+    [
+     "A virada.",
+     "No mês 100, pouco mais de 8 anos, a SAC fica mais barata que a Price."
+    ]
+   ]
+  },
+  {
+   "t": "numero",
+   "rotulo": "Para mandar a alguém",
+   "n": "R$ 952",
+   "titulo": "a mais no começo<br>com a SAC",
+   "texto": "É a diferença da primeira parcela. A Price ajuda quem precisa caber na renda hoje. A SAC compensa para quem aguenta o início mais pesado."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1702830499141-a0634d87d6af?ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8YXBhcnRtZW50JTIwYmFsY29ueSUyMHZpZXd8ZW58MXwxfHx8MTc5NTkwMjUyNHww&ixlib=rb-4.1.0",
+   "credito": "Foto: David Kuvaev / Unsplash",
+   "legenda": "Exemplo sem TR, seguros e taxas. Simule com o seu banco."
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "0SWIj3RA6sc",
+  "ft23P-yiS_g",
+  "jm0xDXPJURc"
+ ]
+}
