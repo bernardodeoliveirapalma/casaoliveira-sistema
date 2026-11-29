@@ -1,0 +1,77 @@
+{
+ "titulo": "Seu imóvel na planta vai ter nota fiscal",
+ "tipo": "carrossel",
+ "legenda": "Comprar imóvel de incorporadora vai ganhar uma nota fiscal própria.\nA nova nota eletrônica de venda de imóveis passa a ser obrigatória em 1º de março de 2027, pelo calendário da Receita Federal e do Comitê Gestor do IBS. É parte da reforma tributária. Incorporadoras e o Secovi-SP pedem para adiar a reforma no setor até 2028. O Ministério da Fazenda diz que mantém o calendário aprovado.\n\nVocê já comprou ou pensa em comprar na planta? Salve para consultar depois e mande para quem está procurando imóvel.\n\nFrom March 1, 2027, developers selling property in Brazil must issue a new electronic invoice under the tax reform.\n\nFonte: Ato Conjunto RFB/CGIBS nº 7/2026, 13/11. Agência CBIC, 12/11. Estadão, via Brasil 247, 28/11.\nFotos: Vadim Art, Marina Zvada, Tolu Olubode / Unsplash. Imagens ilustrativas.\n\n#imobiliariobrasil #mercadoimobiliario #reformatributaria #imovelnaplanta #comprarimovel",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1614213671535-a82e778bc06a?ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8N3x8bW9kZXJuJTIwcmVzaWRlbnRpYWwlMjBidWlsZGluZyUyMGNvbnN0cnVjdGlvbnxlbnwxfDF8fHwxNzk1OTUzMDAzfDA&ixlib=rb-4.1.0",
+   "rotulo": "Notícia",
+   "titulo": "Seu imóvel na planta<br>vai ter nota fiscal",
+   "marca": false
+  },
+  {
+   "t": "numero",
+   "rotulo": "Notícia",
+   "n": "1º/3/2027",
+   "titulo": "começa a nota fiscal<br>da venda de imóveis",
+   "texto": "A Receita Federal e o Comitê Gestor do IBS adiaram para essa data a nova nota eletrônica de venda de imóveis. Ela vale para incorporadoras e empresas que vendem imóveis."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1762146828422-50a8bd416d3c?ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Mnx8YXJjaGl0ZWN0dXJlJTIwYmx1ZXByaW50JTIwZGVza3xlbnwxfDF8fHwxNzk1OTUzMDAzfDA&ixlib=rb-4.1.0",
+   "credito": "Foto: Marina Zvada / Unsplash",
+   "legenda": "Venda feita por empresa terá nota fiscal eletrônica."
+  },
+  {
+   "t": "texto",
+   "rotulo": "Por que importa",
+   "titulo": "O setor pede mais tempo",
+   "texto": "Numa compra em 60 parcelas, a empresa pode ter de emitir nota e calcular imposto todo mês, diz o Secovi-SP. Incorporadoras pedem adiar a reforma no setor para 2028. A Fazenda diz que mantém o calendário."
+  },
+  {
+   "t": "lista",
+   "rotulo": "Calendário",
+   "titulo": "A reforma, ano a ano",
+   "itens": [
+    [
+     "2026.",
+     "Ano de teste dos novos impostos."
+    ],
+    [
+     "2027.",
+     "A CBS substitui o PIS e a Cofins."
+    ],
+    [
+     "2029 a 2032.",
+     "O IBS substitui o ICMS e o ISS aos poucos."
+    ],
+    [
+     "2033.",
+     "O sistema novo vale por completo."
+    ]
+   ]
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1508450859948-4e04fabaa4ea?ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8M3x8bW9kZXJuJTIwcmVzaWRlbnRpYWwlMjBidWlsZGluZyUyMGNvbnN0cnVjdGlvbnxlbnwxfDF8fHwxNzk1OTUzMDAzfDA&ixlib=rb-4.1.0",
+   "credito": "Foto: Tolu Olubode / Unsplash",
+   "legenda": "Na compra parcelada, a nota pode ser mensal."
+  },
+  {
+   "t": "numero",
+   "rotulo": "Para mandar a alguém",
+   "n": "50%",
+   "titulo": "de redução no imposto<br>da construção",
+   "texto": "A lei da reforma prevê um redutor de 50% para o setor imobiliário, lembra a CBIC. Quanto disso chega ao preço final ainda depende de cada empreendimento."
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "p0gxCV8KMHw",
+  "fNxmdlYHRm8",
+  "PlBsJ5MybGc"
+ ]
+}
