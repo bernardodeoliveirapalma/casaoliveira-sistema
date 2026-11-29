@@ -1,0 +1,64 @@
+{
+ "titulo": "As 6 regras do FGTS na compra do imóvel",
+ "tipo": "carrossel",
+ "legenda": "Seu FGTS pode ajudar a comprar um imóvel de até R$ 2,25 milhões. Mas só se você passar por 6 regras.\nO saldo pode ir para a entrada, amortizar ou quitar o financiamento e abater parcelas. Antes, confira tempo de trabalho, cidade, tipo de imóvel e o prazo para usar de novo.\n\nVocê já usou o FGTS para comprar a casa própria? Salve para consultar depois e mande para quem está procurando imóvel.\n\nUsing FGTS to buy a home in Brazil: 6 rules, including a R$ 2.25 million price cap and 3 years of contributions.\n\nFonte: Agência Brasil, 26/11/2025 (decisão do Conselho Curador do FGTS). Confirme as condições com o seu banco.\nFotos: Franco Debartolo, Jakub Żerdzicki, George Barros / Unsplash. Imagens ilustrativas.\n\n#imobiliariobrasil #fgts #casapropria #financiamentoimobiliario #comprarimovel",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1771287490603-fbf9b6211cc3?ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8OXx8YnJpZ2h0JTIwYXBhcnRtZW50JTIwbGl2aW5nJTIwcm9vbXxlbnwxfDF8fHwxNzk1OTg4OTkwfDA&ixlib=rb-4.1.0",
+   "rotulo": "Guia",
+   "titulo": "As 6 regras do FGTS<br>na compra do imóvel",
+   "marca": false
+  },
+  {
+   "t": "numero",
+   "rotulo": "Guia",
+   "n": "R$ 2,25 mi",
+   "titulo": "é o valor máximo<br>do imóvel com FGTS",
+   "texto": "É o teto do Sistema Financeiro da Habitação. Desde novembro de 2025, vale para contratos novos e antigos. O saldo pode ir para a entrada, amortizar, quitar ou abater parcelas."
+  },
+  {
+   "t": "lista",
+   "rotulo": "Quem pode usar",
+   "titulo": "As regras sobre você",
+   "itens": [
+    ["Três anos de FGTS.", "Somando todos os empregos com carteira, contínuos ou não."],
+    ["Nenhum outro imóvel residencial.", "Na cidade onde você mora, trabalha ou quer comprar."],
+    ["Nenhum financiamento ativo no SFH.", "Quem ainda paga outro imóvel pelo sistema não pode usar."]
+   ]
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1729855637715-99192904aac5?ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8aG91c2UlMjBrZXlzJTIwbmV3JTIwaG9tZXxlbnwxfDF8fHwxNzk1OTg4OTkxfDA&ixlib=rb-4.1.0",
+   "credito": "Foto: Jakub Żerdzicki / Unsplash",
+   "legenda": "O FGTS é para a casa onde você vai morar."
+  },
+  {
+   "t": "lista",
+   "rotulo": "Que imóvel pode ser",
+   "titulo": "As regras sobre o imóvel",
+   "itens": [
+    ["Urbano e para morar.", "O imóvel precisa ser a sua moradia própria."],
+    ["Na sua cidade.", "Onde você mora há pelo menos um ano, onde trabalha ou na região metropolitana vizinha."],
+    ["Até R$ 2,25 milhões.", "O valor do imóvel precisa caber no teto do SFH."]
+   ]
+  },
+  {
+   "t": "numero",
+   "rotulo": "Para mandar a alguém",
+   "n": "3 anos",
+   "titulo": "para usar o FGTS<br>em outro imóvel",
+   "texto": "Depois de comprar, o FGTS só volta a ajudar na compra de outro imóvel após três anos. Vale planejar a próxima troca de casa com esse prazo em mente."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1657346088167-b982455bf29a?ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTB8fG1vZGVybiUyMGhvdXNlJTIwZmFjYWRlfGVufDF8MXx8fDE3OTU5ODg5OTJ8MA&ixlib=rb-4.1.0",
+   "credito": "Foto: George Barros / Unsplash",
+   "legenda": "Confirme as condições com o seu banco antes de assinar."
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": ["keYaaAL4aho", "8RFiiNaA7V0", "t4FMbSdmeR0"]
+}
