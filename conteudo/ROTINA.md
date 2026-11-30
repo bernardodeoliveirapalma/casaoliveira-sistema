@@ -11,8 +11,8 @@ a qualidade tem de sair pronta.
 - Começa em 25/11/2026: antes disso, pare sem criar nada.
 - Se existir `conteudo/PAUSAR`, pare: não crie nada.
 - Execuções canceladas (pare sem criar nada): 25/11/2026 às 19h (no lugar dela sai o post especial da Casa Oliveira).
-- Execuções com post pronto: 30/11/2026 às 19h → em vez de criar, mova `conteudo/rascunhos/trend-louis-vuitton.json`
-  para `conteudo/fila/2026-11-30-1847-trend-louis-vuitton.json`, confira as lâminas (passo 5) e publique (passo 6).
+- Execuções com post pronto: 30/11/2026 às 19h → em vez de criar, mova `conteudo/rascunhos/trend-alto-padrao-que-ninguem-posta.json`
+  para `conteudo/fila/2026-11-30-1847-alto-padrao-que-ninguem-posta.json`, confira as lâminas (passo 5) e publique (passo 6).
 - Se já existir em `conteudo/fila/` um post com a data e o horário desta execução, pare (não duplique).
 - Para **não repetir tema, termo ou foto**, junte o histórico de todos os branches:
   `git fetch origin '+refs/heads/claude/*:refs/remotes/origin/claude/*'` e
@@ -84,23 +84,34 @@ Se a função de vídeos responder que falta a chave (`PIXABAY_KEY`), faça o ca
 ## 1d. Trend do dia (execução das 19h, menos terça e quinta)
 Objetivo único: ser **enviado para amigos, salvo ou comentado**. Pouquíssimo texto, foto deslumbrante, emoção.
 Use a lâmina `frase` (foto cheia + 1 frase curta centralizada, em serifa):
-`{"t":"frase","foto":"<grande>","texto":"Esse é o meu<br>Louis Vuitton.","credito":"Foto: Nome / Unsplash","altura":47}`
+`{"t":"frase","foto":"<grande>","texto":"Neblina na janela<br>às seis da manhã.","credito":"Foto: Nome / Unsplash","altura":47}`
 (`altura` = posição vertical do texto em %, coloque onde a foto é lisa: céu, mar, parede; `tamanho` opcional, padrão 62;
 `cor:"escuro"` para foto muito clara; `assinatura:true` na última lâmina põe @imobiliario.brasil embaixo).
-Post de trend tem 5 a 9 lâminas `frase`, **sem** capa e **sem** lâmina `fim`. Modelo: `conteudo/publicados/*trend-louis-vuitton.json`.
-Formatos (alterne; não repita o mesmo formato em 7 dias):
-1. **"Esse é o meu Louis Vuitton"**: vistas e casas como o verdadeiro luxo (Gucci, Rolex, Prada, Cartier, Hermès...).
-   Variações: "Meu Rolex é acordar com essa vista.", "Minha bolsa de grife:" + varanda.
-2. **Escolha uma**: 3 a 5 casas ou vistas numeradas ("1.", "2."...). Última: "Qual você escolhe? Comente o número."
-3. **Isso ou aquilo**: pares (praia ou serra, casa ou apartamento, varanda ou piscina, cidade ou campo).
-4. **POV**: "POV: você finalmente comprou a sua casa." + sequência de manhã, varanda, jantar, pôr do sol.
-5. **Mande para quem...**: "Mande para quem vai morar aqui com você." / "Marque quem dividiria essa casa com você."
-6. **Só quem mora na praia (ou na serra) entende**: pequenos prazeres de cada lugar.
-7. **O mesmo valor, vidas diferentes** (só com número checado e fonte): "R$ 1 milhão compra isso em..." com foto ilustrativa.
-Regras: frases em português impecável, ponto final; sem jargão; fotos de casas e vistas (sem pessoas posando de frente);
-confira no render que o texto não fica em cima de nada importante (mude `altura` ou troque a foto).
-Legenda curta: 1ª linha que provoca, 1 linha de contexto, **pedido de comentário** (número, escolha, marcar alguém) e
-"Salve ... e mande para quem ...". Fotos com crédito. 4 a 5 hashtags.
+Post de trend tem 5 a 9 lâminas `frase`, **sem** capa e **sem** lâmina `fim` (pode misturar com `foto` ou `texto` se a ideia pedir).
+`lado: "esquerda" | "direita"` tira o texto do centro quando há algo no meio da foto.
+Modelo: `conteudo/publicados/*alto-padrao-que-ninguem-posta.json`.
+
+**Autêntico, não copiado (pedido do Bernardo, 30/11).** Trend de outra conta é só inspiração do *mecanismo*
+(por que as pessoas compartilham), nunca da frase. Não use "This is my Louis Vuitton", "POV" genérico ou bordões
+que já circulam. Crie uma ideia nossa, com olhar brasileiro: costumes, cidades, praia e serra, o jeito de morar aqui.
+Mecanismos que fazem compartilhar (combine e invente a partir deles):
+- **Identificação**: "isso sou eu" (pequenos prazeres de casa, manias de quem mora na praia/serra/cidade grande).
+- **Escolha**: o seguidor escolhe e comenta (número, lado, cidade).
+- **Mande para alguém**: a lâmina pede para marcar quem divide, quem sonha, quem precisa ver.
+- **Surpresa útil**: um dado ou detalhe que ninguém sabia (com fonte).
+- **Desejo**: uma casa ou vista tão bonita que dá vontade de salvar.
+Confira no render que o texto não fica em cima de nada importante (mude `altura`/`lado` ou troque a foto).
+Legenda curta: 1ª linha que provoca, 1 de contexto, pedido de comentário e "Salve ... e mande para quem ...".
+
+## 1e. Variedade (obrigatório em todas as execuções)
+Bernardo não quer conteúdo repetido. Antes de criar, leia os **9 últimos** posts publicados (títulos, `tipo`,
+tipos de lâmina e a primeira frase da legenda) e garanta que o novo post:
+- tem **ideia e formato diferentes** dos 3 últimos do mesmo horário (ex.: não fazer duas listas seguidas, dois "quanto custa",
+  dois carrosséis de frases com a mesma estrutura);
+- muda o **visual**: alterne capa com foto, lâminas claras, escuras, `frase`, `numero`, `lista`, `glossario`, fotos em sequência;
+- muda o **tema e o lugar**: não repita cidade, material, estilo de casa ou assunto de mercado da última semana;
+- muda o **gancho da capa** (pergunta, número, afirmação, curiosidade) em relação ao post anterior.
+Se a ideia parecer "mais do mesmo", descarte e pense outra. Melhor um post original e simples do que um molde repetido.
 
 ## 2. Fatos (regra de ouro)
 - Número, data, nome ou notícia **só com fonte confiável checada nesta execução** (WebSearch e leitura

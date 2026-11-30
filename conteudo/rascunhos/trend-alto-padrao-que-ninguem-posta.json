@@ -1,0 +1,75 @@
+{
+ "titulo": "O alto padrão que ninguém posta",
+ "tipo": "carrossel",
+ "legenda": "O alto padrão de verdade não aparece em anúncio.\nÉ o café na varanda, a neblina na janela, o chinelo na areia antes da praia encher.\n\nQual desses você não troca por nada? Comente o número.\n\nSalve para lembrar do que importa na hora de escolher a casa e mande para quem divide esses momentos com você.\n\nFotos: Reggi Renaldi, Maddox Furlong, Clay Banks, Vi Vi, B dim, Gabriela Testa, Karsten Winegeart / Unsplash\n\n#casadossonhos #estilodevida #arquitetura #vidanapraia #imobiliariobrasil",
+ "laminas": [
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1771422574848-d8d25740e728?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Mnx8Y29mZmVlJTIwY3VwJTIwYmFsY29ueSUyMG1vcm5pbmclMjB2aWV3fGVufDF8MXx8fDE3OTYwNDg4NzR8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "O alto padrão<br>que ninguém posta.",
+   "credito": "Foto: Reggi Renaldi / Unsplash",
+   "altura": 22,
+   "tamanho": 58
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1768702133235-70b0815044f6?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8Zm9nJTIwbW91bnRhaW4lMjB3aW5kb3clMjBjYWJpbnxlbnwxfDF8fHwxNzk2MDQ4ODc1fDA&ixlib=rb-4.1.0&q=85",
+   "texto": "Neblina na janela<br>às seis da manhã.",
+   "credito": "Foto: Maddox Furlong / Unsplash",
+   "altura": 18,
+   "tamanho": 58
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1720706405494-e552f264dd8d?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8cmFpbiUyMHdpbmRvdyUyMGNvenklMjByZWFkaW5nfGVufDF8MXx8fDE3OTYwNDg4NzV8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "Uma janela boa<br>e uma tarde sem pressa.",
+   "credito": "Foto: Clay Banks / Unsplash",
+   "altura": 22,
+   "tamanho": 58
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1601946771183-2e0659c5ae69?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Mnx8ZmxpcCUyMGZsb3BzJTIwc2FuZCUyMGJlYWNoJTIwbW9ybmluZ3xlbnwxfDF8fHwxNzk2MDQ4ODc2fDA&ixlib=rb-4.1.0&q=85",
+   "texto": "Chinelo na areia<br>antes de todo mundo acordar.",
+   "credito": "Foto: Vi Vi / Unsplash",
+   "altura": 22,
+   "tamanho": 58,
+   "cor": "escuro"
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1791449810532-5c6d9f36a12d?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Nnx8b3V0ZG9vciUyMGRpbm5lciUyMHRhYmxlJTIwc3RyaW5nJTIwbGlnaHRzfGVufDF8MXx8fDE3OTYwNDg4NzZ8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "Almoço que vira<br>jantar, de frente<br>para o mar.",
+   "credito": "Foto: B dim / Unsplash",
+   "altura": 30,
+   "tamanho": 58,
+   "lado": "esquerda"
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1658942380626-9f4251393596?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Mnx8cGFyYXR5JTIwYnJhemlsfGVufDF8MXx8fDE3OTYwNDg4Nzd8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "Morar onde o tempo<br>passa mais devagar.",
+   "credito": "Foto: Gabriela Testa / Unsplash",
+   "altura": 12,
+   "tamanho": 58
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1789700536799-3512169a0982?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8M3x8Y29mZmVlJTIwY3VwJTIwYmFsY29ueSUyMG1vcm5pbmclMjB2aWV3fGVufDF8MXx8fDE3OTYwNDg4NzR8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "Qual desses você<br>não troca por nada?",
+   "credito": "Foto: Karsten Winegeart / Unsplash",
+   "altura": 10,
+   "tamanho": 58,
+   "assinatura": true
+  }
+ ],
+ "unsplash": [
+  "jqbAMka4t54",
+  "9XjghOPMplc",
+  "sqggboKNcjU",
+  "Bu5CZ88XhN0",
+  "Vnq8dzB8FKo",
+  "kncvPzBe5t4",
+  "kVz4vXzu0c4"
+ ]
+}
