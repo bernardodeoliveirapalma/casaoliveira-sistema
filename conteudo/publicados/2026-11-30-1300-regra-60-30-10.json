@@ -1,0 +1,44 @@
+{
+ "titulo": "A regra 60-30-10 das salas de revista",
+ "tipo": "reel",
+ "legenda": "Três números explicam por que algumas salas parecem de revista.\nÉ a regra 60-30-10 das cores: cerca de 60% numa cor base (paredes, piso, tapete grande), 30% numa cor secundária (sofá, cortinas, poltronas) e 10% num destaque (almofadas, vasos, quadros, mantas). Não é conta exata, é uma referência de equilíbrio. Exemplo: paredes bege, sofá marrom e detalhes em verde-oliva. Dá para aplicar sem trocar móveis, só com capas, mantas e cortinas.\n\nThe 60-30-10 rule: a base color, a secondary color and an accent.\n\nQual seria o seu 10%? Salve para consultar depois e mande para quem está montando a casa nova.\n\nFonte: Correio Braziliense, 19/11.\nVídeo: DanielKapelrud / Pixabay\n\nMúsica: \"Gymnopedie No 1\", Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#decoracao #designdeinteriores #arquiteturadeinteriores #imobiliariobrasil",
+ "roteiro": {
+  "estilo": "cinema",
+  "editoria": "Design",
+  "video": "https://cdn.pixabay.com/video/2024/12/16/247069_large.mp4",
+  "inicio": 0,
+  "credito": "Vídeo: DanielKapelrud / Pixabay",
+  "musica": "gymnopedie-no-1",
+  "cenas": [
+   {
+    "texto": "O segredo das salas *de revista* cabe em três números.",
+    "seg": 3.5
+   },
+   {
+    "rotulo": "Design",
+    "texto": "*60%* na cor base: paredes, piso e tapete grande.",
+    "seg": 3.5
+   },
+   {
+    "texto": "*30%* na segunda cor: sofá, cortinas e poltronas.",
+    "seg": 3.5
+   },
+   {
+    "texto": "*10%* no destaque: almofadas, vasos e quadros.",
+    "seg": 3.5
+   },
+   {
+    "texto": "Qual seria o seu 10%? *Salve* para a próxima reforma.",
+    "seg": 3.5
+   }
+  ]
+ },
+ "pixabay": [
+  247069
+ ],
+ "publicado": {
+  "em": "2026-11-30T15:58:07.538Z",
+  "link": "https://www.instagram.com/reel/DgXx29huHE5/",
+  "media_id": "18119163980040106"
+ }
+}
