@@ -486,3 +486,19 @@ select.entrada { appearance: none; background-image: url("data:image/svg+xml,%3C
   .linha-aniv .btn-mini { padding: 0 12px; }
 }
 @media (max-width: 700px) { .ola .ramo { width: 150px; right: -18px; bottom: -28px; opacity: .1; } }
+
+/* acessos da Casa */
+.grade-ac { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+.cartao-ac { background: var(--branco); border-radius: var(--r-grande); padding: 20px; box-shadow: var(--sombra); min-width: 0; }
+.ac-topo { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+.ac-topo b { flex: 1; font-weight: 500; font-size: 17px; color: var(--verde-escuro); }
+.ac-ic { width: 36px; height: 36px; border-radius: 50%; background: #E4E7DF; color: var(--verde-escuro); display: grid; place-items: center; flex: none; }
+.ac-ic svg { width: 18px; height: 18px; }
+.ac-linha { display: flex; align-items: center; gap: 8px; padding: 8px 0; border-top: 1px solid rgba(106, 87, 69, .12); }
+.ac-linha .rotulo { width: 64px; flex: none; margin: 0; }
+.ac-valor { flex: 1; min-width: 0; overflow-wrap: anywhere; font-size: 14px; }
+.ac-senha { font-family: ui-monospace, Menlo, monospace; letter-spacing: 1px; }
+.ac-bt { background: none; border: 0; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; color: var(--marrom-claro); cursor: pointer; flex: none; }
+.ac-bt:hover { background: var(--creme); color: var(--verde-escuro); }
+.ac-bt svg { width: 17px; height: 17px; }
+.ac-obs { font-size: 13px; color: var(--marrom-claro); margin: 8px 0 0; }

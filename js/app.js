@@ -26,6 +26,9 @@ var I = {
   pessoas: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16.5 14.6c2.6.2 4.4 2 5 4.9"/></svg>',
   parceiro: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.5"/></svg>',
   megafone: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4a1 1 0 0 0 1 1h3l6 4V5L7 9H4a1 1 0 0 0-1 1Z"/><path d="M17 8.5a5 5 0 0 1 0 7M19.5 6a8.5 8.5 0 0 1 0 12"/></svg>',
+  chave: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4.5"/><path d="m11.2 11.8 8.3-8.3M16.5 6.5l2.5 2.5M14 9l2 2"/></svg>',
+  olho: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg>',
+  copiar: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>',
   carta: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>',
   mais: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>',
   lupa: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
@@ -51,7 +54,8 @@ var MENU = [
   { id: 'clientes', nome: 'Clientes', ic: 'pessoas' },
   { id: 'parceiros', nome: 'Parceiros', ic: 'parceiro' },
   { id: 'comunicados', nome: 'Comunicados', ic: 'megafone' },
-  { id: 'email', nome: 'E-mail', ic: 'carta' }
+  { id: 'email', nome: 'E-mail', ic: 'carta' },
+  { id: 'acessos', nome: 'Acessos', ic: 'chave' }
 ];
 
 var BREVE = {};
@@ -182,7 +186,7 @@ function casca(atual, miolo) {
     return '<a href="#/' + m.id + '" class="' + (m.id === atual ? 'ativo' : '') + '">' + I[m.ic] + '<span>' + m.nome + '</span>' +
       (m.etapa ? '<span class="breve">Em breve</span>' : '') + '</a>';
   }).join('');
-  var baixo = (ehParceiro() ? [] : menu).filter(function (m) { return m.id !== 'email'; }).map(function (m) {
+  var baixo = (ehParceiro() ? [] : menu).filter(function (m) { return m.id !== 'email' && m.id !== 'acessos'; }).map(function (m) {
     return '<a href="#/' + m.id + '" class="' + (m.id === atual ? 'ativo' : '') + '">' + I[m.ic] + '<span>' + m.nome + '</span></a>';
   }).join('');
   return '<div class="casca">' +
@@ -245,6 +249,7 @@ function telaHoje() {
       '<a class="atalho" href="#/imoveis"><span class="ic" style="background:#E7F0E1;color:#2F6B43">' + I.wa + '</span><span>Enviar material</span><small>Escolha o imóvel e o cliente</small></a>' +
       '<a class="atalho" href="#/clientes"><span class="ic" style="background:var(--t-areia);color:#6A4A12">' + I.pessoas + '</span><span>Clientes</span><small>Base, etapas e etiquetas</small></a>' +
       '<a class="atalho" href="#/comunicados"><span class="ic" style="background:var(--t-terra);color:var(--marrom)">' + I.megafone + '</span><span>Comunicados</span><small>Mensagem para um grupo inteiro</small></a>' +
+      '<a class="atalho" href="#/acessos"><span class="ic" style="background:#E4E7DF;color:var(--verde-escuro)">' + I.chave + '</span><span>Acessos</span><small>Contas e senhas da Casa</small></a>' +
     '</div></div>';
 }
 
@@ -1292,6 +1297,95 @@ var MODELOS_EMAIL = [
   { nome: 'Em branco', assunto: '', corpo: 'Olá, {nome}.\n\n', botaoTexto: '', botaoUrl: '' }
 ];
 
+/* ---------- acessos da Casa (contas da empresa; só a equipe vê) ---------- */
+var ACESSOS = [];
+function telaAcessos() {
+  return '<div class="entra">' +
+    '<div class="topo"><div><span class="rotulo">Acessos</span><h1>Acessos da Casa</h1></div>' +
+      '<div class="topo-acoes"><button class="btn btn-verde" type="button" data-novo-acesso>' + I.mais + 'Novo acesso</button></div></div>' +
+    '<p class="suave" style="max-width:640px;margin:-8px 0 20px">As contas da Casa Oliveira num lugar só. Só vocês dois enxergam esta página. A senha fica escondida até tocar em Mostrar.</p>' +
+    '<input class="entrada" id="busca-ac" placeholder="Procurar plataforma ou e-mail" style="max-width:420px;margin-bottom:20px">' +
+    '<div id="lista-ac" class="grade-ac"><p class="suave" style="padding:18px">Carregando...</p></div>' +
+  '</div>';
+}
+function preencherAcessos() {
+  var busca = '';
+  function desenhar() {
+    var alvo = $('#lista-ac'); if (!alvo) return;
+    var b = busca.toLowerCase();
+    var l = ACESSOS.filter(function (a) { return !b || (a.plataforma + ' ' + a.usuario + ' ' + a.observacao).toLowerCase().indexOf(b) >= 0; });
+    if (!ACESSOS.length) { alvo.innerHTML = '<div class="cartao-ac"><p class="suave" style="margin:0 0 14px">Nenhum acesso ainda.</p><button class="btn btn-verde" type="button" data-novo-acesso>' + I.mais + 'Novo acesso</button></div>'; return; }
+    if (!l.length) { alvo.innerHTML = '<p class="suave" style="padding:18px">Nada com esse nome.</p>'; return; }
+    alvo.innerHTML = l.map(function (a) {
+      return '<div class="cartao-ac" data-ac="' + esc(a.id) + '">' +
+        '<div class="ac-topo"><span class="ac-ic">' + I.chave + '</span><b>' + esc(a.plataforma) + '</b>' +
+          (a.link ? '<a class="btn btn-linha btn-mini" target="_blank" rel="noopener" href="' + esc(a.link) + '">Abrir</a>' : '') + '</div>' +
+        (a.usuario ? '<div class="ac-linha"><span class="rotulo">Usuário</span><span class="ac-valor">' + esc(a.usuario) + '</span><button type="button" class="ac-bt" data-copia="usuario" title="Copiar">' + I.copiar + '</button></div>' : '') +
+        '<div class="ac-linha"><span class="rotulo">Senha</span>' + (a.senha
+          ? '<span class="ac-valor ac-senha">••••••••</span><button type="button" class="ac-bt" data-mostra title="Mostrar">' + I.olho + '</button><button type="button" class="ac-bt" data-copia="senha" title="Copiar">' + I.copiar + '</button>'
+          : '<span class="ac-valor suave">Não cadastrada</span>') + '</div>' +
+        (a.observacao ? '<p class="ac-obs">' + esc(a.observacao) + '</p>' : '') +
+        '<button type="button" class="btn-texto" data-edita style="margin-top:6px">Editar</button>' +
+      '</div>';
+    }).join('');
+  }
+  function achar(el) { var id = el.closest('[data-ac]').dataset.ac; return ACESSOS.filter(function (a) { return a.id === id; })[0]; }
+  function copiar(txt, oque) {
+    var ok = function () { aviso(oque + ' copiad' + (oque === 'Senha' ? 'a' : 'o') + '.'); };
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(txt).then(ok, function () { aviso('Não consegui copiar.'); });
+    else { var t = document.createElement('textarea'); t.value = txt; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); ok(); } catch (e) {} document.body.removeChild(t); }
+  }
+  var lista = $('#lista-ac');
+  lista.closest('.entra').addEventListener('click', function (e) { if (e.target.closest('[data-novo-acesso]')) janelaAcesso(null); });
+  lista.addEventListener('click', function (e) {
+    var bt = e.target.closest('button'); if (!bt || !bt.closest('[data-ac]')) return;
+    var a = achar(bt);
+    if (bt.hasAttribute('data-copia')) copiar(bt.dataset.copia === 'senha' ? a.senha : a.usuario, bt.dataset.copia === 'senha' ? 'Senha' : 'Usuário');
+    else if (bt.hasAttribute('data-mostra')) {
+      var sp = $('.ac-senha', bt.closest('[data-ac]')), aberta = sp.dataset.aberta;
+      sp.textContent = aberta ? '••••••••' : a.senha; if (aberta) delete sp.dataset.aberta; else sp.dataset.aberta = 1;
+      bt.title = aberta ? 'Mostrar' : 'Esconder';
+    } else if (bt.hasAttribute('data-edita')) janelaAcesso(a);
+  });
+  $('#busca-ac').addEventListener('input', function (e) { busca = e.target.value.trim(); desenhar(); });
+  Dados.acessos().then(function (l) { ACESSOS = l; desenhar(); }, function () {
+    lista.innerHTML = '<p class="suave" style="padding:18px">Não consegui carregar. Falta rodar o arquivo 14-acessos.sql no Supabase.</p>';
+  });
+}
+function janelaAcesso(a) {
+  var novo = !a;
+  a = a || { plataforma: '', link: '', usuario: '', senha: '', observacao: '' };
+  abrirJanela(
+    '<span class="rotulo">' + (novo ? 'Novo acesso' : 'Editar acesso') + '</span><h2>' + (novo ? 'Qual conta?' : esc(a.plataforma)) + '</h2>' +
+    '<form id="f-ac" class="grade-form" style="margin-top:20px" autocomplete="off">' +
+      '<label class="campo"><span class="rotulo">Plataforma</span><input class="entrada" name="plataforma" required value="' + esc(a.plataforma) + '" placeholder="Ex.: Instagram"></label>' +
+      '<label class="campo"><span class="rotulo">Link (opcional)</span><input class="entrada" name="link" inputmode="url" value="' + esc(a.link) + '" placeholder="https://"></label>' +
+      '<label class="campo"><span class="rotulo">Usuário ou e-mail</span><input class="entrada" name="usuario" autocomplete="off" value="' + esc(a.usuario) + '"></label>' +
+      '<label class="campo"><span class="rotulo">Senha</span><input class="entrada" name="senha" type="password" autocomplete="new-password" value="' + esc(a.senha) + '"></label>' +
+      '<label class="campo inteiro"><span class="rotulo">Observação (opcional)</span><input class="entrada" name="observacao" value="' + esc(a.observacao) + '" placeholder="Ex.: código de confirmação vai para o celular da Ane"></label>' +
+      '<div class="fim inteiro">' + (novo ? '' : '<button class="btn btn-linha" type="button" id="remover">Remover</button>') +
+        '<button class="btn btn-linha" type="button" data-fechar>Cancelar</button><button class="btn btn-verde" type="submit">Salvar</button></div>' +
+    '</form>',
+    function (j) {
+      var f = $('#f-ac', j);
+      f.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var d = new FormData(f), link = d.get('link').trim();
+        if (link && !/^https?:\/\//i.test(link)) link = 'https://' + link;
+        var x = { id: a.id, plataforma: d.get('plataforma').trim(), link: link, usuario: d.get('usuario').trim(), senha: d.get('senha'), observacao: d.get('observacao').trim() };
+        var btn = $('button[type=submit]', f); btn.disabled = true; btn.textContent = 'Salvando...';
+        Dados.salvarAcesso(x).then(function () {
+          fecharJanela(); aviso(novo ? x.plataforma + ' foi para os acessos.' : 'Alterações salvas.'); render();
+        }, function () { btn.disabled = false; btn.textContent = 'Salvar'; aviso('Não consegui salvar. Tente de novo.'); });
+      });
+      var rm = $('#remover', j);
+      if (rm) rm.addEventListener('click', function () {
+        if (rm.dataset.ok) { Dados.removerAcesso(a.id).then(function () { fecharJanela(); aviso('Acesso removido.'); render(); }); }
+        else { rm.dataset.ok = 1; rm.textContent = 'Toque de novo para remover'; }
+      });
+    });
+}
+
 function telaEmail() {
   var cls = Dados.clientes(), com = cls.filter(temEmail).length, ok = cls.filter(podeEmail).length;
   return '<div class="entra">' +
@@ -1612,6 +1706,7 @@ function render() {
   else if (rota === 'parceiros') miolo = telaParceiros();
   else if (rota === 'comunicados') miolo = telaComunicados();
   else if (rota === 'email') miolo = telaEmail();
+  else if (rota === 'acessos') miolo = telaAcessos();
   else if (rota === 'parceiro') { miolo = telaParceiro(arg); atual = 'parceiros'; }
   else if (rota === 'cliente') { miolo = telaCliente(arg); atual = 'clientes'; }
   else if (BREVE[rota]) miolo = telaBreve(rota);
@@ -1648,6 +1743,7 @@ function ligar(rota, arg) {
   if (rota === 'cliente') ligarCliente(arg);
   $$('[data-novo-email]').forEach(function (b) { b.addEventListener('click', janelaEmail); });
   if (rota === 'email') preencherEmail();
+  if (rota === 'acessos') preencherAcessos();
   $$('[data-sequencia]').forEach(function (b) { b.addEventListener('click', janelaSequencia); });
   $$('[data-convidar]').forEach(function (b) { b.addEventListener('click', janelaConvite); });
   $$('[data-ver-convite]').forEach(function (b) {
