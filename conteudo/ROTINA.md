@@ -11,8 +11,6 @@ a qualidade tem de sair pronta.
 - Começa em 25/11/2026: antes disso, pare sem criar nada.
 - Se existir `conteudo/PAUSAR`, pare: não crie nada.
 - Execuções canceladas (pare sem criar nada): 25/11/2026 às 19h (no lugar dela sai o post especial da Casa Oliveira).
-- Execuções com post pronto: 30/11/2026 às 19h → em vez de criar, mova `conteudo/rascunhos/trend-alto-padrao-que-ninguem-posta.json`
-  para `conteudo/fila/2026-11-30-1847-alto-padrao-que-ninguem-posta.json`, confira as lâminas (passo 5) e publique (passo 6).
 - Se já existir em `conteudo/fila/` um post com a data e o horário desta execução, pare (não duplique).
 - Para **não repetir tema, termo ou foto**, junte o histórico de todos os branches:
   `git fetch origin '+refs/heads/claude/*:refs/remotes/origin/claude/*'` e
