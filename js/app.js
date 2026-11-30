@@ -41,7 +41,7 @@ var I = {
   sino: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15Z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg>',
   wa: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.2.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.2Z"/></svg>',
   folha: '<svg viewBox="0 0 32 32" fill="none"><path d="M6 26C6 14 14 6 27 5c0 13-8 21-21 21Z" fill="#9DB08A"/><path d="M6 26 19 13" stroke="#F2F0EB" stroke-width="1.4" stroke-linecap="round"/></svg>',
-  ramo: '<img class="ramo" src="assets/marca/simbolo-creme.png" alt="" aria-hidden="true">'
+  ramo: '<img class="ramo" src="assets/marca/emblema-creme.png" alt="" aria-hidden="true">'
 };
 
 /* ---------- menu ---------- */
@@ -1277,7 +1277,7 @@ function podeEmail(c) { return c.aceitaEmail && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.tes
 function temEmail(c) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(c.email || '').trim()); }
 function previaEmail(m, nome) {
   var t = String(m.corpo || '').replace(/\{nome\}/g, primeiroNome(nome) || 'tudo bem').replace(/\n{3,}/g, '\n\n').trim();
-  return '<div class="email-previa"><div class="ep-marca">Casa Oliveira</div><div class="ep-cartao">' +
+  return '<div class="email-previa"><img class="ep-marca" src="assets/marca/horizontal-verde.png" alt="Casa Oliveira"><div class="ep-cartao">' +
     (m.assunto ? '<div class="ep-assunto">' + esc(m.assunto) + '</div>' : '') +
     t.split(/\n\n/).map(function (p) { return '<p>' + esc(p).replace(/\n/g, '<br>') + '</p>'; }).join('') +
     (m.botaoTexto && m.botaoUrl ? '<span class="ep-botao">' + esc(m.botaoTexto) + '</span>' : '') +
