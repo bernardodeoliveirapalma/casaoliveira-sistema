@@ -11,6 +11,8 @@ a qualidade tem de sair pronta.
 - Começa em 25/11/2026: antes disso, pare sem criar nada.
 - Se existir `conteudo/PAUSAR`, pare: não crie nada.
 - Execuções canceladas (pare sem criar nada): 25/11/2026 às 19h (no lugar dela sai o post especial da Casa Oliveira).
+- Execuções com post pronto: 30/11/2026 às 19h → em vez de criar, mova `conteudo/rascunhos/trend-louis-vuitton.json`
+  para `conteudo/fila/2026-11-30-1847-trend-louis-vuitton.json`, confira as lâminas (passo 5) e publique (passo 6).
 - Se já existir em `conteudo/fila/` um post com a data e o horário desta execução, pare (não duplique).
 - Para **não repetir tema, termo ou foto**, junte o histórico de todos os branches:
   `git fetch origin '+refs/heads/claude/*:refs/remotes/origin/claude/*'` e
@@ -22,7 +24,8 @@ a qualidade tem de sair pronta.
 |---|---|---|
 | 9h | **Notícia ou mercado** do Brasil das últimas 48h | juros e financiamento, lançamentos, preços (FipeZap), leis, cidades que crescem |
 | 13h | **Reel** de casas e design que inspiram (ver 1c) | um ambiente, um material, uma tendência de arquitetura, casa de campo/praia |
-| 19h | **Guia ou investimento** | glossário (VGV, ITBI, permuta...), checklist de compra, como avaliar um bairro, aluguel x compra |
+| 19h | **Trend** (ver 1d), menos terça e quinta | formatos que as pessoas comentam, salvam e mandam para amigos |
+| 19h de terça e quinta | **Guia ou investimento** | glossário (VGV, ITBI, permuta...), checklist de compra, como avaliar um bairro, aluguel x compra |
 
 Alterne sub-temas para o feed ficar variado. Tom: revista (estilo Casa Vogue), positivo, claro,
 frases curtas, sem jargão sem explicar, sem exagero ("imperdível", "explodiu").
@@ -77,6 +80,27 @@ Se a função de vídeos responder que falta a chave (`PIXABAY_KEY`), faça o ca
 - Conferir: `node conteudo/reel.js conteudo/fila/<arquivo>.json /tmp/previa-reel`, tire quadros
   (`ffmpeg -ss 1 -i reel.mp4 -frames:v 1 q1.jpg`, um por frase) e olhe cada um: texto legível sobre o vídeo,
   nada cortado, vídeo nítido. Não suba o mp4 para o repositório: o robô monta de novo na hora de publicar.
+
+## 1d. Trend do dia (execução das 19h, menos terça e quinta)
+Objetivo único: ser **enviado para amigos, salvo ou comentado**. Pouquíssimo texto, foto deslumbrante, emoção.
+Use a lâmina `frase` (foto cheia + 1 frase curta centralizada, em serifa):
+`{"t":"frase","foto":"<grande>","texto":"Esse é o meu<br>Louis Vuitton.","credito":"Foto: Nome / Unsplash","altura":47}`
+(`altura` = posição vertical do texto em %, coloque onde a foto é lisa: céu, mar, parede; `tamanho` opcional, padrão 62;
+`cor:"escuro"` para foto muito clara; `assinatura:true` na última lâmina põe @imobiliario.brasil embaixo).
+Post de trend tem 5 a 9 lâminas `frase`, **sem** capa e **sem** lâmina `fim`. Modelo: `conteudo/publicados/*trend-louis-vuitton.json`.
+Formatos (alterne; não repita o mesmo formato em 7 dias):
+1. **"Esse é o meu Louis Vuitton"**: vistas e casas como o verdadeiro luxo (Gucci, Rolex, Prada, Cartier, Hermès...).
+   Variações: "Meu Rolex é acordar com essa vista.", "Minha bolsa de grife:" + varanda.
+2. **Escolha uma**: 3 a 5 casas ou vistas numeradas ("1.", "2."...). Última: "Qual você escolhe? Comente o número."
+3. **Isso ou aquilo**: pares (praia ou serra, casa ou apartamento, varanda ou piscina, cidade ou campo).
+4. **POV**: "POV: você finalmente comprou a sua casa." + sequência de manhã, varanda, jantar, pôr do sol.
+5. **Mande para quem...**: "Mande para quem vai morar aqui com você." / "Marque quem dividiria essa casa com você."
+6. **Só quem mora na praia (ou na serra) entende**: pequenos prazeres de cada lugar.
+7. **O mesmo valor, vidas diferentes** (só com número checado e fonte): "R$ 1 milhão compra isso em..." com foto ilustrativa.
+Regras: frases em português impecável, ponto final; sem jargão; fotos de casas e vistas (sem pessoas posando de frente);
+confira no render que o texto não fica em cima de nada importante (mude `altura` ou troque a foto).
+Legenda curta: 1ª linha que provoca, 1 linha de contexto, **pedido de comentário** (número, escolha, marcar alguém) e
+"Salve ... e mande para quem ...". Fotos com crédito. 4 a 5 hashtags.
 
 ## 2. Fatos (regra de ouro)
 - Número, data, nome ou notícia **só com fonte confiável checada nesta execução** (WebSearch e leitura
