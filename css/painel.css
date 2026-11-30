@@ -77,7 +77,7 @@ img { display: block; max-width: 100%; }
   width: 100%; max-width: 420px; background: var(--branco); border-radius: 28px; padding: 40px 28px 32px;
   box-shadow: var(--sombra); text-align: center;
 }
-.login-caixa .logo { width: 220px; margin: 0 auto 28px; }
+.login-caixa .logo { width: 280px; max-width: 100%; margin: 0 auto 32px; }
 .login-caixa h1 { font-size: 34px; margin-bottom: 8px; }
 .login-caixa p.suave { margin-bottom: 28px; }
 .campo { display: block; text-align: left; margin-bottom: 16px; }
@@ -112,7 +112,7 @@ textarea.entrada { height: auto; min-height: 110px; padding: 14px 18px; resize: 
   width: 260px; flex: none; background: var(--verde); color: var(--creme); padding: 28px 18px;
   display: flex; flex-direction: column; position: sticky; top: 0; height: 100vh;
 }
-.lateral .logo { width: 170px; margin: 4px 10px 32px; }
+.lateral .logo { width: 200px; margin: 10px 10px 36px; }
 .menu { display: flex; flex-direction: column; gap: 4px; }
 .menu a {
   display: flex; align-items: center; gap: 14px; height: 52px; padding: 0 14px; border-radius: var(--r-medio);
@@ -141,7 +141,7 @@ textarea.entrada { height: auto; min-height: 110px; padding: 14px 18px; resize: 
 .ola h1 { color: var(--creme); font-size: 42px; margin: 6px 0 10px; }
 .ola .rotulo { color: rgba(242,240,235,.7); }
 .ola p { max-width: 520px; color: rgba(242,240,235,.85); }
-.ola .ramo { position: absolute; right: -20px; bottom: -30px; width: 260px; opacity: .22; }
+.ola .ramo { position: absolute; right: 28px; bottom: -36px; width: 230px; opacity: .14; pointer-events: none; }
 .blocos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 28px; }
 .bloco { border-radius: var(--r-grande); padding: 22px; background: var(--branco); box-shadow: var(--sombra); }
 .bloco .numero { font-family: var(--serif); font-size: 52px; line-height: 1; color: var(--verde-escuro); margin: 10px 0 6px; }
@@ -431,7 +431,7 @@ select.entrada { appearance: none; background-image: url("data:image/svg+xml,%3C
   .lateral { display: none; }
   .conteudo { padding: 20px 16px 120px; }
   .topo-celular { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; }
-  .topo-celular .logo { width: 132px; }
+  .topo-celular .logo { width: 190px; }
   .barra-baixo {
     display: flex; position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 40; background: var(--verde);
     border-radius: 28px; padding: 6px; justify-content: space-around; box-shadow: 0 10px 30px rgba(17,31,14,.25);
@@ -484,3 +484,4 @@ select.entrada { appearance: none; background-image: url("data:image/svg+xml,%3C
   .aniv-sel, .aniv-form .grade-2 { grid-template-columns: 1fr 1fr; }
   .linha-aniv .btn-mini { padding: 0 12px; }
 }
+@media (max-width: 700px) { .ola .ramo { width: 150px; right: -18px; bottom: -28px; opacity: .1; } }

@@ -41,7 +41,7 @@ var I = {
   sino: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15Z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg>',
   wa: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.2.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.2Z"/></svg>',
   folha: '<svg viewBox="0 0 32 32" fill="none"><path d="M6 26C6 14 14 6 27 5c0 13-8 21-21 21Z" fill="#9DB08A"/><path d="M6 26 19 13" stroke="#F2F0EB" stroke-width="1.4" stroke-linecap="round"/></svg>',
-  ramo: '<svg class="ramo" viewBox="0 0 200 200" fill="none" stroke="#F2F0EB" stroke-width="2" stroke-linecap="round"><path d="M20 190C70 140 110 90 190 20"/><path d="M60 150c-20-8-34-24-38-44 20 4 34 20 38 44Z" fill="#F2F0EB"/><path d="M60 150c8-20 24-32 44-34-6 20-22 32-44 34Z" fill="#F2F0EB"/><path d="M105 102c-20-8-34-24-38-44 20 4 34 20 38 44Z" fill="#F2F0EB"/><path d="M105 102c8-20 24-32 44-34-6 20-22 32-44 34Z" fill="#F2F0EB"/><path d="M148 58c-16-8-26-20-30-36 16 4 26 16 30 36Z" fill="#F2F0EB"/><path d="M148 58c8-16 20-26 36-28-6 16-18 26-36 28Z" fill="#F2F0EB"/></svg>'
+  ramo: '<img class="ramo" src="assets/marca/simbolo-creme.png" alt="" aria-hidden="true">'
 };
 
 /* ---------- menu ---------- */
@@ -93,7 +93,7 @@ function telaEntrar() {
   try { sel = Math.max(0, CONFIG.equipe.indexOf(localStorage.getItem('co_ultimo'))); } catch (e) {}
   $('#app').innerHTML =
     '<div class="login"><div class="login-caixa entra">' +
-      '<img class="logo" src="assets/logo.png" alt="Casa Oliveira">' +
+      '<img class="logo" src="assets/marca/horizontal-verde.png" alt="Casa Oliveira">' +
       '<div><h1>Bem-vindos de volta</h1><p class="suave">Quem está entrando hoje?</p></div>' +
       '<div class="contas">' + CONFIG.equipe.map(function (nome, i) {
         return '<button type="button" class="conta' + (i === sel ? ' ativa' : '') + '" data-i="' + i + '">' +
@@ -142,7 +142,7 @@ function telaEntrar() {
 function telaEntrarParceiro() {
   $('#app').innerHTML =
     '<div class="login"><div class="login-caixa entra">' +
-      '<img class="logo" src="assets/logo.png" alt="Casa Oliveira">' +
+      '<img class="logo" src="assets/marca/horizontal-verde.png" alt="Casa Oliveira">' +
       '<div><span class="rotulo">Portal de parceiros</span><h1>Olá, corretor</h1><p class="suave">Entre com o e-mail e a senha que você criou pelo convite.</p></div>' +
       '<form id="f-entrar">' +
         '<label class="campo"><span class="rotulo">E-mail</span><input class="entrada" id="email" type="email" autocomplete="username" placeholder="seu@email.com" value="' + esc(lembrar('parceiro')) + '"></label>' +
@@ -186,10 +186,10 @@ function casca(atual, miolo) {
     return '<a href="#/' + m.id + '" class="' + (m.id === atual ? 'ativo' : '') + '">' + I[m.ic] + '<span>' + m.nome + '</span></a>';
   }).join('');
   return '<div class="casca">' +
-    '<aside class="lateral"><img class="logo" src="assets/logo-creme.png" alt="Casa Oliveira"><nav class="menu">' + lat + '</nav>' +
+    '<aside class="lateral"><img class="logo" src="assets/marca/horizontal-creme.png" alt="Casa Oliveira"><nav class="menu">' + lat + '</nav>' +
       '<div class="eu"><span class="avatar">' + esc(EU.nome[0]) + '</span><span>' + esc(EU.nome) + '</span><button type="button" data-sair>Sair</button></div></aside>' +
     '<main class="conteudo">' +
-      '<div class="topo-celular"><img class="logo" src="assets/logo.png" alt="Casa Oliveira"><button class="btn btn-linha btn-pequeno" type="button" data-sair>Sair</button></div>' +
+      '<div class="topo-celular"><img class="logo" src="assets/marca/horizontal-verde.png" alt="Casa Oliveira"><button class="btn btn-linha btn-pequeno" type="button" data-sair>Sair</button></div>' +
       (Dados.demo ? '<div class="faixa-demo"><span class="rotulo">Demonstração</span><span>Dados de exemplo. Nada aqui sai do seu navegador.</span></div>' : '') +
       miolo +
     '</main>' +
@@ -1052,17 +1052,17 @@ function ligarImovelParceiro(id) {
 
 /* ---------- convite (sem login) ---------- */
 function telaConvite(id) {
-  $('#app').innerHTML = '<div class="login"><div class="login-caixa entra"><img class="logo" src="assets/logo.png" alt="Casa Oliveira"><p class="suave">Abrindo o convite...</p></div></div>';
+  $('#app').innerHTML = '<div class="login"><div class="login-caixa entra"><img class="logo" src="assets/marca/horizontal-verde.png" alt="Casa Oliveira"><p class="suave">Abrindo o convite...</p></div></div>';
   Dados.conviteInfo(id).then(function (c) {
     if (!c) {
-      $('#app').innerHTML = '<div class="login"><div class="login-caixa entra"><img class="logo" src="assets/logo.png" alt="Casa Oliveira">' +
+      $('#app').innerHTML = '<div class="login"><div class="login-caixa entra"><img class="logo" src="assets/marca/horizontal-verde.png" alt="Casa Oliveira">' +
         '<div><h1>Convite indisponível</h1><p class="suave">Este link já foi usado ou passou do prazo. Se você já criou sua senha, é só entrar.</p></div>' +
         '<a class="btn btn-verde btn-bloco" href="#/" data-ir-parceiro>Entrar no portal</a></div></div>';
       $('[data-ir-parceiro]').addEventListener('click', function () { modoLogin = 'parceiro'; });
       return;
     }
     $('#app').innerHTML = '<div class="login"><div class="login-caixa entra">' +
-      '<img class="logo" src="assets/logo.png" alt="Casa Oliveira">' +
+      '<img class="logo" src="assets/marca/horizontal-verde.png" alt="Casa Oliveira">' +
       '<div><span class="rotulo">Portal de parceiros</span><h1>Olá, ' + esc(primeiroNome(c.nome)) + '</h1>' +
         '<p class="suave">A Casa Oliveira liberou para você o material de:</p></div>' +
       '<div class="tags" style="justify-content:center;margin-bottom:8px">' + (c.imoveis || []).map(function (n) { return '<span class="tag">' + esc(n) + '</span>'; }).join('') + '</div>' +
@@ -1413,9 +1413,9 @@ function janelaEmail() {
     });
 }
 function telaSairEmail(id) {
-  $('#app').innerHTML = '<div class="login"><div class="login-caixa entra"><img class="logo" src="assets/logo.png" alt="Casa Oliveira"><p class="suave">Um instante...</p></div></div>';
+  $('#app').innerHTML = '<div class="login"><div class="login-caixa entra"><img class="logo" src="assets/marca/horizontal-verde.png" alt="Casa Oliveira"><p class="suave">Um instante...</p></div></div>';
   var feito = function () {
-    $('#app').innerHTML = '<div class="login"><div class="login-caixa entra"><img class="logo" src="assets/logo.png" alt="Casa Oliveira">' +
+    $('#app').innerHTML = '<div class="login"><div class="login-caixa entra"><img class="logo" src="assets/marca/horizontal-verde.png" alt="Casa Oliveira">' +
       '<div><h1>Pronto</h1><p class="suave">Você não vai mais receber nossos e-mails. Se mudar de ideia, é só nos chamar no WhatsApp.</p></div>' +
       '<a class="btn btn-linha btn-bloco" href="https://casaoliveira.site">Ir para o site da Casa Oliveira</a></div></div>';
   };
@@ -1442,7 +1442,7 @@ function telaAniversario(id) {
     var dias = '<option value="">' + t('dia') + '</option>', meses = '<option value="">' + t('mes') + '</option>';
     for (var i = 1; i <= 31; i++) dias += '<option value="' + i + '">' + i + '</option>';
     (en ? MONTHS : MESES).forEach(function (m, i) { meses += '<option value="' + (i + 1) + '">' + m + '</option>'; });
-    $('#app').innerHTML = '<div class="login"><div class="login-caixa entra aniv-caixa"><img class="logo" src="assets/logo.png" alt="Casa Oliveira">' +
+    $('#app').innerHTML = '<div class="login"><div class="login-caixa entra aniv-caixa"><img class="logo" src="assets/marca/horizontal-verde.png" alt="Casa Oliveira">' +
       '<div><h1>' + esc(t('titulo')) + '</h1><p class="suave">' + esc(t('texto')) + '</p></div>' +
       '<form id="f-aniv" class="aniv-form"><div class="grade-2"><select class="entrada" name="dia" aria-label="' + esc(t('dia')) + '">' + dias + '</select>' +
         '<select class="entrada" name="mes" aria-label="' + esc(t('mes')) + '">' + meses + '</select></div>' +
@@ -1458,7 +1458,7 @@ function telaAniversario(id) {
       if (an === null) { aviso(t('invalido')); return; }
       var b = $('button[type=submit]', f); b.disabled = true;
       var feito = function () {
-        $('#app').innerHTML = '<div class="login"><div class="login-caixa entra"><img class="logo" src="assets/logo.png" alt="Casa Oliveira">' +
+        $('#app').innerHTML = '<div class="login"><div class="login-caixa entra"><img class="logo" src="assets/marca/horizontal-verde.png" alt="Casa Oliveira">' +
           '<div><h1>' + esc(t('pronto')) + '</h1><p class="suave">' + esc(t('prontoTxt')) + '</p></div>' +
           '<p class="suave aniv-ass">' + esc(t('ass')) + '</p>' +
           '<a class="btn btn-linha btn-bloco" href="https://casaoliveira.site">' + esc(t('site')) + '</a></div></div>';
@@ -1717,6 +1717,6 @@ function ligar(rota, arg) {
 }
 
 window.addEventListener('hashchange', render);
-$('#app').innerHTML = '<div class="login"><img src="assets/logo.png" alt="Casa Oliveira" style="width:200px;opacity:.6"></div>';
+$('#app').innerHTML = '<div class="login"><img src="assets/marca/horizontal-verde.png" alt="Casa Oliveira" style="width:200px;opacity:.6"></div>';
 Dados.iniciar().catch(function () {}).then(function () { EU = Dados.eu(); render(); });
 })();
