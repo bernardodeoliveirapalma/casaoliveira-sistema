@@ -1,0 +1,81 @@
+{
+ "titulo": "O apartamento que encolheu pela metade",
+ "tipo": "carrossel",
+ "legenda": "Com US$ 200 mil, você comprava cerca de 143 m² em Itajaí. Hoje, compra 76 m².\nÉ o que mostra um levantamento publicado nesta segunda pelo ND+. Em dólar e descontada a inflação americana, o m² anunciado em Itajaí subiu 54,4% entre outubro de 2021 e outubro de 2026. Em São Paulo, a alta foi de 12,5%. No FipeZap de outubro, quatro cidades catarinenses já têm o m² mais caro que o da capital paulista.\n\nVocê compraria no litoral de Santa Catarina? Salve para consultar depois e mande para quem está procurando imóvel.\n\nIn Itajaí, US$ 200,000 bought about 143 m² five years ago. Today it buys 76 m².\n\nFonte: ND+, 30/11. Índice FipeZap, informe de outubro de 2026.\nFotos: Christian Costa, Flow Clark / Unsplash. Imagens ilustrativas.\n\n#imobiliariobrasil #mercadoimobiliario #santacatarina #itajai #investimentoimobiliario",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1648220536258-86a76d8a626c?ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NXx8YmFsbmVhcmlvJTIwY2FtYm9yaXV8ZW58MXwxfHx8MTc5NjAzOTQyNnww&ixlib=rb-4.1.0",
+   "rotulo": "Mercado",
+   "titulo": "O apartamento que<br>encolheu pela metade",
+   "marca": false
+  },
+  {
+   "t": "numero",
+   "rotulo": "Mercado",
+   "n": "76 m²",
+   "titulo": "é o que US$ 200 mil<br>compram hoje em Itajaí",
+   "texto": "Há cinco anos, o mesmo valor comprava cerca de 143 m² na cidade. A área ficou 47% menor, segundo levantamento publicado pelo ND+ nesta segunda."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1648220540931-33e35e9fd62b?ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Nnx8YmFsbmVhcmlvJTIwY2FtYm9yaXV8ZW58MXwxfHx8MTc5NjAzOTQyNnww&ixlib=rb-4.1.0",
+   "credito": "Foto: Christian Costa / Unsplash",
+   "legenda": "Em Itapema e Balneário Camboriú, a alta em dólar passou de 50%."
+  },
+  {
+   "t": "texto",
+   "rotulo": "Por que importa",
+   "titulo": "Quatro vezes São Paulo",
+   "texto": "Em dólar e descontada a inflação americana, o m² anunciado em Itajaí subiu 54,4% de outubro de 2021 a outubro de 2026. Em São Paulo, 12,5%. Itapema e Balneário Camboriú subiram mais de 50%."
+  },
+  {
+   "t": "lista",
+   "rotulo": "FipeZap, outubro",
+   "titulo": "Os cinco m² mais caros",
+   "itens": [
+    [
+     "Vitória.",
+     "R$ 15.938 por m²."
+    ],
+    [
+     "Balneário Camboriú.",
+     "R$ 15.325 por m²."
+    ],
+    [
+     "Itapema.",
+     "R$ 15.232 por m²."
+    ],
+    [
+     "Florianópolis.",
+     "R$ 13.690 por m²."
+    ],
+    [
+     "Itajaí.",
+     "R$ 13.511 por m²."
+    ]
+   ]
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1610394001485-a3eceff6a4d8?ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTJ8fGJlYWNoJTIwYXBhcnRtZW50JTIwYmFsY29ueSUyMG9jZWFuJTIwdmlld3xlbnwxfDF8fHwxNzk2MDM5NDI2fDA&ixlib=rb-4.1.0",
+   "credito": "Foto: Flow Clark / Unsplash",
+   "legenda": "Imagem ilustrativa."
+  },
+  {
+   "t": "numero",
+   "rotulo": "Para mandar a alguém",
+   "n": "4",
+   "titulo": "cidades de SC já têm o m²<br>mais caro que São Paulo",
+   "texto": "Balneário Camboriú, Itapema, Florianópolis e Itajaí superam os R$ 12.254 por m² da capital paulista, segundo o FipeZap. Há cinco anos, todas eram mais baratas, diz o ND+."
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "QV5dwcsuI5Y",
+  "4eEtSMJNa2o",
+  "TBsaEEirR54"
+ ]
+}
