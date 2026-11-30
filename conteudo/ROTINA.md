@@ -30,6 +30,10 @@ a qualidade tem de sair pronta.
 Alterne sub-temas para o feed ficar variado. Tom: revista (estilo Casa Vogue), positivo, claro,
 frases curtas, sem jargão sem explicar, sem exagero ("imperdível", "explodiu").
 
+Marca: os posts saem com a identidade do **Imobiliário Brasil** (Cormorant + Jost, creme e verde), sem logo da Casa Oliveira.
+Se um dia sair post especial sobre a Casa Oliveira, use só a marca 2026 (guia em
+`/mnt/project-files/casa-oliveira-marca/COMO-USAR-A-MARCA-2026.md`; logo horizontal nova com o emblema da casa e da oliveira).
+
 ## 1b. Feito para viralizar (obrigatório desde 25/11)
 A conta é nova: quem não segue só vê o post se ele for **salvo, compartilhado ou comentado**.
 Cada carrossel precisa de um motivo forte para isso. Antes de escrever, escolha 1 gancho:
