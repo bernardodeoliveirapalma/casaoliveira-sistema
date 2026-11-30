@@ -184,7 +184,10 @@ const SEMANA = ['domingo', 'segunda-feira', 'terça-feira', 'quarta-feira', 'qui
 function montarEmail(hoje: Tarefa[], atrasadas: Tarefa[]) {
   const d = new Date(Date.now() + FUSO * 3600_000);
   const dataLonga = SEMANA[d.getUTCDay()] + ', ' + d.getUTCDate() + ' de ' + MESES[d.getUTCMonth()];
-  const fonte = 'Helvetica, Arial, sans-serif';
+  const fonte = "'Jost', Helvetica, Arial, sans-serif";
+  const titulo = "'Cormorant Garamond', Georgia, serif";
+  // logo horizontal da marca 2026 (com o emblema), servida pelo painel
+  const LOGO = 'https://painel.casaoliveira.site/assets/marca/email/horizontal-verde-email.png';
   const rotulo = (t: string) =>
     `<p style="margin:28px 0 10px;font:400 11px ${fonte};letter-spacing:0.22em;text-transform:uppercase;color:#6A5745">${t}</p>`;
   const linha = (t: Tarefa, extra: string) =>
@@ -197,8 +200,9 @@ function montarEmail(hoje: Tarefa[], atrasadas: Tarefa[]) {
   const html =
     `<div style="background:#F2F0EB;padding:32px 16px">` +
     `<div style="max-width:560px;margin:0 auto;background:#F2F0EB">` +
-    `<p style="margin:0;font:400 11px ${fonte};letter-spacing:0.22em;text-transform:uppercase;color:#3E4A36">Assessor Bernardo</p>` +
-    `<p style="margin:16px 0 0;font:400 24px/1.3 Georgia, serif;color:#111F0E">Bom dia, ${esc(NOME)}.</p>` +
+    `<img src="${LOGO}" width="280" height="54" alt="Casa Oliveira" style="display:block;border:0;width:280px;height:54px">` +
+    `<p style="margin:24px 0 0;font:400 11px ${fonte};letter-spacing:0.22em;text-transform:uppercase;color:#3E4A36">Assessor Bernardo</p>` +
+    `<p style="margin:16px 0 0;font:400 26px/1.3 ${titulo};color:#111F0E">Bom dia, ${esc(NOME)}.</p>` +
     `<p style="margin:6px 0 0;font:400 15px ${fonte};color:#6A5745">${dataLonga}</p>` +
     rotulo('Tarefas de hoje · ' + hoje.length) +
     (hoje.length ? tabela(hoje, (t) => (t.comHora ? horaDe(t.vence) : 'hoje')) : vazio('Nenhuma tarefa marcada para hoje.')) +
