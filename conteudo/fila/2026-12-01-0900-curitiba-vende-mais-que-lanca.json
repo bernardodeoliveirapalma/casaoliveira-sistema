@@ -1,0 +1,69 @@
+{
+ "titulo": "Curitiba vendeu mais do que lançou",
+ "tipo": "carrossel",
+ "legenda": "Curitiba vendeu 493 apartamentos novos a mais do que lançou no 3º trimestre.\nForam 2.958 unidades vendidas e 2.465 lançadas, segundo a Ademi-PR. Os lançamentos caíram 36,6% em um ano, e as vendas, só 6,2%. Studios e apartamentos de 1 quarto já são 62,3% dos lançamentos de 2026, recorde da série. O m² novo passou de R$ 16 mil.\n\nVocê moraria num studio em Curitiba? Salve para consultar depois e mande para quem está procurando imóvel.\n\nCuritiba sold 493 more new apartments than it launched in Q3 2026.\n\nFonte: Ademi-PR e Brain Inteligência Estratégica, via Mural do Paraná, 01/12.\nFotos: Paulo Freitas, Mateus Ferreira, Alexey Aladashvili / Unsplash. Imagens ilustrativas.\n\n#imobiliariobrasil #mercadoimobiliario #curitiba #imoveiscuritiba #investimentoimobiliario",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1656682546538-a0b1b515e3cf?ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8Y3VyaXRpYmF8ZW58MXwxfHx8MTc5NjEyNTc1MXww&ixlib=rb-4.1.0",
+   "rotulo": "Mercado",
+   "titulo": "Por que Curitiba vende<br>mais do que lança?",
+   "marca": false
+  },
+  {
+   "t": "texto",
+   "escuro": true,
+   "rotulo": "3º trimestre de 2026",
+   "titulo": "Vendeu 2.958.<br>Lançou 2.465.",
+   "texto": "Curitiba vendeu 493 apartamentos novos a mais do que lançou. Os lançamentos caíram 36,6% em um ano. As vendas caíram só 6,2%. Os dados são da Ademi-PR."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1681167172271-dfafe6fd7885?ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NXx8Y3VyaXRpYmF8ZW58MXwxfHx8MTc5NjEyNTc1MXww&ixlib=rb-4.1.0",
+   "credito": "Foto: Mateus Ferreira / Unsplash",
+   "legenda": "Cerca de 12 mil unidades vendidas em 12 meses, R$ 8,99 bilhões."
+  },
+  {
+   "t": "lista",
+   "rotulo": "O que está por trás",
+   "titulo": "Três sinais do mercado",
+   "itens": [
+    [
+     "Menos lançamentos.",
+     "As incorporadoras lançaram 36,6% menos do que um ano antes."
+    ],
+    [
+     "Studio em alta.",
+     "Studios e 1 quarto foram 62,3% dos lançamentos de janeiro a setembro. É recorde."
+    ],
+    [
+     "Venda rápida.",
+     "Os compactos venderam 24,7% da oferta no trimestre. A média foi 20,3%."
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "rotulo": "Preço",
+   "titulo": "O m² novo passou<br>de R$ 16 mil",
+   "texto": "Alta de 6,3% em 12 meses. No compacto, R$ 15.540 por m². No alto padrão, R$ 26.843.",
+   "foto": "https://images.unsplash.com/photo-1750764515068-80d222d974bb?ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Mnx8c21hbGwlMjBhcGFydG1lbnQlMjBpbnRlcmlvcnxlbnwxfDF8fHwxNzk2MTI1NzUyfDA&ixlib=rb-4.1.0",
+   "notaFoto": "Foto: Alexey Aladashvili / Unsplash. Imagem ilustrativa."
+  },
+  {
+   "t": "numero",
+   "rotulo": "Para mandar a alguém",
+   "n": "10 meses",
+   "titulo": "é quanto duraria o estoque<br>sem nenhum lançamento",
+   "texto": "Curitiba tem 11.609 apartamentos novos à venda. No ritmo atual, eles acabariam em cerca de dez meses. Seis em cada dez foram lançados em 2025 ou 2026."
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "zZl1MImzVMQ",
+  "5s6m7gDf_Mc",
+  "5aJpyxXaCyA"
+ ]
+}
