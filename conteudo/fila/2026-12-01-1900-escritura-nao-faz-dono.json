@@ -1,0 +1,71 @@
+{
+ "titulo": "Escritura assinada não te faz dono",
+ "tipo": "carrossel",
+ "legenda": "Você assinou a escritura, pagou tudo e pegou a chave. Para a lei, ainda não é dono.\nO Código Civil diz que a propriedade só passa ao comprador com o registro no Cartório de Registro de Imóveis. Até lá, o vendedor continua sendo tratado como dono. Escritura, matrícula e registro são três coisas diferentes, e entender cada uma evita muita dor de cabeça.\n\nVocê sabia dessa diferença? Salve para consultar depois e mande para quem está comprando imóvel.\n\nA signed deed does not make you the owner in Brazil. Only the registration at the Property Registry does.\n\nFonte: Código Civil, arts. 108 e 1.245; Colégio Notarial do Brasil, seção São Paulo, 01/12.\nFotos: Amol Tyagi, Ginabell Andujar / Unsplash. Imagens ilustrativas.\n\n#imobiliariobrasil #mercadoimobiliario #comprarimovel #escritura #registrodeimoveis",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1609770231080-e321deccc34c?ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8aG91c2UlMjBrZXlzfGVufDF8MXx8fDE3OTYxNjE3NjN8MA&ixlib=rb-4.1.0",
+   "rotulo": "Guia",
+   "titulo": "Escritura assinada<br>não te faz dono",
+   "marca": false
+  },
+  {
+   "t": "texto",
+   "escuro": true,
+   "rotulo": "Código Civil, art. 1.245",
+   "titulo": "Só é dono<br>quem registra.",
+   "texto": "A propriedade passa ao comprador com o registro do título no Registro de Imóveis. Enquanto isso não acontece, a lei continua tratando o vendedor como dono do imóvel."
+  },
+  {
+   "t": "glossario",
+   "termo": "Escritura",
+   "texto": "Feita pelo tabelião, no cartório de notas. É obrigatória na compra acima de 30 salários mínimos. Prova o negócio, mas sozinha não transfere o imóvel.",
+   "tamanho": 200
+  },
+  {
+   "t": "glossario",
+   "termo": "Matrícula",
+   "texto": "É o RG do imóvel. Cada imóvel tem a sua, com número próprio, e ela mostra suas características, quem é o dono e todo o histórico.",
+   "tamanho": 200
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1756585124352-cc9673eb550e?ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8N3x8Y29sb25pYWwlMjBob3VzZSUyMGZhY2FkZXxlbnwxfDF8fHwxNzk2MTYxNzY0fDA&ixlib=rb-4.1.0",
+   "credito": "Foto: Ginabell Andujar / Unsplash",
+   "legenda": "Pegar a chave não é o último passo da compra."
+  },
+  {
+   "t": "glossario",
+   "termo": "Registro",
+   "texto": "É quando a escritura entra na matrícula, no Cartório de Registro de Imóveis. Só depois dele o comprador passa a ser o dono de verdade.",
+   "tamanho": 200
+  },
+  {
+   "t": "lista",
+   "rotulo": "Para mandar a alguém",
+   "titulo": "Por que não deixar para depois",
+   "itens": [
+    [
+     "O vendedor segue dono.",
+     "Para a lei, até o dia do registro."
+    ],
+    [
+     "Dívidas dele pesam.",
+     "O imóvel pode ser penhorado por uma dívida do vendedor."
+    ],
+    [
+     "São dois cartórios.",
+     "A escritura sai no de notas. O registro, no de imóveis."
+    ]
+   ]
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "0juktkOTkpU",
+  "Yfrt333EG0U"
+ ]
+}

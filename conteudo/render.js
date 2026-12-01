@@ -36,7 +36,7 @@ function lamina(l, pg, tot) {
     case 'capa':
       return `<div class=ph style="background-image:url('${foto(l.foto)}')"></div><div class=gc></div>${l.marca ? '<div class=gt></div><div class=mark>Imobiliário Brasil</div>' : ''}<div class=tc><div class=lbl>${esc(l.rotulo)}</div><h1>${esc(l.titulo)}</h1></div>`;
     case 'glossario':
-      return `<div class="ph escuro"></div><div class=mark>Imobiliário Brasil</div><div style="position:absolute;top:430px;left:0;right:0;text-align:center"><div class=lbl style="opacity:.7">Glossário</div><h1 style="font-size:260px;margin-top:10px">${esc(l.termo)}</h1><div style="font-size:30px;line-height:1.5;margin:20px 140px 0;opacity:.85">${esc(l.texto)}</div></div>`;
+      return `<div class="ph escuro"></div><div class=mark>Imobiliário Brasil</div><div style="position:absolute;top:430px;left:0;right:0;text-align:center"><div class=lbl style="opacity:.7">Glossário</div><h1 style="font-size:${l.tamanho || 260}px;margin-top:10px">${esc(l.termo)}</h1><div style="font-size:30px;line-height:1.5;margin:20px 140px 0;opacity:.85">${esc(l.texto)}</div></div>`;
     case 'imagem':
       return `<div class=ph style="background-image:url('${l.arquivo}')"></div>`;
     case 'foto':
