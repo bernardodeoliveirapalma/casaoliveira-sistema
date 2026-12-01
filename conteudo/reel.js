@@ -11,6 +11,7 @@
 //    "editoria": "Arquitetura",        (aparece no topo)
 //    "video": "<link do arquivo do Pixabay>",
 //    "inicio": 0,                      (segundo do vídeo onde começa)
+//    "foco": 0.5,                      (opcional: 0 = esquerda, 1 = direita do vídeo)
 //    "credito": "Vídeo: Nome / Pixabay",
 //    "cenas": [ { "texto": "Por que as casas são *tão coloridas*?", "seg": 3.5 }, ... ],
 //    "musica": "bossa-antigua"          (opcional; ver conteudo/musica/musicas.json;
@@ -169,6 +170,8 @@ async function reel(arq, saida) {
   else ins.push(...img(fim), '-f', 'lavfi', '-t', String(total), '-i', 'anullsrc=channel_layout=stereo:sample_rate=44100');
 
   // Leve zoom lento no vídeo (efeito "Ken Burns") para dar vida
+  // "foco" (0 a 1) escolhe a parte do vídeo deitado que aparece na tela em pé (padrão 0.5 = centro)
+  const foco = Math.min(1, Math.max(0, Number(r.foco ?? 0.5)));
   const zoom = `scale=iw*1.06:ih*1.06,crop=iw/1.06:ih/1.06:(iw-iw/1.06)/2*(1-t/${total}):(ih-ih/1.06)/2`;
   let fc;
   if (emJanela) {
@@ -176,7 +179,7 @@ async function reel(arq, saida) {
       `[0:v]scale=${JAN.w}:${JAN.h}:force_original_aspect_ratio=increase,crop=${JAN.w}:${JAN.h},${zoom},scale=${JAN.w}:${JAN.h},setsar=1,fps=30,trim=duration=${total},setpts=PTS-STARTPTS[vid];` +
       `[papel][vid]overlay=${JAN.x}:${JAN.y}[b0];[1:v]format=rgba[mo];[b0][mo]overlay=0:0:shortest=1[v0]`;
   } else {
-    fc = `[0:v]scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H},${zoom},scale=${W}:${H},setsar=1,fps=30,trim=duration=${total},setpts=PTS-STARTPTS[vid];` +
+    fc = `[0:v]scale=${W}:${H}:force_original_aspect_ratio=increase,crop=${W}:${H}:(iw-ow)*${foco}:(ih-oh)/2,${zoom},scale=${W}:${H},setsar=1,fps=30,trim=duration=${total},setpts=PTS-STARTPTS[vid];` +
       `[1:v]format=rgba[mo];[vid][mo]overlay=0:0:shortest=1[v0]`;
   }
   let ult = 'v0';
