@@ -1,0 +1,77 @@
+{
+ "titulo": "A capital mais barata é a que mais sobe",
+ "tipo": "carrossel",
+ "legenda": "O m² mais barato entre as capitais é também o que mais subiu no último ano.\nAracaju anuncia imóveis a R$ 6.090 por m², o menor valor das 22 capitais do índice FipeZAP. Em 12 meses, o preço subiu 13,35%, a maior alta do país. Na média do Brasil, a alta foi de 5,17%, acima da inflação.\n\nSua cidade está na lista? Salve para consultar depois e mande para quem está procurando imóvel.\n\nAracaju has the cheapest m² among Brazil's capitals and the biggest price rise in 12 months: 13.35%.\n\nFonte: Índice FipeZAP de Venda Residencial (Fipe e Grupo OLX), informe de novembro de 2026, 02/12.\nFotos: Juan Pablo, Caroline Badran / Unsplash. Imagens ilustrativas.\n\n#imobiliariobrasil #mercadoimobiliario #fipezap #aracaju #investimentoimobiliario",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1768568080838-99d3db4ec953?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NXx8dHJvcGljYWwlMjBiZWFjaCUyMGFwYXJ0bWVudCUyMGJ1aWxkaW5nc3xlbnwxfDF8fHwxNzk2MjEyMTM2fDA&ixlib=rb-4.1.0&q=85",
+   "rotulo": "Mercado",
+   "titulo": "A capital mais barata<br>é a que mais sobe",
+   "marca": false
+  },
+  {
+   "t": "numero",
+   "rotulo": "Aracaju",
+   "n": "+13,35%",
+   "titulo": "em 12 meses, com o m²<br>mais barato entre as capitais",
+   "texto": "O metro quadrado anunciado em Aracaju custa R$ 6.090. É o menor valor das 22 capitais do índice FipeZAP. E foi o que mais subiu até novembro."
+  },
+  {
+   "t": "lista",
+   "rotulo": "Alta em 12 meses",
+   "titulo": "As capitais que mais subiram",
+   "itens": [
+    [
+     "Aracaju, +13,35%.",
+     "R$ 6.090 por m²."
+    ],
+    [
+     "Vitória, +12,60%.",
+     "R$ 15.979 por m², o mais caro."
+    ],
+    [
+     "Brasília, +10,72%.",
+     "R$ 10.725 por m²."
+    ],
+    [
+     "Fortaleza, +9,96%.",
+     "R$ 9.804 por m²."
+    ],
+    [
+     "Manaus, +9,49%.",
+     "R$ 7.888 por m²."
+    ]
+   ]
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1792172606555-b20e19f91d9a?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NHx8dHJvcGljYWwlMjBiZWFjaCUyMGFwYXJ0bWVudCUyMGJ1aWxkaW5nc3xlbnwxfDF8fHwxNzk2MjEyMTM2fDA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Juan Pablo / Unsplash",
+   "legenda": "Três das cinco maiores altas estão no litoral."
+  },
+  {
+   "t": "texto",
+   "rotulo": "Brasil",
+   "titulo": "R$ 10.100<br>é o m² médio do país",
+   "texto": "Na média das 56 cidades, o preço subiu 5,17% em 12 meses, acima da inflação de 4,67%. Em novembro, a alta foi de 0,32%, a menor dos últimos três meses.",
+   "foto": "https://images.unsplash.com/photo-1779903726439-5c27e3996c8a?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTR8fGFwYXJ0bWVudCUyMGJhbGNvbnklMjBvY2VhbiUyMHZpZXd8ZW58MXwxfHx8MTc5NjIxMjEzN3ww&ixlib=rb-4.1.0&q=85",
+   "notaFoto": "Foto: Caroline Badran / Unsplash. Imagem ilustrativa."
+  },
+  {
+   "t": "numero",
+   "rotulo": "Para mandar a alguém",
+   "n": "2,6",
+   "titulo": "apartamentos em Aracaju<br>pelo preço de um em Vitória",
+   "texto": "Pelos preços médios, 100 m² custam cerca de R$ 1,6 milhão em Vitória e R$ 609 mil em Aracaju. As duas lideram a alta do ano."
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "ka-_fjlw1ME",
+  "_F1lGKX9TDk",
+  "ZvP3BACL8bg"
+ ]
+}
