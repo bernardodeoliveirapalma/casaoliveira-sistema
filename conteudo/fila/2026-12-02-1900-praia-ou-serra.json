@@ -1,0 +1,64 @@
+{
+ "titulo": "Praia ou serra?",
+ "tipo": "carrossel",
+ "legenda": "Praia ou serra: a escolha que divide toda família em dezembro.\nDe um lado, pé na areia e o mar na janela. Do outro, rede na varanda e o silêncio da montanha.\n\nBeach or mountains? The December question every family argues about.\n\nQual é a sua? Responda aqui embaixo: praia ou serra.\n\nSalve para planejar o verão e mande para quem vai com você.\n\nFotos: Lisha Riabinina, Jessica Wong, Brooke Balentine, Logan Easterling, Rosalie Gdy, Anastashia Nadya Angkasa / Unsplash\n\n#praiaouserra #casadepraia #casadecampo #arquitetura #imobiliariobrasil",
+ "laminas": [
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1711635595664-8ca45f3e7971?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NHx8YmVhY2glMjBob3VzZSUyMHRlcnJhY2UlMjBvY2VhbiUyMHZpZXd8ZW58MXwxfHx8MTc5NjI0ODEwMHww&ixlib=rb-4.1.0&q=85",
+   "texto": "Dezembro chegou.<br>Praia ou serra?",
+   "credito": "Foto: Lisha Riabinina / Unsplash",
+   "altura": 16,
+   "tamanho": 60
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1607206476322-2ad80f691ace?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NHx8YmVhY2glMjBzdW5zZXQlMjBzYW5kJTIwZm9vdHByaW50c3xlbnwxfDF8fHwxNzk2MjQ4MTAyfDA&ixlib=rb-4.1.0&q=85",
+   "texto": "Pé na areia<br>até o sol ir embora.",
+   "credito": "Foto: Jessica Wong / Unsplash",
+   "altura": 16,
+   "tamanho": 60
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1741899366204-0d71d5ecff27?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8aGFtbW9jayUyMHBvcmNoJTIwbW91bnRhaW5zfGVufDF8MXx8fDE3OTYyNDgxMDJ8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "Ou rede na varanda<br>e o verde lá fora.",
+   "credito": "Foto: Brooke Balentine / Unsplash",
+   "altura": 14,
+   "tamanho": 60
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1773033734994-6854cd6ddaea?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NXx8YmVhY2glMjBob3VzZSUyMHRlcnJhY2UlMjBvY2VhbiUyMHZpZXd8ZW58MXwxfHx8MTc5NjI0ODEwMHww&ixlib=rb-4.1.0&q=85",
+   "texto": "Uma varanda alta<br>de frente para o mar.",
+   "credito": "Foto: Logan Easterling / Unsplash",
+   "altura": 15,
+   "tamanho": 60
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1773919686528-99360c25554b?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8OXx8bW91bnRhaW4lMjBob3VzZSUyMHZhbGxleSUyMHZpZXd8ZW58MXwxfHx8MTc5NjI0ODEwMXww&ixlib=rb-4.1.0&q=85",
+   "texto": "Ou acordar<br>acima das nuvens.",
+   "credito": "Foto: Rosalie Gdy / Unsplash",
+   "altura": 16,
+   "tamanho": 60
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1773549302340-94d77f1b78e3?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Nnx8aGFtbW9jayUyMHBvcmNoJTIwbW91bnRhaW5zfGVufDF8MXx8fDE3OTYyNDgxMDJ8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "Praia ou serra?<br>Mande para quem<br>vai com você.",
+   "credito": "Foto: Anastashia Nadya Angkasa / Unsplash",
+   "altura": 12,
+   "tamanho": 60,
+   "assinatura": true
+  }
+ ],
+ "unsplash": [
+  "-1k0g6hoGSw",
+  "DcdwkU35IW0",
+  "zTVGO4IUmJg",
+  "bWEJ0gKwBz4",
+  "kRoPG8rF2r0",
+  "pFJilJt_s_4"
+ ]
+}
