@@ -34,9 +34,18 @@
    "rotulo": "Antes de assinar",
    "titulo": "3 perguntas que evitam surpresa",
    "itens": [
-    ["Tem RIP?", "É o número do imóvel na SPU. Se tem, o terreno é da União."],
-    ["Quem paga?", "Pela lei, o vendedor. Deixe isso escrito no contrato."],
-    ["Já tem a CAT?", "É a certidão da SPU que libera a venda. Sem ela, não há registro."]
+    [
+     "Tem RIP?",
+     "É o número do imóvel na SPU. Se tem, o terreno é da União."
+    ],
+    [
+     "Quem paga?",
+     "Pela lei, o vendedor. Deixe isso escrito no contrato."
+    ],
+    [
+     "Já tem a CAT?",
+     "É a certidão da SPU que libera a venda. Sem ela, não há registro."
+    ]
    ]
   },
   {
@@ -55,5 +64,14 @@
    "t": "fim"
   }
  ],
- "unsplash": ["86pvKAUeXJ4", "TjbQVx5DwMU", "1zg85gkTEQI"]
+ "unsplash": [
+  "86pvKAUeXJ4",
+  "TjbQVx5DwMU",
+  "1zg85gkTEQI"
+ ],
+ "publicado": {
+  "em": "2026-12-03T21:52:49.455Z",
+  "link": "https://www.instagram.com/p/DggI4G2DSwb/",
+  "media_id": "18235067248332441"
+ }
 }
