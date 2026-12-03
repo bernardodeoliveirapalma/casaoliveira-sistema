@@ -1,0 +1,73 @@
+{
+ "titulo": "O banco que mais financiou imóveis em outubro",
+ "tipo": "carrossel",
+ "legenda": "Um banco emprestou mais para comprar imóvel em outubro do que Bradesco e Santander juntos.\nA Caixa liberou R$ 5,79 bilhões em crédito imobiliário com recursos da poupança, alta de 31,8% sobre setembro. No total, os bancos financiaram R$ 15,14 bilhões no mês e 36,7 mil imóveis.\n\nVocê já sabe por qual banco vai financiar? Salve para consultar depois e mande para quem está procurando imóvel.\n\nCaixa led Brazil's savings-funded mortgage lending in October 2026 with R$ 5.79 billion, out of R$ 15.14 billion in total.\n\nFonte: Abecip, balanço do SBPE de outubro de 2026, divulgado em 30/11 (via Portas e Revista Construa).\nFotos: Steeph Almer, Diogo Cardoso, Jake Goossen / Unsplash. Imagens ilustrativas.\n\n#imobiliariobrasil #mercadoimobiliario #financiamentoimobiliario #creditoimobiliario #casapropria",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1635506232643-6c526f97e519?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTF8fG1vZGVybiUyMHJlc2lkZW50aWFsJTIwYnVpbGRpbmclMjBmYWNhZGV8ZW58MXwxfHx8MTc5NjI5ODU1Mnww&ixlib=rb-4.1.0&q=85",
+   "rotulo": "Mercado",
+   "titulo": "Qual banco mais<br>financiou imóveis?",
+   "marca": false
+  },
+  {
+   "t": "numero",
+   "rotulo": "Caixa",
+   "n": "R$ 5,79 bi",
+   "titulo": "em crédito para imóvel<br>só em outubro",
+   "texto": "A Caixa liderou o mês com folga, com alta de 31,8% sobre setembro. Emprestou mais do que Bradesco e Santander juntos."
+  },
+  {
+   "t": "lista",
+   "rotulo": "Outubro de 2026",
+   "titulo": "O ranking dos bancos",
+   "itens": [
+    [
+     "1. Caixa, R$ 5,79 bi.",
+     "Alta de 31,8% sobre setembro."
+    ],
+    [
+     "2. Itaú, R$ 4,11 bi.",
+     "Queda de 10,6%."
+    ],
+    [
+     "3. Bradesco, R$ 3,51 bi.",
+     "Alta de 23,7%."
+    ],
+    [
+     "4. Santander, R$ 1,16 bi.",
+     "Queda de 14,1%."
+    ]
+   ]
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1719258833451-1e47c1498467?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTh8fG1vZGVybiUyMHJlc2lkZW50aWFsJTIwYnVpbGRpbmclMjBmYWNhZGV8ZW58MXwxfHx8MTc5NjI5ODU1Mnww&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Diogo Cardoso / Unsplash",
+   "legenda": "Foram 36,7 mil imóveis financiados em outubro."
+  },
+  {
+   "t": "texto",
+   "rotulo": "O ano",
+   "titulo": "R$ 161,3 bilhões<br>em dez meses",
+   "texto": "De janeiro a outubro, o crédito imobiliário com dinheiro da poupança somou R$ 161,3 bilhões, 27% a mais que no mesmo período de 2025. Foram 456,3 mil imóveis financiados.",
+   "foto": "https://images.unsplash.com/photo-1656122381069-9ec666d95cf1?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTJ8fGJyaWdodCUyMGVtcHR5JTIwYXBhcnRtZW50JTIwbGl2aW5nJTIwcm9vbXxlbnwxfDF8fHwxNzk2Mjk4NTUzfDA&ixlib=rb-4.1.0&q=85",
+   "notaFoto": "Foto: Jake Goossen / Unsplash. Imagem ilustrativa."
+  },
+  {
+   "t": "numero",
+   "rotulo": "Para mandar a alguém",
+   "n": "R$ 7,6 bi",
+   "titulo": "saíram da poupança<br>só em outubro",
+   "texto": "A poupança é a principal fonte do crédito para a casa própria. Quando sai mais dinheiro do que entra, sobra menos para os bancos emprestarem."
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "9vVOlk79rNI",
+  "-y386aOEZqQ",
+  "MM7nD2FjI3U"
+ ]
+}
