@@ -1,0 +1,59 @@
+{
+ "titulo": "A taxa de 5% de quem compra perto do mar",
+ "tipo": "carrossel",
+ "legenda": "Vai comprar um imóvel perto do mar? Pergunte antes se ele está em terreno de marinha.\nNessa faixa, a terra é da União. Na venda, o vendedor paga 5% do valor atualizado do terreno, o laudêmio, e sem a certidão da SPU o cartório não registra o negócio. Vale para praia, mangue e beira de rio onde a maré chega.\n\nVocê já tinha ouvido falar em laudêmio? Salve para consultar depois e mande para quem está procurando imóvel no litoral.\n\nBuying near the sea in Brazil? Land within 33 meters of the 1831 tide line belongs to the Union, and a 5% fee applies on sale.\n\nFonte: Decreto-Lei 2.398/1987, art. 3º; Decreto-Lei 9.760/1946, art. 2º; gov.br, serviço Calcular Laudêmio, 03/12; InfoMoney (Petrópolis).\nFotos: Daniel Begel, Khoi Nguyen, Jonathan Phelps / Unsplash. Imagens ilustrativas.\n\n#imobiliariobrasil #mercadoimobiliario #comprarimovel #laudemio #imovelnapraia",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1785202817636-36eaf3be8404?ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8N3x8c2Vhc2lkZSUyMHZpbGxhJTIwdGVycmFjZXxlbnwxfDF8fHwxNzk2MzM0NTcyfDA&ixlib=rb-4.1.0",
+   "rotulo": "Guia",
+   "titulo": "A taxa de 5%<br>de quem compra<br>perto do mar",
+   "marca": false
+  },
+  {
+   "t": "texto",
+   "escuro": true,
+   "rotulo": "Laudêmio",
+   "titulo": "5% para a União.",
+   "texto": "Em terreno de marinha, quem vende paga à União 5% do valor atualizado do terreno, sem contar a construção. Sem esse pagamento, o cartório não registra a venda."
+  },
+  {
+   "t": "glossario",
+   "termo": "Marinha",
+   "texto": "Faixa de 33 metros contada da linha média da maré de 1831. Pega imóveis de praia, de mangue e de beira de rio onde a maré chega.",
+   "tamanho": 200
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1785230991013-dcd6c048a4a4?ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8c2Vhc2lkZSUyMHZpbGxhJTIwdGVycmFjZXxlbnwxfDF8fHwxNzk2MzM0NTcyfDA&ixlib=rb-4.1.0",
+   "credito": "Foto: Khoi Nguyen / Unsplash",
+   "legenda": "A linha que vale é a do mar de 1831, não a de hoje."
+  },
+  {
+   "t": "lista",
+   "rotulo": "Antes de assinar",
+   "titulo": "3 perguntas que evitam surpresa",
+   "itens": [
+    ["Tem RIP?", "É o número do imóvel na SPU. Se tem, o terreno é da União."],
+    ["Quem paga?", "Pela lei, o vendedor. Deixe isso escrito no contrato."],
+    ["Já tem a CAT?", "É a certidão da SPU que libera a venda. Sem ela, não há registro."]
+   ]
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1788625517580-d85831ec62f2?ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NHx8c2Vhc2lkZSUyMHZpbGxhJTIwdGVycmFjZXxlbnwxfDF8fHwxNzk2MzM0NTcyfDA&ixlib=rb-4.1.0",
+   "credito": "Foto: Jonathan Phelps / Unsplash",
+   "legenda": "Antes da vista, vale olhar a matrícula."
+  },
+  {
+   "t": "texto",
+   "rotulo": "Para mandar a alguém",
+   "titulo": "Em Petrópolis, a taxa vai para a família imperial.",
+   "texto": "Na serra fluminense existe um laudêmio de 2,5% que não vai para a União. Quem recebe é a Companhia Imobiliária de Petrópolis, administrada por descendentes de Dom Pedro II."
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": ["86pvKAUeXJ4", "TjbQVx5DwMU", "1zg85gkTEQI"]
+}
