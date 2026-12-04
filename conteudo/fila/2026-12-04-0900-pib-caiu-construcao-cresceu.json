@@ -1,0 +1,73 @@
+{
+ "titulo": "O PIB caiu. A construção cresceu.",
+ "tipo": "carrossel",
+ "legenda": "A economia do Brasil encolheu no 3º trimestre. A construção cresceu 2%.\nO PIB recuou 0,4% sobre o trimestre anterior, a primeira queda desde 2021. No mesmo período, a construção subiu 2% e as atividades imobiliárias, 0,5%. Quem puxou foi a infraestrutura.\n\nVocê sente esse movimento de obras na sua cidade? Salve para consultar depois e mande para quem está procurando imóvel.\n\nBrazil's GDP fell 0.4% in Q3 2026, while construction grew 2%.\n\nFonte: IBGE, Contas Nacionais do 3º trimestre, divulgadas em 02/12 (via Sinduscon-SP e Portas). Vagas: CBIC com dados do Caged.\nFotos: Juzzepo, Jerry Chen, Mr Catographer / Unsplash. Imagens ilustrativas.\n\n#imobiliariobrasil #mercadoimobiliario #construcaocivil #pib #economiabrasileira",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1758399750112-366c3c804eb7?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTJ8fGNvbnN0cnVjdGlvbiUyMGNyYW5lJTIwYnVpbGRpbmd8ZW58MXwxfHx8MTc5NjM4NDkyMHww&ixlib=rb-4.1.0&q=85",
+   "rotulo": "Notícia",
+   "titulo": "O PIB caiu.<br>A construção cresceu.",
+   "marca": false
+  },
+  {
+   "t": "texto",
+   "escuro": true,
+   "rotulo": "IBGE, 3º trimestre",
+   "titulo": "-0,4% para o país.<br>+2% para as obras.",
+   "texto": "Na comparação com o trimestre anterior, a economia brasileira recuou 0,4%, a primeira queda desde 2021. No mesmo período, o PIB da construção subiu 2%."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1759044814269-f7ba07c97b5a?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTh8fGNvbnN0cnVjdGlvbiUyMGNyYW5lJTIwYnVpbGRpbmd8ZW58MXwxfHx8MTc5NjM4NDkyMHww&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Jerry Chen / Unsplash",
+   "legenda": "Sobre o mesmo trimestre de 2025, a construção também cresceu 2%."
+  },
+  {
+   "t": "lista",
+   "rotulo": "Os números",
+   "titulo": "O imóvel no PIB",
+   "itens": [
+    [
+     "Construção, +2%.",
+     "Sobre o 2º trimestre e sobre um ano antes."
+    ],
+    [
+     "Atividades imobiliárias, +0,5%.",
+     "Aceleraram depois de +0,2% no trimestre anterior."
+    ],
+    [
+     "Construção no ano, +1%.",
+     "De janeiro a setembro, contra 2025."
+    ],
+    [
+     "Investimento, 16,8% do PIB.",
+     "Abaixo dos 17,1% de um ano antes."
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "rotulo": "O que puxou",
+   "titulo": "As obras de<br>infraestrutura",
+   "texto": "Segundo a CBIC, a infraestrutura abriu 77,4 mil vagas formais de janeiro a outubro, 14,35% a mais que em 2025. Para o Sinduscon-SP, obras longas e financiamento estruturado seguraram o setor.",
+   "foto": "https://images.unsplash.com/photo-1787983617082-eeb838d52287?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTV8fGJ1aWxkaW5nJTIwdW5kZXIlMjBjb25zdHJ1Y3Rpb24lMjBjb25jcmV0ZXxlbnwxfDF8fHwxNzk2Mzg0OTIxfDA&ixlib=rb-4.1.0&q=85",
+   "notaFoto": "Foto: Mr Catographer / Unsplash. Imagem ilustrativa."
+  },
+  {
+   "t": "numero",
+   "rotulo": "Para mandar a alguém",
+   "n": "-31,5%",
+   "titulo": "nas vagas da construção<br>de edifícios",
+   "texto": "Esse segmento abriu 58,3 mil vagas de janeiro a outubro, menos que em 2025. Para o Sinduscon-SP, os juros altos chegam às obras com atraso."
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "qr41C8HVToU",
+  "9ZVDJjy5hfA",
+  "HyTvrGJENYs"
+ ]
+}
