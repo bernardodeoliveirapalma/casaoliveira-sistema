@@ -1,0 +1,74 @@
+{
+ "titulo": "Em toda casa de verão tem um desses",
+ "tipo": "carrossel",
+ "legenda": "Em toda casa de verão tem um desses. Qual é você?\nDezembro chegou e a turma já está combinando a casa de praia. Cada um com a sua mania.\n\nEvery summer house has one of these. Which one are you?\n\nConte aqui embaixo qual deles é você e marque quem é o outro.\n\nSalve para lembrar quando a casa estiver cheia e mande para quem vai com você este verão.\n\nFotos: Arno Senoner, Polina Kuzovkova, Pavel Gromov, Alef Morais, Devon Wilson, Abhinav Kumar, Anastase Maragos / Unsplash\n\n#casadepraia #verao #casadeveraneio #arquitetura #imobiliariobrasil",
+ "laminas": [
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1791042377126-c80fc8a88a97?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Nnx8cG9vbCUyMGxvdW5nZXIlMjBzdW1tZXIlMjBob3VzZXxlbnwxfDF8fHwxNzk2NDIwODgxfDA&ixlib=rb-4.1.0&q=85",
+   "texto": "Em toda casa de verão<br>tem um desses.",
+   "credito": "Foto: Arno Senoner / Unsplash",
+   "altura": 14,
+   "tamanho": 58
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1668277155756-0ebb2801f6b4?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8N3x8c3VucmlzZSUyMG9jZWFuJTIwdmlldyUyMHdpbmRvd3xlbnwxfDF8fHwxNzk2NDIwOTA5fDA&ixlib=rb-4.1.0&q=85",
+   "texto": "O que acorda às cinco<br>para ver o sol nascer.",
+   "credito": "Foto: Polina Kuzovkova / Unsplash",
+   "altura": 88,
+   "tamanho": 58
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1783936427570-a52ba3b7e3d4?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Mnx8cG9vbCUyMGxvdW5nZXIlMjBzdW1tZXIlMjBob3VzZXxlbnwxfDF8fHwxNzk2NDIwODgxfDA&ixlib=rb-4.1.0&q=85",
+   "texto": "A que reserva<br>a espreguiçadeira<br>antes do café.",
+   "credito": "Foto: Pavel Gromov / Unsplash",
+   "altura": 66,
+   "tamanho": 48,
+   "lado": "direita"
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1760067537204-fe9b55b2f1b0?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8N3x8cG9vbCUyMGxvdW5nZXIlMjBzdW1tZXIlMjBob3VzZXxlbnwxfDF8fHwxNzk2NDIwODgxfDA&ixlib=rb-4.1.0&q=85",
+   "texto": "O que só sai da piscina<br>quando chamam para comer.",
+   "credito": "Foto: Alef Morais / Unsplash",
+   "altura": 10,
+   "tamanho": 58
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1543244176-a2586eaf1278?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8aGFtbW9jayUyMHZlcmFuZGElMjB0cm9waWNhbHxlbnwxfDF8fHwxNzk2NDIwODg3fDA&ixlib=rb-4.1.0&q=85",
+   "texto": "A que dorme na rede<br>depois do almoço.",
+   "credito": "Foto: Devon Wilson / Unsplash",
+   "altura": 12,
+   "tamanho": 58
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1786687619876-793dc97877f0?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8YmFyYmVjdWUlMjB0ZXJyYWNlJTIwZXZlbmluZ3xlbnwxfDF8fHwxNzk2NDIwODg3fDA&ixlib=rb-4.1.0&q=85",
+   "texto": "E quem segura a conversa<br>até as três da manhã.",
+   "credito": "Foto: Abhinav Kumar / Unsplash",
+   "altura": 14,
+   "tamanho": 58
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1782177261926-29e1cda2af53?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8M3x8YmFyYmVjdWUlMjB0ZXJyYWNlJTIwZXZlbmluZ3xlbnwxfDF8fHwxNzk2NDIwODg3fDA&ixlib=rb-4.1.0&q=85",
+   "texto": "Mande para quem<br>vai com você este verão.",
+   "credito": "Foto: Anastase Maragos / Unsplash",
+   "altura": 16,
+   "tamanho": 58,
+   "assinatura": true
+  }
+ ],
+ "unsplash": [
+  "B9xiVZ05Nao",
+  "fQ7UCoyOddE",
+  "rYpS-Q9JWks",
+  "w1BuW8zMNpw",
+  "cfpSPZQErQc",
+  "sAoEH8c1Mzg",
+  "LOo_IOGgvDk"
+ ]
+}
