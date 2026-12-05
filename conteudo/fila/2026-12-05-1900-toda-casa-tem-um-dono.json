@@ -1,0 +1,68 @@
+{
+ "titulo": "Toda casa tem um dono certo",
+ "tipo": "carrossel",
+ "legenda": "Toda casa tem um dono certo. Para quem você daria cada chave?\nUma é de quem cozinha para todos, outra de quem só quer silêncio, outra de quem vive recebendo os amigos.\n\nEvery house has its right owner. Who would you give each key to?\n\nMarque aqui embaixo quem merece cada uma.\n\nSalve para lembrar o que importa na casa dos sonhos e mande para quem está procurando a sua.\n\nFotos: Alef Morais, Sosey Interiors, Adam Hornyak, João Emanuel, Monique Caraballo, Tuyen Vo / Unsplash\n\n#casadossonhos #arquitetura #designdeinteriores #decoracao #imobiliariobrasil",
+ "laminas": [
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1796152479526-e52be609e493?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTB8fGZyb250JTIwZG9vciUyMG1vZGVybiUyMGhvdXNlfGVufDF8MXx8fDE3OTY1MDcyOTR8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "Toda casa<br>tem um dono certo.",
+   "credito": "Foto: Alef Morais / Unsplash",
+   "altura": 30,
+   "tamanho": 58,
+   "lado": "direita"
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1628797285815-453c1d0d21e3?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8OXx8bGFyZ2UlMjBraXRjaGVuJTIwaXNsYW5kJTIwd29vZHxlbnwxfDF8fHwxNzk2NTA3MjkyfDA&ixlib=rb-4.1.0&q=85",
+   "texto": "Esta, de quem<br>cozinha para<br>a família inteira.",
+   "credito": "Foto: Sosey Interiors / Unsplash",
+   "altura": 12,
+   "tamanho": 50,
+   "cor": "escuro",
+   "lado": "esquerda"
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1627750168257-9a7d3965ef8b?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTJ8fGNhYmluJTIwaW4lMjBmb3Jlc3R8ZW58MXwxfHx8MTc5NjUwNzI5M3ww&ixlib=rb-4.1.0&q=85",
+   "texto": "Esta, de quem só precisa<br>de silêncio.",
+   "credito": "Foto: Adam Hornyak / Unsplash",
+   "altura": 12,
+   "tamanho": 58
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1781370764345-89b32df4705a?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTB8fGhvbWUlMjBvZmZpY2UlMjB3aW5kb3clMjB2aWV3fGVufDF8MXx8fDE3OTY1MDcyOTR8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "Esta, de quem trabalha<br>melhor com vista.",
+   "credito": "Foto: João Emanuel / Unsplash",
+   "altura": 9,
+   "tamanho": 58,
+   "cor": "escuro"
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1738958047430-c27550e3af79?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8b3V0ZG9vciUyMGRpbmluZyUyMHRhYmxlJTIwZnJpZW5kcyUyMHRlcnJhY2UlMjBldmVuaW5nfGVufDF8MXx8fDE3OTY1MDczMDB8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "E esta, de quem recebe<br>os amigos todo sábado.",
+   "credito": "Foto: Monique Caraballo / Unsplash",
+   "altura": 86,
+   "tamanho": 58
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1625552936846-5a68a5bcb839?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTJ8fG91dGRvb3IlMjBkaW5pbmclMjB0YWJsZSUyMGZyaWVuZHMlMjB0ZXJyYWNlJTIwZXZlbmluZ3xlbnwxfDF8fHwxNzk2NTA3MzAwfDA&ixlib=rb-4.1.0&q=85",
+   "texto": "Marque quem merece<br>a chave de cada uma.",
+   "credito": "Foto: Tuyen Vo / Unsplash",
+   "altura": 14,
+   "tamanho": 58,
+   "assinatura": true
+  }
+ ],
+ "unsplash": [
+  "z0cI5Zqr30s",
+  "YABErdnJPGc",
+  "gF-_R38o9V8",
+  "UR-FEOy5RfM",
+  "cTQCOkwFEpM",
+  "Ka5OBDM1fNc"
+ ]
+}
