@@ -1,0 +1,78 @@
+{
+ "titulo": "O que o Brasil mais reformou em casa",
+ "tipo": "carrossel",
+ "legenda": "Reboco e pintura. Foi isso que o Brasil mais reformou em casa no último ano.\nO Reforma Casa Brasil, crédito federal para obras em casa operado pela Caixa, completou um ano com 191.022 contratos e R$ 5,3 bilhões liberados em 5.050 cidades. Revestimento e telhado vêm logo atrás no ranking dos pedidos.\n\nQual reforma está na sua lista? Salve para consultar depois e mande para quem está pensando em reformar.\n\nIn its first year, Brazil's home renovation credit program signed 191,000 contracts. Plaster and paint led the requests.\n\nFonte: Ministério das Cidades e Caixa, balanço de um ano do programa, via Correio Braziliense e Campo Grande News, 03/12.\nFotos: Inside Weather, PJ DC, Grant Ritchie, Valentin Lacoste / Unsplash. Imagens ilustrativas.\n\n#imobiliariobrasil #reformacasabrasil #reforma #casa #mercadoimobiliario",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1567016376408-0226e4d0c1ea?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8cGFpbnRlZCUyMHdhbGwlMjBpbnRlcmlvciUyMG1pbmltYWx8ZW58MXwxfHx8MTc5NjQ3MTQ3OHww&ixlib=rb-4.1.0&q=85",
+   "rotulo": "Notícia",
+   "titulo": "O que o Brasil mais<br>reformou em casa",
+   "marca": false
+  },
+  {
+   "t": "texto",
+   "rotulo": "Primeiro lugar",
+   "titulo": "Reboco e pintura",
+   "texto": "Foram 23,9% dos pedidos no primeiro ano do Reforma Casa Brasil, o crédito federal para obras em casa, em 191.022 contratos.",
+   "foto": "https://images.unsplash.com/photo-1660583789352-60e19e7841db?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTJ8fHBhaW50ZWQlMjB3YWxsJTIwaW50ZXJpb3IlMjBtaW5pbWFsfGVufDF8MXx8fDE3OTY0NzE0Nzh8MA&ixlib=rb-4.1.0&q=85",
+   "notaFoto": "Foto: PJ DC / Unsplash. Imagem ilustrativa.",
+   "alturaFoto": 640
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1614598632980-35ee54daa5b9?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8Y2VyYW1pYyUyMHRpbGVzJTIwd2FsbHxlbnwxfDF8fHwxNzk2NDcxNDc5fDA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Grant Ritchie / Unsplash",
+   "legenda": "2º lugar: revestimento, com 15,4% dos pedidos."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1778159158693-138d8c91bb60?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8OXx8dGVycmFjb3R0YSUyMHJvb2YlMjB0aWxlcyUyMGhvdXNlfGVufDF8MXx8fDE3OTY0NzE0Nzl8MA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Valentin Lacoste / Unsplash",
+   "legenda": "3º lugar: telhado ou forro, com 13,1%."
+  },
+  {
+   "t": "lista",
+   "rotulo": "O ranking",
+   "titulo": "Do 4º ao 8º lugar",
+   "itens": [
+    [
+     "Novo cômodo.",
+     "10,1% dos pedidos."
+    ],
+    [
+     "Reforma de um cômodo.",
+     "9,8%."
+    ],
+    [
+     "Portas e janelas.",
+     "8,3%."
+    ],
+    [
+     "Instalação elétrica.",
+     "6,5%."
+    ],
+    [
+     "Energia solar.",
+     "4,3%, entre placas e aquecimento."
+    ]
+   ]
+  },
+  {
+   "t": "numero",
+   "rotulo": "Para mandar a alguém",
+   "n": "R$ 5,3 bi",
+   "titulo": "em crédito para reformar,<br>em um ano",
+   "texto": "Foram 191 mil contratos em 5.050 cidades, em todos os estados. Sudeste e Nordeste somam quase 60% deles."
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "Uxqlfigh6oE",
+  "S1A6Sl2joMc",
+  "QvTJYfO93-c",
+  "1aS-ZnGIFFI"
+ ]
+}
