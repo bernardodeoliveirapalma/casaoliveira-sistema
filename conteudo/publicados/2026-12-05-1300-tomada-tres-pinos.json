@@ -1,0 +1,40 @@
+{
+ "titulo": "Por que a tomada brasileira tem três pinos",
+ "tipo": "reel",
+ "legenda": "Por que a tomada do Brasil tem três pinos?\nAntes dela, o país convivia com mais de 12 tipos de plugue e 8 de tomada. O padrão atual, da norma NBR 14136, passou a valer de vez em julho de 2011, quando as lojas deixaram de vender aparelhos com plugue antigo. O terceiro pino faz o papel do fio-terra e ajuda a evitar choques, desde que a instalação da casa tenha aterramento.\n\nBrazil's three-pin socket replaced more than 12 plug types and became mandatory in stores in 2011.\n\nVocê ainda tem adaptador em casa? Salve para consultar depois e mande para quem vai reformar.\n\nFonte: Crea-SC e Inmetro, consultados em 5/12.\nVídeo ilustrativo: birlaojasvis / Pixabay\n\nMúsica: \"Wallpaper\", Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#tomadadetrespinos #instalacaoeletrica #reforma #casabrasileira #imobiliariobrasil",
+ "roteiro": {
+  "estilo": "cinema",
+  "editoria": "Casa",
+  "video": "https://cdn.pixabay.com/video/2024/02/15/200666-913478685_large.mp4",
+  "inicio": 0,
+  "credito": "Vídeo: birlaojasvis / Pixabay",
+  "musica": "wallpaper",
+  "cenas": [
+   {
+    "texto": "Por que a tomada brasileira tem *três pinos*?",
+    "seg": 3
+   },
+   {
+    "rotulo": "Casa",
+    "texto": "Antes dela, o Brasil tinha *mais de 12 tipos* de plugue.",
+    "seg": 3.5
+   },
+   {
+    "texto": "O terceiro pino é o *fio-terra*. Ele ajuda a *evitar choques*.",
+    "seg": 3.5
+   },
+   {
+    "texto": "Ainda tem adaptador em casa? *Mande para quem vai reformar*.",
+    "seg": 3
+   }
+  ]
+ },
+ "pixabay": [
+  200666
+ ],
+ "publicado": {
+  "em": "2026-12-05T15:53:13.845Z",
+  "link": "https://www.instagram.com/reel/DgkpRiZTqbd/",
+  "media_id": "17870141088679758"
+ }
+}
