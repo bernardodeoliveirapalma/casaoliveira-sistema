@@ -1,0 +1,67 @@
+{
+ "titulo": "O que o nome do seu bairro quer dizer",
+ "tipo": "carrossel",
+ "legenda": "Você diz o nome do seu bairro todo dia. Sabe o que ele quer dizer?\nMuitos endereços do Brasil vêm de palavras indígenas e guardam como o lugar era antes da cidade chegar.\n\nMany Brazilian neighborhood names come from Indigenous words. Do you know what yours means?\n\nConte aqui embaixo o nome do seu bairro e marque quem mora em um deles.\n\nSalve para lembrar e mande para quem mora em um desses lugares.\n\nFontes: Dicionário de palavras brasileiras de origem indígena, de Clóvis Chiaradia (via Gazeta do Povo); Sesc São Paulo; Curso de Tupi Antigo, USP; Diário do Rio. Consultadas em 6/12.\nFotos: Jonathan Borba, Bruno Thethe, Ambroise NICOLAO, Rogério S., Zdeněk Macháček, natalia menin / Unsplash\n\n#tupi #nomesdelugares #saopaulo #riodejaneiro #imobiliariobrasil",
+ "laminas": [
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1777669212762-de6afa30dac7?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTF8fG1pc3R5JTIwbW91bnRhaW5zJTIwc2VhJTIwYnJhemlsfGVufDF8MXx8fDE3OTY1OTM3NDd8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "Você diz o nome<br>do seu bairro todo dia.<br>Sabe o que ele significa?",
+   "credito": "Foto: Jonathan Borba / Unsplash",
+   "altura": 17,
+   "tamanho": 56
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1639618650270-9909d74a92fe?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTB8fG1pc3R5JTIwbW91bnRhaW5zJTIwc2VhJTIwYnJhemlsfGVufDF8MXx8fDE3OTY1OTM3NDd8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "Paranapiacaba:<br>lugar de onde<br>se vê o mar.",
+   "credito": "Foto: Bruno Thethe / Unsplash",
+   "altura": 20,
+   "cor": "escuro"
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1704993468731-b50367a46b20?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NHx8aWJpcmFwdWVyYSUyMHBhcmt8ZW58MXwxfHx8MTc5NjU5Mzc0Nnww&ixlib=rb-4.1.0&q=85",
+   "texto": "Ibirapuera:<br>lugar que já foi mato.",
+   "credito": "Foto: Ambroise NICOLAO / Unsplash",
+   "altura": 22
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1615693283290-e89e781a926f?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NHx8dGlqdWNhJTIwZm9yZXN0JTIwcmlvfGVufDF8MXx8fDE3OTY1OTM3NDd8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "Tijuca: brejo.<br>Ao pé da letra,<br>água podre.",
+   "credito": "Foto: Rogério S. / Unsplash",
+   "altura": 21,
+   "cor": "escuro",
+   "tamanho": 50,
+   "lado": "esquerda"
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1552728089-57bdde30beb3?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8bWFyYWNhbmElMjBwYXJyb3R8ZW58MXwxfHx8MTc5NjU5Mzc0OHww&ixlib=rb-4.1.0&q=85",
+   "texto": "Maracanã:<br>nome de uma ave<br>parecida com<br>papagaio.",
+   "credito": "Foto: Zdeněk Macháček / Unsplash",
+   "altura": 50,
+   "tamanho": 52,
+   "lado": "esquerda"
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1698724683993-5747925300ec?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Mnx8bWlzdHklMjBtb3VudGFpbnMlMjBzZWElMjBicmF6aWx8ZW58MXwxfHx8MTc5NjU5Mzc0N3ww&ixlib=rb-4.1.0&q=85",
+   "texto": "Mande para quem<br>mora em um deles.",
+   "credito": "Foto: natalia menin / Unsplash",
+   "altura": 8,
+   "assinatura": true,
+   "cor": "escuro",
+   "tamanho": 56
+  }
+ ],
+ "unsplash": [
+  "aJtJRqSeoow",
+  "Q0mUn_Ql--c",
+  "oiP8ZrpErkM",
+  "HEJnN1ijS4Q",
+  "OlKkCmToXEs",
+  "MCFhot0Xm9U"
+ ]
+}
