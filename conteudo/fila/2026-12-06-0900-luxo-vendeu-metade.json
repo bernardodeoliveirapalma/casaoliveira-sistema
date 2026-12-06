@@ -1,0 +1,66 @@
+{
+ "titulo": "O luxo vendeu metade. E ficou mais caro.",
+ "tipo": "carrossel",
+ "legenda": "São Paulo vendeu menos da metade dos apartamentos de luxo de um ano antes. E o metro quadrado subiu.\nNo 2º trimestre de 2026, a cidade vendeu 1.082 unidades acima de R$ 2 milhões, contra 2.226 no mesmo período de 2025. Os lançamentos caíram 60,8%. Mesmo assim, o m² entre R$ 2 e 5 milhões subiu 20,8%, e acima de R$ 5 milhões chegou a R$ 40.628.\n\nVocê esperava preço em alta com venda em baixa? Salve para consultar depois e mande para quem está procurando imóvel.\n\nLuxury apartment sales in São Paulo fell by half in Q2 2026, while prices per m² rose up to 20.8%.\n\nFonte: Brain Inteligência Estratégica, Panorama do Mercado Imobiliário de Luxo, via CNN Brasil (03/12) e Portas (04/12). Média da cidade: Índice FipeZAP, novembro de 2026.\nFotos: David Kristianto, Pierre Châtel-Innocenti, Franco Debartolo / Unsplash. Imagens ilustrativas.\n\n#imobiliariobrasil #mercadoimobiliario #imoveisdeluxo #altopadrao #saopaulo",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1760611655728-f5f0279ed611?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8M3x8bHV4dXJ5JTIwYXBhcnRtZW50JTIwaW50ZXJpb3IlMjBjaXR5JTIwdmlld3xlbnwxfDF8fHwxNzk2NTU3ODEzfDA&ixlib=rb-4.1.0&q=85",
+   "rotulo": "Mercado",
+   "titulo": "O luxo vendeu metade.<br>E ficou mais caro.",
+   "marca": false
+  },
+  {
+   "t": "texto",
+   "escuro": true,
+   "rotulo": "São Paulo, 2º trimestre",
+   "titulo": "1.082 apartamentos<br>acima de R$ 2 milhões",
+   "texto": "Foi o que a cidade vendeu entre abril e junho de 2026. No mesmo período de 2025, foram 2.226. O luxo caiu de 6,3% para 2,6% das unidades vendidas na capital."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1561196470-073aadc339e3?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Nnx8aGlnaCUyMHJpc2UlMjBhcGFydG1lbnQlMjBidWlsZGluZyUyMGZhY2FkZXxlbnwxfDF8fHwxNzk2NTU3ODEzfDA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Pierre Châtel-Innocenti / Unsplash",
+   "legenda": "De R$ 2 a 5 milhões, o m² subiu 20,8% em um ano: de R$ 17.608 para R$ 21.273."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1785535573662-417e82193598?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTl8fGx1eHVyeSUyMHBlbnRob3VzZSUyMGxpdmluZyUyMHJvb218ZW58MXwxfHx8MTc5NjU1NzgxMnww&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Franco Debartolo / Unsplash",
+   "legenda": "Acima de R$ 5 milhões, a alta foi de 11,8%. O m² médio chegou a R$ 40.628."
+  },
+  {
+   "t": "texto",
+   "rotulo": "Menos prédios novos",
+   "titulo": "Lançamentos<br>caíram 60,8%",
+   "texto": "Foram 1.109 unidades de luxo lançadas no trimestre, contra 2.827 um ano antes. O valor total lançado, corrigido pela inflação da construção, caiu de R$ 10,8 bilhões para R$ 5,8 bilhões."
+  },
+  {
+   "t": "lista",
+   "rotulo": "Para mandar a alguém",
+   "titulo": "Quanto custam<br>100 m² em São Paulo",
+   "itens": [
+    [
+     "De R$ 2 a 5 milhões.",
+     "Cerca de R$ 2,1 milhões, pelo m² médio da faixa."
+    ],
+    [
+     "Acima de R$ 5 milhões.",
+     "Cerca de R$ 4,1 milhões."
+    ],
+    [
+     "Média da cidade.",
+     "Cerca de R$ 1,2 milhão, a R$ 12.290 o m² anunciado em novembro."
+    ]
+   ]
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "urczA5aOLcc",
+  "9umJW7riFIs",
+  "09wQcnwCFaE"
+ ]
+}
