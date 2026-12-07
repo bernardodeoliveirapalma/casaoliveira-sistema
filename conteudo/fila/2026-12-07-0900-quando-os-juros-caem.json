@@ -1,0 +1,57 @@
+{
+ "titulo": "Quando os juros da casa própria caem?",
+ "tipo": "carrossel",
+ "legenda": "Quando os juros da casa própria vão cair? Pelo mercado, devagar.\nA Selic está em 13,75% ao ano e o Copom faz quarta (9) a última reunião de 2026. A expectativa é de manutenção. No Boletim Focus desta segunda, os economistas preveem 13,75% no fim de 2026, 13% no fim de 2027 e 11% no fim de 2028.\n\nVocê está esperando os juros caírem para comprar? Salve para consultar depois e mande para quem está procurando imóvel.\n\nBrazil's Selic rate is at 13.75%. The market sees 13% by end of 2027 and 11% by end of 2028.\n\nFonte: Banco Central, Boletim Focus de 07/12 (via InfoMoney e Brasil 247, 07/12). Copom: Investidor10, 07/12.\nFotos: Yegor Agapov, olga safronova, Alex Kalinin / Unsplash. Imagens ilustrativas.\n\n#imobiliariobrasil #mercadoimobiliario #financiamentoimobiliario #selic #copom",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1786367082637-d84f86795075?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Mnx8aG91c2UlMjBrZXlzJTIwbmV3JTIwaG9tZXxlbnwxfDF8fHwxNzk2NjQ0MTQ3fDA&ixlib=rb-4.1.0&q=85",
+   "rotulo": "Mercado",
+   "titulo": "Quando os juros<br>da casa própria caem?",
+   "marca": false
+  },
+  {
+   "t": "texto",
+   "escuro": true,
+   "rotulo": "A resposta curta",
+   "titulo": "Devagar.<br>E não nesta quarta.",
+   "texto": "A Selic está em 13,75% ao ano. O Copom se reúne nos dias 8 e 9, na última reunião de 2026, e o mercado espera que a taxa fique onde está."
+  },
+  {
+   "t": "numero",
+   "rotulo": "Boletim Focus, 7 de dezembro",
+   "n": "13,75%",
+   "titulo": "No fim de 2026",
+   "texto": "É a previsão dos economistas para o fim deste ano. A mesma de hoje, sem mudança há quatro semanas."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1796255056554-316455a91f0e?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8N3x8bW9kZXJuJTIwYXBhcnRtZW50JTIwYnVpbGRpbmclMjBmYWNhZGUlMjBibHVlJTIwc2t5fGVufDF8MXx8fDE3OTY2NDQxNDh8MA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: olga safronova / Unsplash",
+   "legenda": "Para o fim de 2027, o mercado prevê 13%. Um corte pequeno em um ano inteiro."
+  },
+  {
+   "t": "numero",
+   "rotulo": "Para mandar a alguém",
+   "n": "11%",
+   "titulo": "No fim de 2028",
+   "texto": "Foi a única previsão de juros que caiu nesta semana: antes era 11,25%. Juros bem mais baixos ficam para daqui a dois anos."
+  },
+  {
+   "t": "texto",
+   "rotulo": "Por que tão devagar",
+   "titulo": "A inflação<br>ainda pesa",
+   "texto": "O mercado prevê inflação de 5,18% em 2026. A meta é 3%, com teto de 4,5%. Enquanto os preços não desacelerarem, o Banco Central tende a manter os juros altos.",
+   "foto": "https://images.unsplash.com/photo-1761792434687-929a1e68e35e?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTJ8fG1vZGVybiUyMGFwYXJ0bWVudCUyMGJ1aWxkaW5nJTIwZmFjYWRlJTIwYmx1ZSUyMHNreXxlbnwxfDF8fHwxNzk2NjQ0MTQ4fDA&ixlib=rb-4.1.0&q=85",
+   "notaFoto": "Foto: Alex Kalinin / Unsplash. Imagem ilustrativa."
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "-kMWrF7hpoI",
+  "98ijgs3aiQk",
+  "Tiv8jqQTGBc"
+ ]
+}
