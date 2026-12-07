@@ -1,0 +1,81 @@
+{
+ "titulo": "Escolha uma janela para acordar amanhã",
+ "tipo": "carrossel",
+ "legenda": "Seis janelas. Você só pode acordar em uma.\nMar, piscina, mata, serra, campo ou cidade: cada uma diz um pouco do jeito que você quer morar.\n\nSix windows, one morning. Which one is yours?\n\nComente o número da sua janela.\n\nSalve para sonhar depois e mande para quem acordaria com você.\n\nFotos: Lieana Slapinsh, Colton Jones, Arno Senoner, Daniela Lim, Nora Jane Long, Clay Banks, Konrad Nowacki, Ting Chen / Unsplash. Imagens ilustrativas.\n\n#imobiliariobrasil #casacomvista #arquitetura #designdeinteriores",
+ "laminas": [
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1758983065583-9cea714214f9?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTF8fHdpbmRvdyUyMG1vdW50YWluJTIwdmlldyUyMGNhYmlufGVufDF8MXx8fDE3OTY2ODAwOTB8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "Escolha uma janela<br>para acordar amanhã.",
+   "credito": "Foto: Lieana Slapinsh / Unsplash",
+   "altura": 7,
+   "tamanho": 56
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1721369483526-62f48a00b949?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8d2luZG93JTIwdmlldyUyMGJlZHJvb20lMjBvY2VhbnxlbnwxfDF8fHwxNzk2NjgwMDg1fDA&ixlib=rb-4.1.0&q=85",
+   "texto": "1.<br>O mar entrando<br>pelo quarto.",
+   "credito": "Foto: Colton Jones / Unsplash",
+   "altura": 27,
+   "lado": "esquerda",
+   "tamanho": 56
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1690832307571-d78b5d346651?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8M3x8d2luZG93JTIwdmlldyUyMGJlZHJvb20lMjBvY2VhbnxlbnwxfDF8fHwxNzk2NjgwMDg1fDA&ixlib=rb-4.1.0&q=85",
+   "texto": "2.<br>A piscina<br>logo depois da porta.",
+   "credito": "Foto: Arno Senoner / Unsplash",
+   "altura": 27,
+   "tamanho": 56
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1769256050030-e30bfc946d83?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8d2luZG93JTIwdmlldyUyMHJhaW5mb3Jlc3R8ZW58MXwxfHx8MTc5NjY4MDA5MXww&ixlib=rb-4.1.0&q=85",
+   "texto": "3.<br>A mata inteira<br>dentro da sala.",
+   "credito": "Foto: Daniela Lim / Unsplash",
+   "altura": 85,
+   "lado": "esquerda",
+   "tamanho": 56
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1724093121167-a598e122f831?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Mnx8d2luZG93JTIwdmlldyUyMHJhaW5mb3Jlc3R8ZW58MXwxfHx8MTc5NjY4MDA5MXww&ixlib=rb-4.1.0&q=85",
+   "texto": "4.<br>A serra coberta<br>de nuvem.",
+   "credito": "Foto: Nora Jane Long / Unsplash",
+   "altura": 26
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1786800093021-b161b57d5546?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTZ8fHdpbmRvdyUyMG1vdW50YWluJTIwdmlldyUyMGNhYmlufGVufDF8MXx8fDE3OTY2ODAwOTB8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "5.<br>O campo aberto<br>e nenhum barulho.",
+   "credito": "Foto: Clay Banks / Unsplash",
+   "altura": 8,
+   "tamanho": 54
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1782061817552-d13a799de52f?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NXx8Y2l0eSUyMHNreWxpbmUlMjB2aWV3JTIwZnJvbSUyMGFwYXJ0bWVudCUyMHdpbmRvd3xlbnwxfDF8fHwxNzk2NjgwMTEzfDA&ixlib=rb-4.1.0&q=85",
+   "texto": "6.<br>A cidade acordando<br>lá embaixo.",
+   "credito": "Foto: Konrad Nowacki / Unsplash",
+   "altura": 86
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1777377371875-07ec5f6ce8c6?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8OHx8d2luZG93JTIwdmlldyUyMHJhaW5mb3Jlc3R8ZW58MXwxfHx8MTc5NjY4MDA5MXww&ixlib=rb-4.1.0&q=85",
+   "texto": "Comente o número.<br>E mande para quem<br>acordaria com você.",
+   "credito": "Foto: Ting Chen / Unsplash",
+   "altura": 22,
+   "assinatura": true
+  }
+ ],
+ "unsplash": [
+  "YHmPerpuxE0",
+  "OfLluwPamI0",
+  "czm7vvObNJs",
+  "jnY9SsqTYHQ",
+  "wwH6jbOYs8U",
+  "_te8wacu5Lk",
+  "xE25DO_AEsI",
+  "PbjDN1d4-Qg"
+ ]
+}
