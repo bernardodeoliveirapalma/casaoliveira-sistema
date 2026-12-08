@@ -1,0 +1,57 @@
+{
+ "titulo": "Lançamentos para a classe média caíram 36%",
+ "tipo": "carrossel",
+ "legenda": "Os lançamentos de imóveis para a classe média caíram 36% em 2026, até novembro.\nE as construtoras já falam em menos prédios novos em 2027. Juros altos, crédito caro, obra mais cara e falta de mão de obra pesam na conta. O Minha Casa, Minha Vida segue mais protegido, com recursos públicos.\n\nVocê pretende comprar na planta no ano que vem? Conta aqui. Salve para consultar depois e mande para quem está procurando imóvel.\n\nBuilders in Brazil plan fewer launches in 2027 after middle-class launches fell 36% this year.\n\nFonte: Folha de S.Paulo, via A Tarde e Portas, 07/12. SindusCon-SP, Abrainc e FGV Ibre (Índice de Confiança da Construção e INCC-M de novembro).\nFotos: Vladimir Litvinov, Frida wang, Jerry Chen / Unsplash. Imagens ilustrativas.\n\n#imobiliariobrasil #mercadoimobiliario #construcaocivil #lancamentosimobiliarios #imovelnaplanta",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1793626601481-a04f9c3f277b?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTh8fGJ1aWxkaW5nJTIwc2l0ZSUyMGNyYW5lJTIwc3Vuc2V0fGVufDF8MXx8fDE3OTY3MzA1MTV8MA&ixlib=rb-4.1.0&q=85",
+   "rotulo": "Mercado",
+   "titulo": "Lançamentos para<br>a classe média<br>caíram 36%",
+   "marca": false
+  },
+  {
+   "t": "numero",
+   "rotulo": "Janeiro a novembro de 2026",
+   "n": "−36%",
+   "titulo": "Menos prédios novos",
+   "texto": "Foi a queda dos lançamentos voltados à classe média no ano, segundo a Folha. Para 2027, construtoras e entidades do setor preveem um freio ainda maior."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1785836109312-cd443adcd018?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTV8fGJ1aWxkaW5nJTIwc2l0ZSUyMGNyYW5lJTIwc3Vuc2V0fGVufDF8MXx8fDE3OTY3MzA1MTV8MA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Frida wang / Unsplash",
+   "legenda": "A retração já chega também aos imóveis econômicos."
+  },
+  {
+   "t": "texto",
+   "escuro": true,
+   "rotulo": "Por que o freio",
+   "titulo": "Juros altos.<br>Obra mais cara.",
+   "texto": "Crédito caro e famílias endividadas seguram as vendas. Do outro lado, o custo da construção subiu 6,77% em doze meses, pelo INCC-M, e falta mão de obra nos canteiros."
+  },
+  {
+   "t": "numero",
+   "rotulo": "Para mandar a alguém",
+   "n": "1 em 5",
+   "titulo": "Vendas desfeitas",
+   "texto": "Segundo a Abrainc, uma em cada cinco vendas de imóveis foi desfeita em 2026. É o distrato: o comprador desiste e o contrato é cancelado."
+  },
+  {
+   "t": "texto",
+   "rotulo": "O que muda para quem compra",
+   "titulo": "Menos opções<br>na planta",
+   "texto": "Com menos lançamentos, a escolha de imóveis novos tende a ficar menor. O SindusCon-SP calcula que uma jornada de trabalho menor pode subir de 6% a 7% o custo de cada unidade, e parte disso pode chegar ao preço.",
+   "foto": "https://images.unsplash.com/photo-1759044814280-e2b98b9609a6?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MjB8fGFwYXJ0bWVudCUyMGJ1aWxkaW5nJTIwY29uc3RydWN0aW9ufGVufDF8MXx8fDE3OTY3MzA1MTR8MA&ixlib=rb-4.1.0&q=85",
+   "notaFoto": "Foto: Jerry Chen / Unsplash. Imagem ilustrativa."
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "nQbggOj32wA",
+  "8rZCPBgDKE4",
+  "1P9LTegjY2k"
+ ]
+}
