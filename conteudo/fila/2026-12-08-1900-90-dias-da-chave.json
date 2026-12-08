@@ -1,0 +1,73 @@
+{
+ "titulo": "Os 90 dias que começam na chave",
+ "tipo": "carrossel",
+ "legenda": "Pegou a chave do imóvel novo? Um prazo de 90 dias começou a contar.\nPelo Código de Defesa do Consumidor, defeito fácil de ver em imóvel novo precisa ser reclamado em até 90 dias da entrega. Por isso a vistoria é o momento de olhar tudo com calma, testar e anotar antes de assinar.\n\nQual teste você nunca tinha pensado em fazer? Salve para levar na sua vistoria e mande para quem vai receber as chaves.\n\nGot the keys to a new home in Brazil? You have 90 days to report visible defects, and the builder answers for structural safety for 5 years.\n\nFonte: Código de Defesa do Consumidor (Lei 8.078/1990), art. 26; Código Civil, art. 618; Idec e Rádio Itatiaia, 08/12.\nFotos: Caroline Badran, Zane Persaud, tommao wang, Steffen Lemmerzahl / Unsplash. Imagens ilustrativas.\n\n#imobiliariobrasil #imovelnovo #vistoriadeimovel #comprarimovel #mercadoimobiliario",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1779903726781-7d2ccb810558?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8N3x8bGFyZ2UlMjB3aW5kb3clMjBhcGFydG1lbnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2NzY2NTAxfDA&ixlib=rb-4.1.0&q=85",
+   "rotulo": "Guia",
+   "titulo": "Os 90 dias<br>que começam<br>na chave",
+   "marca": false
+  },
+  {
+   "t": "texto",
+   "escuro": true,
+   "rotulo": "Vistoria",
+   "titulo": "Defeito à vista:<br>90 dias.",
+   "texto": "Em imóvel novo, você tem 90 dias, contados da entrega, para reclamar de defeitos fáceis de ver. Passado o prazo, fica bem mais difícil. Por isso a vistoria vale tanto."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1635286771551-9d7241ce7811?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8bWluaW1hbCUyMGJhdGhyb29tJTIwZmF1Y2V0fGVufDF8MXx8fDE3OTY3NjY1MDB8MA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Zane Persaud / Unsplash",
+   "legenda": "01. Abra todas as torneiras e dê descarga ao mesmo tempo. Olhe a pressão e procure vazamento embaixo da pia."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1793193500752-6d7df74e7708?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NHx8bGFyZ2UlMjB3aW5kb3clMjBhcGFydG1lbnQlMjBsaWdodHxlbnwxfDF8fHwxNzk2NzY2NTAxfDA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: tommao wang / Unsplash",
+   "legenda": "02. Abra e feche cada janela e cada porta. Nada pode raspar, emperrar ou deixar luz passar pela fresta."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1698824241382-677abdbee593?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NHx8ZW1wdHklMjBuZXclMjBhcGFydG1lbnQlMjBpbnRlcmlvcnxlbnwxfDF8fHwxNzk2NzY2NTAwfDA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Steffen Lemmerzahl / Unsplash",
+   "legenda": "03. Acenda a lanterna do celular rente à parede e ao piso. Ela mostra cada ondulação e cada risco."
+  },
+  {
+   "t": "lista",
+   "rotulo": "Leve na vistoria",
+   "titulo": "Mais três testes rápidos",
+   "itens": [
+    [
+     "Tomadas.",
+     "Leve um carregador e teste uma por uma."
+    ],
+    [
+     "Ralos.",
+     "Jogue água no box e na sacada. Ela tem de correr para o ralo."
+    ],
+    [
+     "Por escrito.",
+     "Anote tudo no termo de vistoria, com foto e data, antes de assinar."
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "rotulo": "Para mandar a alguém",
+   "titulo": "A estrutura tem<br>5 anos de garantia.",
+   "texto": "Pela solidez e segurança da obra, o Código Civil dá 5 anos de garantia. E o defeito escondido tem outra regra: os 90 dias só começam a contar quando ele aparece."
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "jaz2BueLsEc",
+  "CCSfXSTAXXQ",
+  "HK5oQSndIyM",
+  "yDCIq2gePYg"
+ ]
+}
