@@ -1,0 +1,61 @@
+{
+ "titulo": "IOF novo pode subir sua parcela?",
+ "tipo": "carrossel",
+ "legenda": "Um imposto novo pode chegar à parcela de quem financia imóvel.\nNa segunda (7), o governo anunciou IOF sobre novas aplicações em LCI, LCA, CRI, CRA e debêntures incentivadas, a partir de 2027. A LCI é uma das fontes de dinheiro do crédito imobiliário. Por isso as incorporadoras fizeram as contas.\n\nIn English: Brazil plans a new IOF tax on real estate and agribusiness credit notes, which developers say could raise mortgage rates.\n\nVocê pretende financiar um imóvel em 2027?\nSalve para consultar depois e mande para quem está procurando imóvel.\n\nFonte: InfoMoney, 7/12; Abrainc via Folha, 8/12.\nFotos: the blowup, Jonathan Cooper / Unsplash\n\n#imobiliariobrasil #financiamentoimobiliario #mercadoimobiliario #casapropria #lci",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1603090067595-c3febef4765f?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8N3x8YXBhcnRtZW50JTIwYmFsY29uaWVzJTIwZmFjYWRlfGVufDF8MXx8fDE3OTY4MTY5NTB8MA&ixlib=rb-4.1.0&q=85",
+   "rotulo": "Mercado",
+   "titulo": "IOF novo pode<br>subir sua parcela?",
+   "marca": false
+  },
+  {
+   "t": "texto",
+   "escuro": true,
+   "rotulo": "O anúncio de 7 de dezembro",
+   "titulo": "LCI e LCA<br>vão pagar IOF",
+   "texto": "O governo vai cobrar IOF sobre novas aplicações em LCI, LCA, CRI, CRA e debêntures incentivadas, a partir de 2027. Hoje esses títulos não pagam Imposto de Renda. O que já está aplicado fica de fora."
+  },
+  {
+   "t": "numero",
+   "rotulo": "Segundo o ministro da Fazenda",
+   "n": "5%",
+   "titulo": "É o peso da cobrança",
+   "texto": "O IOF vai equivaler a 5% de Imposto de Renda sobre o rendimento, disse Dario Durigan. A mudança deve vir por decreto, sem passar pelo Congresso."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1795875128725-22028ffbfe77?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NXx8ZW1wdHklMjBhcGFydG1lbnQlMjBsaXZpbmclMjByb29tJTIwd2luZG93fGVufDF8MXx8fDE3OTY4MTY5NTB8MA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Jonathan Cooper / Unsplash",
+   "legenda": "E a casa própria? LCI e LIG já respondem por 58% do dinheiro do financiamento com recursos da poupança. Em 2021 eram 21%."
+  },
+  {
+   "t": "numero",
+   "rotulo": "Nas contas da Abrainc",
+   "n": "+0,7",
+   "titulo": "ponto percentual nos juros",
+   "texto": "É quanto a taxa final de quem financia pode subir, segundo a associação das incorporadoras. Quem capta mais caro tende a emprestar mais caro."
+  },
+  {
+   "t": "texto",
+   "rotulo": "O que vale agora",
+   "titulo": "Nada muda<br>por enquanto",
+   "texto": "O decreto ainda não foi publicado e o percentual exato não saiu. Quem já tem LCI ou LCA não é afetado. Quem vai financiar pode comparar o custo efetivo total em mais de um banco."
+  },
+  {
+   "t": "numero",
+   "rotulo": "Para mandar a quem quer comprar",
+   "n": "1,4 mi",
+   "titulo": "de compradores a menos",
+   "texto": "É quantas pessoas perderiam a chance de comprar um imóvel, nas contas da Abrainc. A entidade também estima 611 mil empregos a menos no setor e na economia."
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "0jZilXxI0HE",
+  "d3e-xvAKTK8"
+ ]
+}
