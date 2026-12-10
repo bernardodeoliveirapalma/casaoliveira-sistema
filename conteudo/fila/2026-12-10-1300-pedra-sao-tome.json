@@ -1,0 +1,21 @@
+{
+ "titulo": "A pedra mineira da beira da piscina",
+ "tipo": "reel",
+ "legenda": "Por que tanta borda de piscina no Brasil usa a mesma pedra clara?\nÉ a pedra São Tomé, um quartzito tirado da serra no Sul de Minas, em São Thomé das Letras, Luminárias e Três Corações. Ela reflete a luz do sol e por isso esquenta pouco, além de ser antiderrapante. Por isso aparece tanto em áreas descobertas e em volta de piscinas. Em 9 de julho de 2024, o INPI reconheceu a região com Denominação de Origem, o selo que liga um produto ao lugar de onde ele vem.\n\nSão Tomé stone, a quartzite from southern Minas Gerais, stays cool in the sun and has had a protected designation of origin since 2024.\n\nA sua piscina tem? Salve para consultar depois e mande para quem vai reformar a área externa.\n\nFontes: Agência Minas (governo de Minas Gerais) e Olhar Digital, com dados do INPI, consultados em 10/12.\nVídeo ilustrativo: nuwaus / Pixabay\n\n#pedrasaotome #arquiteturabrasileira #piscina #areaexterna #imobiliariobrasil",
+ "roteiro": {
+  "estilo": "cinema",
+  "editoria": "Material",
+  "video": "https://cdn.pixabay.com/video/2024/05/02/210339_large.mp4",
+  "inicio": 13,
+  "credito": "Vídeo: nuwaus / Pixabay",
+  "musica": "bossa-antigua",
+  "cenas": [
+   {"texto": "Por que tanta piscina tem *borda de pedra clara*?", "seg": 3.5},
+   {"rotulo": "Material", "texto": "É a *pedra São Tomé*, um quartzito do *Sul de Minas*.", "seg": 3.5},
+   {"texto": "Ela *reflete o sol* e esquenta pouco. E é *antiderrapante*.", "seg": 3.5},
+   {"texto": "Desde *2024*, a região tem *selo de origem* do INPI.", "seg": 3.5},
+   {"texto": "A sua piscina tem? *Salve* e mande para quem *vai reformar*.", "seg": 3.5}
+  ]
+ },
+ "pixabay": [210339]
+}
