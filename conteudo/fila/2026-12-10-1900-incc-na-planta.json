@@ -1,0 +1,76 @@
+{
+ "titulo": "Na planta, R$ 500 mil viraram R$ 533 mil",
+ "tipo": "carrossel",
+ "legenda": "Comprou na planta? O saldo que falta pagar também cresce enquanto o prédio sobe.\nQuem faz isso é o INCC, o índice da FGV que mede o custo da construção. Em 12 meses até novembro, ele subiu 6,77%. Num saldo de R$ 500 mil, são cerca de R$ 33,8 mil a mais. É correção, não juros, e vale até a entrega das chaves.\n\nVocê já sabia quanto o INCC pesa na sua conta? Salve para consultar antes de assinar e mande para quem está comprando na planta.\n\nBuying off-plan in Brazil? Your balance is adjusted by the INCC construction cost index until delivery: up 6.77% in the 12 months to November 2026.\n\nFonte: FGV IBRE (INCC-M), via Banco Central, série 7456, consultada em 10/12; Rádio Itatiaia, 18/05. Simulação simples, sem juros.\nFotos: Mariano Baraldi, Mathias Reding / Unsplash. Imagens ilustrativas.\n\n#imobiliariobrasil #imovelnaplanta #incc #comprarimovel #mercadoimobiliario",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1611893208029-8bae3dd78bff?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTB8fGFwYXJ0bWVudCUyMGJ1aWxkaW5nJTIwdW5kZXIlMjBjb25zdHJ1Y3Rpb258ZW58MXwxfHx8MTc5NjkzOTQ2Mnww&ixlib=rb-4.1.0&q=85",
+   "rotulo": "Investimento",
+   "titulo": "Na planta,<br>R$ 500 mil viraram<br>R$ 533 mil",
+   "marca": false
+  },
+  {
+   "t": "texto",
+   "escuro": true,
+   "rotulo": "A conta",
+   "titulo": "6,77% em<br>12 meses.",
+   "texto": "Foi quanto o INCC subiu de dezembro de 2025 a novembro de 2026. Um saldo de R$ 500 mil corrigido por ele no período chega a cerca de R$ 533,8 mil. Simulação simples, sem juros."
+  },
+  {
+   "t": "glossario",
+   "termo": "INCC",
+   "texto": "Índice Nacional de Custo da Construção. A FGV calcula todo mês quanto sobem materiais, serviços e mão de obra das obras no país."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1615461476249-718ef8bc369c?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NHx8YXBhcnRtZW50JTIwYnVpbGRpbmclMjB1bmRlciUyMGNvbnN0cnVjdGlvbnxlbnwxfDF8fHwxNzk2OTM5NDYyfDA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Mathias Reding / Unsplash",
+   "legenda": "Durante a obra, o saldo devido à construtora costuma subir com o INCC. É correção do valor, não cobrança de juros."
+  },
+  {
+   "t": "numero",
+   "rotulo": "Prazo",
+   "n": "01",
+   "titulo": "Vale só até a chave.",
+   "texto": "O índice corrige o saldo no período de obra. Com o Habite-se e a entrega, o restante é quitado ou vai para o financiamento, com as regras do novo contrato."
+  },
+  {
+   "t": "numero",
+   "rotulo": "Ritmo",
+   "n": "02",
+   "titulo": "Abril pesou mais.",
+   "texto": "O mês mais caro de 2026 foi abril, com alta de 1,04%. Em novembro, o índice subiu 0,30%. Por isso a parcela muda de um mês para o outro."
+  },
+  {
+   "t": "lista",
+   "rotulo": "Antes de assinar",
+   "titulo": "Pergunte no contrato",
+   "itens": [
+    [
+     "Qual INCC.",
+     "M, DI ou 10 mudam o período de coleta."
+    ],
+    [
+     "O que corrige.",
+     "Só o saldo ou também as parcelas da obra."
+    ],
+    [
+     "Até quando.",
+     "A correção pelo INCC termina na entrega."
+    ],
+    [
+     "Sua margem.",
+     "Some a correção ao planejamento, não só o preço."
+    ]
+   ]
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "a08GO4UMpzw",
+  "BhctH6b8hdA"
+ ]
+}
