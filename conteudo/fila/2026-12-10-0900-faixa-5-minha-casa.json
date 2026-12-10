@@ -1,0 +1,66 @@
+{
+ "titulo": "Minha Casa Minha Vida de R$ 1 milhão?",
+ "tipo": "carrossel",
+ "legenda": "O Minha Casa, Minha Vida pode chegar a imóveis de mais de R$ 1 milhão.\nNa quarta (9), a Abrainc, associação das incorporadoras, disse que vai voltar a propor ao governo uma Faixa 5 no programa. A ideia é atender famílias com renda de até R$ 21 mil, com dinheiro do Fundo Social do Pré-Sal. Ainda é só uma proposta: não há projeto, juros ou data.\n\nIn English: Brazil's homebuilders want a new tier of the Minha Casa, Minha Vida housing program for homes above R$ 600,000.\n\nSua família caberia na Faixa 5?\nSalve para consultar depois e mande para quem está procurando imóvel.\n\nFonte: Estadão/Broadcast, 9/12; InfoMoney, 10/12.\nFotos: Felipe Coelho, Juan Pablo / Unsplash. Imagens ilustrativas.\n\n#imobiliariobrasil #minhacasaminhavida #casapropria #financiamentoimobiliario #mercadoimobiliario",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1742607296627-93f5ca6de610?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Nnx8ZmFtaWx5JTIwaG91c2UlMjBicmF6aWwlMjBleHRlcmlvcnxlbnwxfDF8fHwxNzk2OTAzNDU5fDA&ixlib=rb-4.1.0&q=85",
+   "rotulo": "Notícia",
+   "titulo": "Minha Casa Minha Vida<br>de R$ 1 milhão?",
+   "marca": false
+  },
+  {
+   "t": "texto",
+   "escuro": true,
+   "rotulo": "A proposta de 9 de dezembro",
+   "titulo": "Uma Faixa 5<br>para a classe média",
+   "texto": "A Abrainc, que reúne as incorporadoras, quer uma nova faixa no programa para imóveis acima de R$ 600 mil. Pelo relato do Estadão, a renda familiar iria até R$ 21 mil e o imóvel, até R$ 1,2 milhão."
+  },
+  {
+   "t": "lista",
+   "rotulo": "Como ficaria o programa",
+   "titulo": "De faixa em faixa",
+   "itens": [
+    [
+     "Faixas 1 a 3.",
+     "Renda de até R$ 9,6 mil. Dinheiro do FGTS."
+    ],
+    [
+     "Faixa 4, desde 2025.",
+     "Renda de até R$ 13 mil, imóvel de até R$ 600 mil e juros de 10% ao ano."
+    ],
+    [
+     "Faixa 5, a proposta.",
+     "Renda de até R$ 21 mil e imóvel de até R$ 1,2 milhão."
+    ]
+   ]
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1764258777814-5a6ecb9a63b9?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTJ8fG1vZGVybiUyMGFwYXJ0bWVudCUyMGJ1aWxkaW5nJTIwc3VubGlnaHR8ZW58MXwxfHx8MTc5NjkwMzQ2MHww&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Juan Pablo / Unsplash",
+   "legenda": "O programa já responde por quase 60% dos lançamentos do mercado imobiliário."
+  },
+  {
+   "t": "texto",
+   "rotulo": "De onde viria o dinheiro",
+   "titulo": "Do pré-sal,<br>não do FGTS",
+   "texto": "A Faixa 4 já usa o Fundo Social do Pré-Sal, e a Faixa 5 seguiria o mesmo caminho. Para a Abrainc, quem procura imóvel entre R$ 600 mil e R$ 1,2 milhão hoje paga juros muito altos."
+  },
+  {
+   "t": "texto",
+   "escuro": true,
+   "rotulo": "Para mandar a quem quer comprar",
+   "titulo": "Ainda não vale.<br>Mas vale acompanhar.",
+   "texto": "Não há projeto nem data. Juros, renda e teto ainda serão discutidos: o InfoMoney fala em imóveis de até R$ 1,4 milhão. A Abrainc diz que vai retomar a conversa com o governo."
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "ldBB8F_paiQ",
+  "_ZBO2aiCUHU"
+ ]
+}
