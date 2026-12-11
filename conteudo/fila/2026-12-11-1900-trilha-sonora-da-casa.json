@@ -1,0 +1,70 @@
+{
+ "titulo": "Toda casa brasileira tem uma trilha sonora",
+ "tipo": "carrossel",
+ "legenda": "Feche os olhos. Dá para saber que é casa só pelo barulho.\nChuva no vidro, café passando, panela de pressão no domingo e as cigarras anunciando o verão. A casa brasileira se reconhece de ouvido.\n\nComente o som que faltou na sua.\n\nEvery Brazilian home has its own soundtrack: summer rain, fresh coffee, Sunday lunch and cicadas.\n\nFotos: daniel santoso, Ezgi Deliklitas, Magnus Jonasson, Jeremiah Niengor, Kawê Rodrigues, Logan Easterling, Tama Yogi / Unsplash\n\nSalve para lembrar depois e mande para quem sente falta de casa.\n\n#imobiliariobrasil #casabrasileira #lardocelar #arquiteturabrasileira #vidaemcasa",
+ "laminas": [
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1762637445456-14f216989ddb?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8OHx8dHJvcGljYWwlMjBob3VzZSUyMGdhcmRlbnxlbnwxfDF8fHwxNzk3MDI1ODUwfDA&ixlib=rb-4.1.0&q=85",
+   "texto": "Toda casa<br>brasileira tem<br>trilha sonora.",
+   "credito": "Foto: daniel santoso / Unsplash",
+   "altura": 14,
+   "lado": "direita",
+   "tamanho": 58
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1664274706747-7e671d8b574a?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTB8fHJhaW4lMjB3aW5kb3clMjBob3VzZXxlbnwxfDF8fHwxNzk3MDI1ODEwfDA&ixlib=rb-4.1.0&q=85",
+   "texto": "A chuva de verão<br>batendo no vidro<br>no fim da tarde.",
+   "credito": "Foto: Ezgi Deliklitas / Unsplash",
+   "altura": 18
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1766747021051-b2d2e8610883?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8N3x8Y29mZmVlJTIwa2l0Y2hlbiUyMG1vcm5pbmclMjBsaWdodHxlbnwxfDF8fHwxNzk3MDI1ODExfDA&ixlib=rb-4.1.0&q=85",
+   "texto": "O café passando<br>antes de a casa acordar.",
+   "credito": "Foto: Magnus Jonasson / Unsplash",
+   "altura": 14
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1774415108927-ab76336ca9c8?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTJ8fGNvZmZlZSUyMGtpdGNoZW4lMjBtb3JuaW5nJTIwbGlnaHR8ZW58MXwxfHx8MTc5NzAyNTgxMXww&ixlib=rb-4.1.0&q=85",
+   "texto": "A panela de pressão<br>avisando que é domingo.",
+   "credito": "Foto: Jeremiah Niengor / Unsplash",
+   "altura": 14
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1785245647183-6ab9ddf670a1?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTF8fGhhbW1vY2slMjB2ZXJhbmRhfGVufDF8MXx8fDE3OTcwMjU4MTF8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "As cigarras<br>dizendo que o verão chegou.",
+   "credito": "Foto: Kawê Rodrigues / Unsplash",
+   "altura": 6
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1787419559815-e2a3623355bb?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NXx8aG91c2UlMjB0ZXJyYWNlJTIwc3Vuc2V0JTIwbWluaW1hbHxlbnwxfDF8fHwxNzk3MDI1OTEwfDA&ixlib=rb-4.1.0&q=85",
+   "texto": "O portão abrindo<br>e alguém gritando \"cheguei\".",
+   "credito": "Foto: Logan Easterling / Unsplash",
+   "altura": 8
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1781183955329-6edb3d53b8d9?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8OHx8aG91c2UlMjB0ZXJyYWNlJTIwc3Vuc2V0JTIwbWluaW1hbHxlbnwxfDF8fHwxNzk3MDI1OTEwfDA&ixlib=rb-4.1.0&q=85",
+   "texto": "Qual som<br>faltou?<br>Mande para<br>quem sente<br>falta de casa.",
+   "credito": "Foto: Tama Yogi / Unsplash",
+   "altura": 24,
+   "lado": "direita",
+   "tamanho": 52,
+   "assinatura": true
+  }
+ ],
+ "unsplash": [
+  "itjK6nyblTc",
+  "bKoe1CJ6de8",
+  "WMUUNtH3hNk",
+  "JF18WwAXvP4",
+  "t0-pY5BKJCY",
+  "esZd2KqlQaE",
+  "MDcdQahADo4"
+ ]
+}
