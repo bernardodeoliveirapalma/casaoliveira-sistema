@@ -1,0 +1,55 @@
+{
+ "titulo": "O IPTU de Brasília ia subir 20%",
+ "tipo": "carrossel",
+ "legenda": "O IPTU de Brasília podia subir até 20% em 2027. Vai subir no máximo 4,91%.\nNa quarta (9), a Câmara Legislativa do DF aprovou uma emenda que troca o teto de 20% pela inflação do INPC. Vale para imóveis sem obra nem mudança de uso. O governo queria aproximar o valor dos imóveis, base do imposto, do preço de mercado.\n\nO IPTU da sua cidade subiu muito nos últimos anos? Conta aqui. Salve para consultar depois e mande para quem tem imóvel em Brasília.\n\nBrasília's 2027 property tax increase was capped at 4.91%, down from a proposed 20%.\n\nFonte: Correio Braziliense e Metrópoles, 09 e 10/12. Sou Brasília, 09/12. STJ, Súmula 160.\nFotos: Gabriel Tiveron, Luis Felipe Lins / Unsplash. Imagens ilustrativas.\n\n#imobiliariobrasil #mercadoimobiliario #iptu #brasilia #impostos",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1720650154225-ab0dbdf78d2c?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTN8fGJyYXNpbGlhJTIwYXJjaGl0ZWN0dXJlfGVufDF8MXx8fDE3OTY5ODk4ODR8MA&ixlib=rb-4.1.0&q=85",
+   "rotulo": "Notícia",
+   "titulo": "O IPTU de Brasília<br>ia subir 20%",
+   "marca": false
+  },
+  {
+   "t": "numero",
+   "rotulo": "Aprovado em 9 de dezembro",
+   "n": "4,91%",
+   "titulo": "É o novo teto para 2027",
+   "texto": "A Câmara Legislativa do DF trocou o limite de 20% por 4,91%. A emenda teve apoio quase unânime: só um deputado votou contra."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1596750812220-b058883c7f65?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTZ8fGJyYXNpbGlhJTIwYXJjaGl0ZWN0dXJlfGVufDF8MXx8fDE3OTY5ODk4ODR8MA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Luis Felipe Lins / Unsplash",
+   "legenda": "4,91% é o INPC, a inflação de novembro de 2025 a outubro de 2026."
+  },
+  {
+   "t": "lista",
+   "rotulo": "Quem paga quanto",
+   "titulo": "Nem todo imóvel<br>entra no teto",
+   "itens": [
+    ["Sem obra nem mudança de uso.", "Sobe no máximo 4,91%."],
+    ["Com área nova ou outro uso.", "Fica fora desse limite."],
+    ["Valor final.", "Cada imóvel só conhece o seu no lançamento oficial, em maio de 2027."]
+   ]
+  },
+  {
+   "t": "numero",
+   "rotulo": "Na prática",
+   "n": "R$ 181",
+   "titulo": "A diferença num<br>IPTU de R$&nbsp;1.200",
+   "texto": "Com o teto de 20%, ele podia ir a R$ 1.440. Com 4,91%, fica em até R$ 1.258,92. Exemplo sem a taxa de limpeza (TLP)."
+  },
+  {
+   "t": "texto",
+   "escuro": true,
+   "rotulo": "Para mandar a alguém",
+   "titulo": "Vale para<br>a sua cidade",
+   "texto": "A prefeitura não pode subir o IPTU por decreto acima da inflação oficial. Aumento maior precisa de lei aprovada pelos vereadores. É o que diz a Súmula 160 do STJ."
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": ["fYy4SWxcgOs", "CVbAcETwNIc"]
+}
