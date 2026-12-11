@@ -28,9 +28,18 @@
    "rotulo": "Quem paga quanto",
    "titulo": "Nem todo imóvel<br>entra no teto",
    "itens": [
-    ["Sem obra nem mudança de uso.", "Sobe no máximo 4,91%."],
-    ["Com área nova ou outro uso.", "Fica fora desse limite."],
-    ["Valor final.", "Cada imóvel só conhece o seu no lançamento oficial, em maio de 2027."]
+    [
+     "Sem obra nem mudança de uso.",
+     "Sobe no máximo 4,91%."
+    ],
+    [
+     "Com área nova ou outro uso.",
+     "Fica fora desse limite."
+    ],
+    [
+     "Valor final.",
+     "Cada imóvel só conhece o seu no lançamento oficial, em maio de 2027."
+    ]
    ]
   },
   {
@@ -51,5 +60,13 @@
    "t": "fim"
   }
  ],
- "unsplash": ["fYy4SWxcgOs", "CVbAcETwNIc"]
+ "unsplash": [
+  "fYy4SWxcgOs",
+  "CVbAcETwNIc"
+ ],
+ "publicado": {
+  "em": "2026-12-11T12:01:43.908Z",
+  "link": "https://www.instagram.com/p/DgzrmIjDbD6/",
+  "media_id": "18135597973700762"
+ }
 }
