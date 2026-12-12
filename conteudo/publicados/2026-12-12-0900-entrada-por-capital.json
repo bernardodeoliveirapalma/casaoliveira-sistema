@@ -15,11 +15,26 @@
    "rotulo": "20% de entrada num apê de 40 m²",
    "titulo": "Onde a entrada<br>pesa mais",
    "itens": [
-    ["Vitória.", "R$ 127.832"],
-    ["Florianópolis.", "R$ 109.976"],
-    ["São Paulo.", "R$ 98.320"],
-    ["Curitiba.", "R$ 93.368"],
-    ["Rio de Janeiro.", "R$ 91.568"]
+    [
+     "Vitória.",
+     "R$ 127.832"
+    ],
+    [
+     "Florianópolis.",
+     "R$ 109.976"
+    ],
+    [
+     "São Paulo.",
+     "R$ 98.320"
+    ],
+    [
+     "Curitiba.",
+     "R$ 93.368"
+    ],
+    [
+     "Rio de Janeiro.",
+     "R$ 91.568"
+    ]
    ]
   },
   {
@@ -33,11 +48,26 @@
    "rotulo": "20% de entrada num apê de 40 m²",
    "titulo": "Onde a entrada<br>pesa menos",
    "itens": [
-    ["Aracaju.", "R$ 48.720"],
-    ["Teresina.", "R$ 49.152"],
-    ["Natal.", "R$ 51.496"],
-    ["Campo Grande.", "R$ 51.592"],
-    ["Cuiabá.", "R$ 57.912"]
+    [
+     "Aracaju.",
+     "R$ 48.720"
+    ],
+    [
+     "Teresina.",
+     "R$ 49.152"
+    ],
+    [
+     "Natal.",
+     "R$ 51.496"
+    ],
+    [
+     "Campo Grande.",
+     "R$ 51.592"
+    ],
+    [
+     "Cuiabá.",
+     "R$ 57.912"
+    ]
    ]
   },
   {
@@ -57,5 +87,14 @@
    "t": "fim"
   }
  ],
- "unsplash": ["LIMsbquHur0", "LQnH1F-zf_U", "o6Qwcv-abjs"]
+ "unsplash": [
+  "LIMsbquHur0",
+  "LQnH1F-zf_U",
+  "o6Qwcv-abjs"
+ ],
+ "publicado": {
+  "em": "2026-12-12T11:55:16.783Z",
+  "link": "https://www.instagram.com/p/Dg2Pp3AjFpO/",
+  "media_id": "18668244097000983"
+ }
 }
