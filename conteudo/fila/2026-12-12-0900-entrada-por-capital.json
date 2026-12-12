@@ -1,0 +1,61 @@
+{
+ "titulo": "Quanto juntar para a entrada do imóvel?",
+ "tipo": "carrossel",
+ "legenda": "Quanto juntar para dar entrada num apê de 40 m²? Depende muito da capital.\nUm levantamento da construtora Vanguard usou o preço médio do m² do FipeZAP de novembro e simulou 20% de entrada em 22 capitais. Vitória lidera, com R$ 127.832. Aracaju tem a menor, R$ 48.720. É uma estimativa: o valor real depende do imóvel e do banco.\n\nQuanto custa a entrada na sua cidade? Conta aqui. Salve para consultar depois e mande para quem está procurando imóvel.\n\nA 20% down payment on a 40 m² apartment ranges from R$ 48,720 in Aracaju to R$ 127,832 in Vitória.\n\nFonte: Diário do Pará, 10/12, com levantamento da Vanguard. FipeZAP, novembro de 2026.\nFotos: Yimeng Zhao, Claiton Conto, Kiwihug / Unsplash. Imagens ilustrativas.\n\n#imobiliariobrasil #mercadoimobiliario #primeiroimovel #financiamentoimobiliario #fipezap",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1764726331220-b323be2b57b5?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8ZW1wdHklMjBhcGFydG1lbnQlMjBzdW5saWdodHxlbnwxfDF8fHwxNzk3MDc2Mjg0fDA&ixlib=rb-4.1.0&q=85",
+   "rotulo": "Mercado",
+   "titulo": "Quanto juntar para<br>a entrada do imóvel?",
+   "marca": false
+  },
+  {
+   "t": "lista",
+   "rotulo": "20% de entrada num apê de 40 m²",
+   "titulo": "Onde a entrada<br>pesa mais",
+   "itens": [
+    ["Vitória.", "R$ 127.832"],
+    ["Florianópolis.", "R$ 109.976"],
+    ["São Paulo.", "R$ 98.320"],
+    ["Curitiba.", "R$ 93.368"],
+    ["Rio de Janeiro.", "R$ 91.568"]
+   ]
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1636226834970-12bcfc769efd?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTB8fGZsb3JpYW5vcG9saXN8ZW58MXwxfHx8MTc5NzA3NjI4NXww&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Claiton Conto / Unsplash",
+   "legenda": "Florianópolis tem o segundo m² mais caro entre as capitais: R$ 13.747."
+  },
+  {
+   "t": "lista",
+   "rotulo": "20% de entrada num apê de 40 m²",
+   "titulo": "Onde a entrada<br>pesa menos",
+   "itens": [
+    ["Aracaju.", "R$ 48.720"],
+    ["Teresina.", "R$ 49.152"],
+    ["Natal.", "R$ 51.496"],
+    ["Campo Grande.", "R$ 51.592"],
+    ["Cuiabá.", "R$ 57.912"]
+   ]
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1648624219254-1adcd4e49bc6?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Mnx8ZW1wdHklMjBhcGFydG1lbnQlMjBzdW5saWdodHxlbnwxfDF8fHwxNzk3MDc2Mjg0fDA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Kiwihug / Unsplash",
+   "legenda": "A conta: preço médio do m² no FipeZAP de novembro, vezes 40 m², com 20% de entrada."
+  },
+  {
+   "t": "texto",
+   "escuro": true,
+   "rotulo": "Para mandar a alguém",
+   "titulo": "Uma entrada,<br>meio apartamento",
+   "texto": "A entrada de um apê de 40 m² em Vitória, R$ 127.832, paga mais da metade de um apê inteiro do mesmo tamanho em Aracaju, que sai por R$ 243.600."
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": ["LIMsbquHur0", "LQnH1F-zf_U", "o6Qwcv-abjs"]
+}
