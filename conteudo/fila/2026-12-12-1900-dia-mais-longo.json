@@ -1,0 +1,82 @@
+{
+ "titulo": "O dia mais longo do ano não é igual para todos",
+ "tipo": "carrossel",
+ "legenda": "No dia mais longo do ano, Porto Alegre ganha quase duas horas de sol a mais que Belém.\nDia 21 de dezembro começa o verão. Quanto mais ao sul, mais tarde o sol se põe. Perto da linha do Equador, o dia quase não muda.\n\nA que horas o sol se põe aí na sua cidade? Comente.\n\nSalve para planejar o jantar na varanda e mande para quem vai ver o pôr do sol com você.\n\nOn December 21, the longest day of the year, Porto Alegre gets almost two more hours of daylight than Belém.\n\nFonte: timeanddate.com, horários de nascer e pôr do sol para 21/12/2026, consultados em 12/12.\nImagens ilustrativas. Fotos: Aalo Lens, Kiệt Nguyễn, Doğukan Şahin, Menna Ahmed, Maxim Hopman, Ben Koorengevel, Arno Senoner, Andre Gaulin / Unsplash\n\n#solsticiodeverao #verao #pordosol #casacomvista #imobiliariobrasil",
+ "laminas": [
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1758192838598-a1de4da5dcaf?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8cG9vbCUyMHZpbGxhJTIwc3Vuc2V0fGVufDF8MXx8fDE3OTcxMTIzMDN8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "Dia 21 é o dia<br>mais longo do ano.<br>Mas não para todos.",
+   "credito": "Foto: Aalo Lens / Unsplash",
+   "altura": 16,
+   "tamanho": 54
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1774286743266-ec4b53c4558d?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8N3x8Z29sZGVuJTIwaG91ciUyMGJhbGNvbnl8ZW58MXwxfHx8MTc5NzExMjMwMnww&ixlib=rb-4.1.0&q=85",
+   "texto": "Porto Alegre:<br>14 horas e 5 minutos de sol.<br>Ele só se põe às 19h25.",
+   "credito": "Foto: Kiệt Nguyễn / Unsplash",
+   "altura": 16,
+   "tamanho": 54
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1562407184-c5428fdf2cd1?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8OHx8cG9vbCUyMHZpbGxhJTIwc3Vuc2V0fGVufDF8MXx8fDE3OTcxMTIzMDN8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "Florianópolis:<br>13 horas e 53 minutos.<br>Sol até as 19h09.",
+   "credito": "Foto: Doğukan Şahin / Unsplash",
+   "altura": 12,
+   "tamanho": 54
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1723907193785-08d436e8934e?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8OHx8bGl2aW5nJTIwcm9vbSUyMHdpbmRvdyUyMHN1bnNldHxlbnwxfDF8fHwxNzk3MTEyMzA0fDA&ixlib=rb-4.1.0&q=85",
+   "texto": "São Paulo:<br>13 horas e 35 minutos.<br>Sol até as 18h52.",
+   "credito": "Foto: Menna Ahmed / Unsplash",
+   "altura": 12,
+   "tamanho": 54
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1789235812405-81938075758b?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTF8fHBvb2wlMjB2aWxsYSUyMHN1bnNldHxlbnwxfDF8fHwxNzk3MTEyMzAzfDA&ixlib=rb-4.1.0&q=85",
+   "texto": "Rio de Janeiro:<br>13 horas e 33 minutos.<br>Sol até as 18h37.",
+   "credito": "Foto: Maxim Hopman / Unsplash",
+   "altura": 10,
+   "tamanho": 54
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1777919541982-dcb34c146a2d?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTJ8fHBvb2wlMjB2aWxsYSUyMHN1bnNldHxlbnwxfDF8fHwxNzk3MTEyMzAzfDA&ixlib=rb-4.1.0&q=85",
+   "texto": "Fortaleza:<br>12 horas e 20 minutos.<br>O sol se põe às 17h42.",
+   "credito": "Foto: Ben Koorengevel / Unsplash",
+   "altura": 18,
+   "tamanho": 54
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1598911096723-af003b4ea77a?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NHx8c3Vuc2V0JTIwdGVycmFjZSUyMGhvdXNlfGVufDF8MXx8fDE3OTcxMTIzMDJ8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "Belém:<br>12 horas e 12 minutos.<br>Quase um dia comum.",
+   "credito": "Foto: Arno Senoner / Unsplash",
+   "altura": 7,
+   "tamanho": 50
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1571955172340-7d38927e32df?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTF8fGdvbGRlbiUyMGhvdXIlMjBiYWxjb255fGVufDF8MXx8fDE3OTcxMTIzMDJ8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "Comente a hora do pôr do sol<br>na sua cidade. E mande para quem<br>vai ver o dia 21 com você.",
+   "credito": "Foto: Andre Gaulin / Unsplash",
+   "altura": 14,
+   "tamanho": 54,
+   "assinatura": true
+  }
+ ],
+ "unsplash": [
+  "7Gd07IjiO7s",
+  "T3huOMxpay0",
+  "noTm22Pz25g",
+  "oIy0fthtUaw",
+  "zXSoDKNtuSc",
+  "S5vNFHAHdtI",
+  "WFzfX_n7qv4",
+  "WUAiVCph1AE"
+ ]
+}
