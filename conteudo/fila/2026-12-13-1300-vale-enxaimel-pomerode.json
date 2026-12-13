@@ -1,0 +1,22 @@
+{
+ "titulo": "O vale com 50 casas que parecem da Alemanha",
+ "tipo": "reel",
+ "legenda": "Existe um vale em Santa Catarina com cerca de 50 casas que parecem da Alemanha.\nFicam em Pomerode, na Rota do Enxaimel: 16 km de campos com casas de madeira aparente e tijolo, erguidas pela técnica que os imigrantes alemães trouxeram há uns 150 anos. A rota é protegida pelo Iphan como patrimônio histórico e paisagístico. Em 2021, a ONU Turismo escolheu Testo Alto, a vila do caminho, entre as melhores vilas turísticas do mundo.\n\nVocê moraria numa casa assim? Conta aqui.\nSalve para a próxima viagem e mande para quem ama casa antiga.\n\nPomerode, in southern Brazil, keeps about 50 protected half-timbered houses along a 16 km valley route.\n\nFonte: ONU Turismo (Best Tourism Villages), 2/12/2021 e página de Testo Alto, consultadas em 13/12.\nVídeo: Kilofon / Pixabay (imagem ilustrativa)\n\n#imobiliariobrasil #pomerode #arquiteturabrasileira #santacatarina #patrimoniohistorico",
+ "roteiro": {
+  "estilo": "cinema",
+  "editoria": "Arquitetura",
+  "video": "https://cdn.pixabay.com/video/2019/02/28/21718-320725543_large.mp4",
+  "inicio": 0,
+  "foco": 0.05,
+  "credito": "Vídeo: Kilofon / Pixabay",
+  "musica": "dreamer",
+  "cenas": [
+   {"texto": "Existe um vale no Brasil com *50 casas* que parecem da *Alemanha*.", "seg": 3.5},
+   {"rotulo": "Pomerode, SC", "texto": "Ficam na *Rota do Enxaimel*, ao longo de *16 km* de campos.", "seg": 3.5},
+   {"rotulo": "Enxaimel", "texto": "Madeira *à mostra* e tijolo, técnica dos *imigrantes alemães*.", "seg": 3.5},
+   {"rotulo": "Patrimônio", "texto": "Em 2021, a ONU Turismo pôs a vila entre as *melhores do mundo*.", "seg": 3.5},
+   {"texto": "Você moraria aqui? *Salve* para a *próxima viagem*.", "seg": 3.5}
+  ]
+ },
+ "pixabay": [21718]
+}
