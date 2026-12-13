@@ -1,0 +1,89 @@
+{
+ "titulo": "A casa também tira férias",
+ "tipo": "carrossel",
+ "legenda": "Antes de fechar a porta e sair de férias, a casa pede seis cuidados.\nÁgua e gás fechados, tomadas livres, cozinha limpa, armário arejado, vasos sem água parada e alguém de olho. Assim ela espera você do jeito que deixou.\n\nQual desses você sempre esquece? Comente.\n\nSalve para conferir na véspera e mande para quem vai viajar com você.\n\nSix things your home needs before you leave for the holidays.\n\nFonte: Correio Braziliense, 20/11.\nImagens ilustrativas. Fotos: Grace Anne Bobadilla, Sarah Elizabeth, Christopher Stites, Callum Hill, Annie Spratt, Daniel Begel, Arron Slade, Francesco Liotti / Unsplash\n\n#ferias #casa #dicasdecasa #organizacaodacasa #imobiliariobrasil",
+ "laminas": [
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1767680675696-e065b32dac89?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8OHx8cXVpZXQlMjBob21lJTIwaW50ZXJpb3IlMjBtb3JuaW5nfGVufDF8MXx8fDE3OTcxOTg2NTV8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "A casa também<br>tira férias.<br>Mas antes, pede<br>seis cuidados.",
+   "credito": "Foto: Grace Anne Bobadilla / Unsplash",
+   "altura": 12,
+   "tamanho": 54
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1623167940644-24b564748335?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8N3x8a2l0Y2hlbiUyMHNpbmslMjBtaW5pbWFsfGVufDF8MXx8fDE3OTcxOTg2NTZ8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "Feche o registro<br>da água e o do gás.",
+   "credito": "Foto: Sarah Elizabeth / Unsplash",
+   "altura": 86,
+   "tamanho": 54,
+   "cor": "escuro"
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1778766017587-6eceeb6fa4b3?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8M3x8cXVpZXQlMjBob21lJTIwaW50ZXJpb3IlMjBtb3JuaW5nfGVufDF8MXx8fDE3OTcxOTg2NTV8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "Tire da tomada<br>o que não precisa<br>ficar ligado.",
+   "credito": "Foto: Christopher Stites / Unsplash",
+   "altura": 14,
+   "tamanho": 54
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1609210884848-2d530cfb2a07?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8a2l0Y2hlbiUyMHNpbmslMjBtaW5pbWFsfGVufDF8MXx8fDE3OTcxOTg2NTZ8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "Lixo fora,<br>louça lavada,<br>nenhum pano<br>úmido na pia.",
+   "credito": "Foto: Callum Hill / Unsplash",
+   "altura": 26,
+   "tamanho": 54,
+   "cor": "escuro",
+   "lado": "esquerda"
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1581487767694-2a5451fd0d37?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTh8fGNsb3NldCUyMHdhcmRyb2JlJTIwaW50ZXJpb3J8ZW58MXwxfHx8MTc5NzE5ODY1Nnww&ixlib=rb-4.1.0&q=85",
+   "texto": "Deixe o armário<br>entreaberto.<br>O mofo<br>agradece.",
+   "credito": "Foto: Annie Spratt / Unsplash",
+   "altura": 22,
+   "tamanho": 50,
+   "cor": "escuro",
+   "lado": "esquerda"
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1795638379320-42274400a214?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Mnx8cG90dGVkJTIwcGxhbnRzJTIwc3VubnklMjBiYWxjb255fGVufDF8MXx8fDE3OTcxOTg2ODR8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "Nada de água parada<br>no pratinho dos vasos.",
+   "credito": "Foto: Daniel Begel / Unsplash",
+   "altura": 10,
+   "tamanho": 54
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1712321489400-804019614085?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8YmVhY2glMjBob3VzZSUyMGRvb3J3YXl8ZW58MXwxfHx8MTc5NzE5ODY1N3ww&ixlib=rb-4.1.0&q=85",
+   "texto": "E alguém de confiança<br>para dar uma passada<br>de vez em quando.",
+   "credito": "Foto: Arron Slade / Unsplash",
+   "altura": 6,
+   "tamanho": 54,
+   "cor": "escuro"
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1790939038591-9705af9434aa?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTJ8fHBvdHRlZCUyMHBsYW50cyUyMHN1bm55JTIwYmFsY29ueXxlbnwxfDF8fHwxNzk3MTk4Njg0fDA&ixlib=rb-4.1.0&q=85",
+   "texto": "Pronto.<br>Agora é praia.<br>Mande para quem<br>viaja com você.",
+   "credito": "Foto: Francesco Liotti / Unsplash",
+   "altura": 20,
+   "tamanho": 54,
+   "assinatura": true,
+   "lado": "direita"
+  }
+ ],
+ "unsplash": [
+  "uq6At8d8sZY",
+  "yqn4he8-ugM",
+  "I6M25SQqFog",
+  "CmW1uWURB18",
+  "orng38qQGCI",
+  "41fzc8u2EgY",
+  "fnPPA3hpbgQ",
+  "xHCX1o6ksrw"
+ ]
+}
