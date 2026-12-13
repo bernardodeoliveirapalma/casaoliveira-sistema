@@ -1,0 +1,64 @@
+{
+ "titulo": "1,2 mil imóveis de banco vão a leilão",
+ "tipo": "carrossel",
+ "legenda": "Mais de 1,2 mil imóveis de banco vão a leilão esta semana, com descontos de até 92%.\nCaixa, Santander, Itaú e Bradesco fazem pregões online entre 14 e 18 de dezembro, em 22 estados e no Distrito Federal. Os 92% são o teto, não a regra: o desconto é sobre o valor de avaliação e muda de lote para lote. Antes do lance, leia o edital e confira ocupação e dívidas.\n\nVocê compraria um imóvel em leilão? Conta aqui. Salve para consultar depois e mande para quem está procurando imóvel.\n\nOver 1,200 bank-owned homes go to online auctions in Brazil this week, with discounts of up to 92%.\n\nFonte: Revista Oeste, 12/12. Jornal do Comércio, 12/12.\nFotos: Filipe Nobre, Christopher Stites / Unsplash. Imagens ilustrativas.\n\n#imobiliariobrasil #mercadoimobiliario #leilaodeimoveis #imovelderetomada #primeiroimovel",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1721736086750-ca49719812ac?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8OHx8YXBhcnRtZW50JTIwYnVpbGRpbmclMjBmYWNhZGUlMjBzdW5saWdodHxlbnwxfDF8fHwxNzk3MTYyNjQ4fDA&ixlib=rb-4.1.0&q=85",
+   "rotulo": "Mercado",
+   "titulo": "Imóvel de banco<br>com até 92% de desconto",
+   "marca": false
+  },
+  {
+   "t": "numero",
+   "rotulo": "Leilões desta semana",
+   "n": "1,2 mil",
+   "titulo": "imóveis de banco<br>vão a leilão",
+   "texto": "Caixa, Santander, Itaú e Bradesco fazem pregões online entre 14 e 18 de dezembro. Há imóveis em 22 estados e no Distrito Federal, com lances a partir de R$ 10 mil."
+  },
+  {
+   "t": "lista",
+   "rotulo": "A agenda",
+   "titulo": "Quem leiloa<br>e quando",
+   "itens": [
+    [
+     "Itaú.",
+     "Segunda, 14, às 10h. São 133 imóveis, a maioria com parcelamento em até 78 vezes."
+    ],
+    [
+     "Santander.",
+     "Dias 14 e 15. Mais de 380 imóveis, com descontos de até 92%."
+    ],
+    [
+     "Caixa.",
+     "Terça, 15, às 10h. São 572 imóveis, com FGTS ou financiamento."
+    ],
+    [
+     "Bradesco.",
+     "Sexta, 18, às 11h. Mais de 70 imóveis, lances a partir de R$ 30 mil."
+    ]
+   ]
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1779072053716-940abb4e21db?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTF8fGVtcHR5JTIwaG91c2UlMjBsaXZpbmclMjByb29tJTIwbGlnaHR8ZW58MXwxfHx8MTc5NzE2MjY0OXww&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Christopher Stites / Unsplash",
+   "legenda": "Os 92% são o teto. O desconto é sobre o valor de avaliação e muda de lote para lote."
+  },
+  {
+   "t": "texto",
+   "escuro": true,
+   "rotulo": "Para mandar a alguém",
+   "titulo": "Antes do lance,<br>leia o edital",
+   "texto": "O imóvel pode estar ocupado e ter dívida de condomínio e IPTU. Desocupação, reforma e papéis podem ficar por conta de quem compra. O barato só vale com a conta inteira feita."
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "Gf3faSGugEc",
+  "OM6ce6s9PK8"
+ ]
+}
