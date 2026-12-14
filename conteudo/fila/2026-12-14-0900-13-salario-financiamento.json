@@ -1,0 +1,57 @@
+{
+ "titulo": "O 13º pode encurtar seu financiamento",
+ "tipo": "carrossel",
+ "legenda": "O 13º cai até sexta. Ele pode tirar meses do seu financiamento.\nA segunda parcela tem prazo até 18 de dezembro, porque o dia 20 cai num domingo. Segundo o Dieese, o 13º soma R$ 399,1 bilhões em 2026, para 99,7 milhões de pessoas. Pagar a mais no financiamento e escolher reduzir o prazo corta juros. Antes, vale quitar a dívida mais cara.\n\nO que você vai fazer com o seu 13º? Conta aqui. Salve para consultar depois e mande para quem está procurando imóvel.\n\nBrazil's year-end bonus is due by Friday. Using it to prepay a mortgage and shorten the term cuts interest.\n\nFonte: Dieese, via O Tempo, 20/11. IstoÉ, 01/10. Código de Defesa do Consumidor, art. 52.\nFotos: Bilal Mansuri, Ritupon Baishya, Tim Schmidbauer / Unsplash. Imagens ilustrativas.\n\n#imobiliariobrasil #financiamentoimobiliario #decimoterceiro #casapropria #educacaofinanceira",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1691036561573-4b76998b60de?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Mnx8d2FybSUyMGxpdmluZyUyMHJvb20lMjBpbnRlcmlvciUyMHN1bmxpZ2h0fGVufDF8MXx8fDE3OTcyNDkxMTZ8MA&ixlib=rb-4.1.0&q=85",
+   "rotulo": "Mercado",
+   "titulo": "O 13º pode encurtar<br>seu financiamento",
+   "marca": false
+  },
+  {
+   "t": "numero",
+   "rotulo": "Quem já financia",
+   "n": "01",
+   "titulo": "Pague a mais<br>e encurte o prazo",
+   "texto": "Todo valor extra abate o saldo devedor, e a lei garante juros menores na mesma proporção. Ao escolher reduzir o prazo, e não a parcela, você deixa de pagar juros por mais meses."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1788025555394-86c7d29d1de8?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTN8fHdhcm0lMjBsaXZpbmclMjByb29tJTIwaW50ZXJpb3IlMjBzdW5saWdodHxlbnwxfDF8fHwxNzk3MjQ5MTE2fDA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Ritupon Baishya / Unsplash",
+   "legenda": "Peça ao banco a simulação das duas opções antes de pagar."
+  },
+  {
+   "t": "numero",
+   "rotulo": "Antes de tudo",
+   "n": "02",
+   "titulo": "Quite primeiro<br>a dívida mais cara",
+   "texto": "Cartão rotativo e cheque especial cobram juros muito acima dos de um financiamento de casa. Zerar essas contas rende mais e deixa seu nome mais forte na próxima análise de crédito."
+  },
+  {
+   "t": "texto",
+   "rotulo": "Quem ainda vai comprar",
+   "titulo": "03. Guarde para<br>o que vem além da entrada",
+   "texto": "Imposto de transmissão, escritura e registro costumam sair do bolso antes da chave. O 13º pode abrir essa reserva.",
+   "foto": "https://images.unsplash.com/photo-1772442364639-20fe5e5438a1?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTl8fHdhcm0lMjBsaXZpbmclMjByb29tJTIwaW50ZXJpb3IlMjBzdW5saWdodHxlbnwxfDF8fHwxNzk3MjQ5MTE2fDA&ixlib=rb-4.1.0&q=85",
+   "notaFoto": "Foto: Tim Schmidbauer / Unsplash"
+  },
+  {
+   "t": "texto",
+   "escuro": true,
+   "rotulo": "Para mandar a alguém",
+   "titulo": "R$ 399 bilhões<br>chegam até sexta",
+   "texto": "É a conta do Dieese para o 13º de 2026: 99,7 milhões de pessoas, com média de R$ 3.720. A segunda parcela vence na sexta, 18, porque o dia 20 cai num domingo."
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "mGI8b4KFoFM",
+  "Y3Y_zBY0qT4",
+  "3-furLtfeGU"
+ ]
+}
