@@ -329,7 +329,7 @@ async function tarefasDaLista(listaId: string, de: number, ate: number) {
   return todas;
 }
 
-async function lote(previa: boolean, ateDia: string) {
+async function lote(previa: boolean, ateDia: string, listaCurso: string) {
   const inicioExec = Date.now();
   const listas = await listasPorNome();
   const hoje = agoraBR().dia;
@@ -337,10 +337,15 @@ async function lote(previa: boolean, ateDia: string) {
   const ate = meiaNoiteBR(ateDia) + DIA_MS;
   const plano: any[] = [];
   const resumo: any[] = [];
-  for (const rep of REPETIDAS) {
+  // tarefas de todas as listas envolvidas (o mesmo nome pode estar em mais de uma lista)
+  const nomesListas = [...new Set([...REPETIDAS.map((r) => r.lista), listaCurso])];
+  const todas: any[] = [];
+  for (const n of nomesListas) if (listas[n]) todas.push(...(await tarefasDaLista(listas[n].id, de, ate)));
+  for (const rep0 of REPETIDAS) {
+    const rep = rep0.nome === 'CURSO DIÁRIO CRESCI' ? { ...rep0, lista: listaCurso } : rep0;
     const l = listas[rep.lista];
     if (!l) { resumo.push({ tarefa: rep.nome, erro: 'lista não encontrada: ' + rep.lista }); continue; }
-    const ts = (await tarefasDaLista(l.id, de, ate)).filter((t) => normal(t.name) === rep.nome && t.due_date);
+    const ts = todas.filter((t) => normal(t.name) === rep.nome && t.due_date);
     const existentes = new Set(ts.map((t) => diaBR(Number(t.due_date))));
     const modelo = ts.filter((t) => Number(t.due_date) < meiaNoiteBR(hoje) + DIA_MS)
       .sort((a, b) => Number(b.due_date) - Number(a.due_date))[0] || ts.sort((a, b) => Number(a.due_date) - Number(b.due_date))[0];
@@ -440,7 +445,8 @@ Deno.serve(async (req) => {
       const q = new URL(req.url).searchParams;
       const ateDia = /^\d{4}-\d{2}-\d{2}$/.test(q.get('ate') || '') ? q.get('ate')! : '2027-03-31';
       if (ateDia > '2027-12-31') return json({ ok: false, detalhe: 'Data final longe demais' }, 400);
-      return json({ ok: true, ...(await lote(q.get('previa') !== '0', ateDia)) });
+      const curso = q.get('curso') === 'pessoais' ? 'pessoais' : 'casa oliveira';
+      return json({ ok: true, ...(await lote(q.get('previa') !== '0', ateDia, curso)) });
     }
 
     if (acao === 'status') {
