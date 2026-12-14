@@ -1,0 +1,57 @@
+{
+ "titulo": "Em São Luís, a casa se veste de azulejo",
+ "tipo": "carrossel",
+ "legenda": "Em São Luís, a fachada não é pintada. É vestida de azulejo.\nNos casarões do centro histórico, o azulejo português enfeitava a rua e ajudava a proteger a casa do calor da linha do Equador. São cerca de 4 mil imóveis históricos, Patrimônio Mundial da Unesco desde 1997.\n\nVocê já andou por essas ruas? Comente.\n\nSalve para a próxima viagem e mande para quem ainda não conhece São Luís.\n\nIn São Luís, Portuguese tiles dress the old houses and keep them cooler.\n\nFonte: Unesco e Iphan, 14/12.\nFotos 4 e 6 ilustrativas. Fotos: Sébastien Goldberg, iara, Ana Jesus, Farnaz Kohankhaki / Unsplash\n\n#saoluis #maranhao #azulejo #arquiteturabrasileira #patrimoniohistorico #imobiliariobrasil",
+ "laminas": [
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1550574364-0f0c891d6353?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8U2FvJTIwTHVpcyUyMEJyYXppbHxlbnwxfHx8fDE3OTcyODUwNTd8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "Em São Luís,<br>a casa se veste<br>de azulejo.",
+   "credito": "Foto: Sébastien Goldberg / Unsplash",
+   "altura": 10,
+   "tamanho": 56,
+   "posicao": "center top"
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1664826336866-0d711e2e87ad?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Mnx8U2FvJTIwTHVpcyUyMEJyYXppbHxlbnwxfHx8fDE3OTcyODUwNTd8MA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: iara / Unsplash",
+   "legenda": "Azulejo português na fachada."
+  },
+  {
+   "t": "texto",
+   "rotulo": "Arquitetura",
+   "titulo": "Não era só<br>para enfeitar.",
+   "texto": "Nos casarões dos séculos 18 e 19, o azulejo português cobria a fachada e ajudava a proteger a casa do calor equatorial. Beleza e conforto na mesma parede."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1789228680888-748e63939494?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Mnx8YXp1bGVqbyUyMHRpbGVzJTIwZmFjYWRlfGVufDF8MXx8fDE3OTcyODUwODJ8MA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Ana Jesus / Unsplash",
+   "legenda": "Imagem ilustrativa: azulejo português em relevo."
+  },
+  {
+   "t": "texto",
+   "escuro": true,
+   "rotulo": "Patrimônio",
+   "titulo": "Cerca de 4 mil<br>imóveis históricos.",
+   "texto": "O centro histórico de São Luís é Patrimônio Mundial da Unesco desde 1997. Para a Unesco, é uma cidade colonial portuguesa adaptada ao clima da linha do Equador."
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1761389226386-b4eb04a10b4c?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTN8fGF6dWxlam8lMjB0aWxlcyUyMGZhY2FkZXxlbnwxfDF8fHwxNzk3Mjg1MDgyfDA&ixlib=rb-4.1.0&q=85",
+   "texto": "Mande para quem<br>sonha com uma<br>casa assim.",
+   "credito": "Foto: Farnaz Kohankhaki / Unsplash",
+   "altura": 15,
+   "lado": "esquerda",
+   "tamanho": 58,
+   "assinatura": true
+  }
+ ],
+ "unsplash": [
+  "vta9lFF04jM",
+  "eixj4Awxlso",
+  "azSz2eRtPew",
+  "TY5as3KUr9U"
+ ]
+}
