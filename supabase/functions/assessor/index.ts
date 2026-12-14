@@ -278,6 +278,123 @@ async function contar(tipo: string, soOk = true) {
   return count || 0;
 }
 
+
+// ---------- tarefas repetidas no ClickUp (pedido de Bernardo em 14/12/2026) ----------
+// Copia o padrão das tarefas que se repetem e cria uma por dia até ATE.
+// Idempotente: se já existe a tarefa com o mesmo nome no mesmo dia, pula.
+// Todo dia: POST CASA OLIVEIRA (lista Casa Oliveira) e POST EM/ECO (lista Encontros Motor).
+// Segunda a sexta: CURSO DIÁRIO CRESCI às 9h (lista Pessoais).
+const REPETIDAS = [
+  { nome: 'POST CASA OLIVEIRA', lista: 'casa oliveira', dias: [0, 1, 2, 3, 4, 5, 6] },
+  { nome: 'POST EM/ECO', lista: 'encontros motor', dias: [0, 1, 2, 3, 4, 5, 6] },
+  { nome: 'CURSO DIÁRIO CRESCI', lista: 'pessoais', dias: [1, 2, 3, 4, 5] },
+];
+const DIA_MS = 86400000;
+const diaBR = (ms: number) => new Date(ms + FUSO * 3600_000).toISOString().slice(0, 10);
+const meiaNoiteBR = (dia: string) => Date.parse(dia + 'T00:00:00.000Z') - FUSO * 3600_000;
+const normal = (t: string) => String(t || '').trim().toUpperCase().replace(/\s+/g, ' ');
+const espera = (ms: number) => new Promise((ok) => setTimeout(ok, ms));
+
+async function clickupPost(path: string, corpo: unknown) {
+  const r = await fetch('https://api.clickup.com/api/v2' + path, {
+    method: 'POST', headers: { Authorization: CLICKUP, 'Content-Type': 'application/json' }, body: JSON.stringify(corpo),
+  });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error('ClickUp ' + r.status + ' ' + (j?.err || ''));
+  return j;
+}
+
+async function listasPorNome() {
+  const mapa: Record<string, { id: string; nome: string; caminho: string }> = {};
+  for (const t of (await clickup('/team')).teams || []) {
+    for (const sp of (await clickup(`/team/${t.id}/space?archived=false`)).spaces || []) {
+      for (const f of (await clickup(`/space/${sp.id}/folder?archived=false`)).folders || []) {
+        for (const l of f.lists || []) mapa[l.name.trim().toLowerCase()] ??= { id: l.id, nome: l.name, caminho: sp.name + '/' + f.name + '/' + l.name };
+      }
+      for (const l of (await clickup(`/space/${sp.id}/list?archived=false`)).lists || []) {
+        mapa[l.name.trim().toLowerCase()] ??= { id: l.id, nome: l.name, caminho: sp.name + '/' + l.name };
+      }
+    }
+  }
+  return mapa;
+}
+
+async function tarefasDaLista(listaId: string, de: number, ate: number) {
+  const todas: any[] = [];
+  for (let page = 0; page < 30; page++) {
+    const r = await clickup(`/list/${listaId}/task?page=${page}&include_closed=true&subtasks=true&due_date_gt=${de}&due_date_lt=${ate}`);
+    todas.push(...(r.tasks || []));
+    if (r.last_page !== false || !(r.tasks || []).length) break;
+  }
+  return todas;
+}
+
+async function lote(previa: boolean, ateDia: string, listaCurso: string) {
+  const inicioExec = Date.now();
+  const listas = await listasPorNome();
+  const hoje = agoraBR().dia;
+  const de = meiaNoiteBR(hoje) - 60 * DIA_MS; // olha 60 dias para trás para achar o modelo
+  const ate = meiaNoiteBR(ateDia) + DIA_MS;
+  const plano: any[] = [];
+  const resumo: any[] = [];
+  // tarefas de todas as listas envolvidas (o mesmo nome pode estar em mais de uma lista)
+  const nomesListas = [...new Set([...REPETIDAS.map((r) => r.lista), listaCurso])];
+  const todas: any[] = [];
+  for (const n of nomesListas) if (listas[n]) todas.push(...(await tarefasDaLista(listas[n].id, de, ate)));
+  for (const rep0 of REPETIDAS) {
+    const rep = rep0.nome === 'CURSO DIÁRIO CRESCI' ? { ...rep0, lista: listaCurso } : rep0;
+    const l = listas[rep.lista];
+    if (!l) { resumo.push({ tarefa: rep.nome, erro: 'lista não encontrada: ' + rep.lista }); continue; }
+    const ts = todas.filter((t) => normal(t.name) === rep.nome && t.due_date);
+    const existentes = new Set(ts.map((t) => diaBR(Number(t.due_date))));
+    const modelo = ts.filter((t) => Number(t.due_date) < meiaNoiteBR(hoje) + DIA_MS)
+      .sort((a, b) => Number(b.due_date) - Number(a.due_date))[0] || ts.sort((a, b) => Number(a.due_date) - Number(b.due_date))[0];
+    if (!modelo) { resumo.push({ tarefa: rep.nome, lista: l.caminho, erro: 'nenhuma tarefa de exemplo encontrada' }); continue; }
+    const vence = Number(modelo.due_date);
+    const horaVence = vence - meiaNoiteBR(diaBR(vence));
+    const inicio = modelo.start_date ? Number(modelo.start_date) - vence : null;
+    let ultimo = '';
+    for (const d of existentes) if (d > ultimo) ultimo = d;
+    let novas = 0;
+    for (let ms = meiaNoiteBR(hoje); ms <= meiaNoiteBR(ateDia); ms += DIA_MS) {
+      const dia = diaBR(ms);
+      const semana = new Date(dia + 'T12:00:00Z').getUTCDay();
+      if (!rep.dias.includes(semana) || existentes.has(dia)) continue;
+      const due = meiaNoiteBR(dia) + horaVence;
+      plano.push({
+        lista: l.id, dia,
+        corpo: {
+          name: modelo.name,
+          ...(modelo.description ? { description: modelo.description } : {}),
+          assignees: (modelo.assignees || []).map((a: any) => a.id),
+          tags: (modelo.tags || []).map((t: any) => t.name),
+          ...(modelo.priority?.id ? { priority: Number(modelo.priority.id) } : {}),
+          due_date: due, due_date_time: !!modelo.due_date_time,
+          ...(inicio !== null ? { start_date: due + inicio, start_date_time: !!modelo.start_date_time } : {}),
+        },
+      });
+      novas++;
+    }
+    resumo.push({
+      tarefa: modelo.name, lista: l.caminho, ja_existem_ate: ultimo, a_criar: novas,
+      modelo: { dia: diaBR(vence), com_hora: !!modelo.due_date_time, hora: modelo.due_date_time ? horaDe(vence) : null,
+        responsaveis: (modelo.assignees || []).length, etiquetas: (modelo.tags || []).map((t: any) => t.name), prioridade: modelo.priority?.priority || null,
+        tem_descricao: !!modelo.description, tem_inicio: inicio !== null },
+    });
+  }
+  if (previa) return { previa: true, ate: ateDia, total_a_criar: plano.length, resumo };
+  plano.sort((a, b) => a.dia.localeCompare(b.dia));
+  let criadas = 0;
+  const erros: string[] = [];
+  for (const p of plano) {
+    if (Date.now() - inicioExec > 100_000) break;
+    try { await clickupPost(`/list/${p.lista}/task`, p.corpo); criadas++; }
+    catch (e) { erros.push(p.dia + ' ' + p.corpo.name + ': ' + (e as Error).message); if (erros.length > 5) break; }
+    await espera(700); // limite do ClickUp: 100 por minuto
+  }
+  return { criadas, faltam: plano.length - criadas, ate: ateDia, erros, resumo };
+}
+
 Deno.serve(async (req) => {
   const acao = new URL(req.url).searchParams.get('acao') || 'diario';
   try {
@@ -321,6 +438,15 @@ Deno.serve(async (req) => {
         erro: m.errorCode ? m.errorCode + ' ' + (m.errorMessage || '') : null,
         whatsappApiError: m.whatsappApiError || null, para_final: String(m.to || '').slice(-4),
       });
+    }
+
+    if (acao === 'lote') {
+      if (!CLICKUP) return json({ ok: false, detalhe: 'Falta CLICKUP_TOKEN' }, 400);
+      const q = new URL(req.url).searchParams;
+      const ateDia = /^\d{4}-\d{2}-\d{2}$/.test(q.get('ate') || '') ? q.get('ate')! : '2027-03-31';
+      if (ateDia > '2027-12-31') return json({ ok: false, detalhe: 'Data final longe demais' }, 400);
+      const curso = q.get('curso') === 'pessoais' ? 'pessoais' : 'casa oliveira';
+      return json({ ok: true, ...(await lote(q.get('previa') !== '0', ateDia, curso)) });
     }
 
     if (acao === 'status') {
