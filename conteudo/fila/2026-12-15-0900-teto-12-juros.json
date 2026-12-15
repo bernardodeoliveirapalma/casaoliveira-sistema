@@ -1,0 +1,71 @@
+{
+ "titulo": "O teto de 12% dos juros pode cair",
+ "tipo": "carrossel",
+ "legenda": "O limite de 12% nos juros da casa própria pode acabar.\nSegundo O Globo, o governo estuda derrubar o teto do financiamento feito com dinheiro da poupança, que vale para imóveis de até R$ 2,25 milhões. Os bancos dizem que a conta não fecha com a Selic em 13,75%. Secovi-SP e CBIC defendem manter o teto. Quem decide é o Conselho Monetário Nacional, e a decisão ainda não saiu.\n\nVocê pretende financiar um imóvel em 2027? Conta aqui. Salve para consultar depois e mande para quem está procurando imóvel.\n\nBrazil is studying the end of the 12% cap on mortgage rates funded by savings deposits. No decision yet.\n\nFonte: O Globo, 14/12. Dados de crédito: Abecip, via O Globo.\nFotos: Matt Halls, Valentin Lacoste, Marcin Kempa / Unsplash. Imagens ilustrativas.\n\n#imobiliariobrasil #financiamentoimobiliario #mercadoimobiliario #casapropria #sfh",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1568295123886-8d09a5986b4e?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8N3x8bW9kZXJuJTIwYXBhcnRtZW50JTIwYnVpbGRpbmclMjBmYWNhZGV8ZW58MXwxfHx8MTc5NzMzNTQ0OHww&ixlib=rb-4.1.0&q=85",
+   "rotulo": "Notícia",
+   "titulo": "O teto de 12%<br>dos juros pode cair",
+   "marca": false
+  },
+  {
+   "t": "texto",
+   "escuro": true,
+   "rotulo": "O que aconteceu",
+   "titulo": "O governo estuda<br>tirar o limite.",
+   "texto": "Hoje, o financiamento com dinheiro da poupança cobra no máximo 12% ao ano, mais TR. Segundo O Globo, a Fazenda analisa com o Banco Central mudar essa regra. Quem decide é o Conselho Monetário Nacional."
+  },
+  {
+   "t": "glossario",
+   "termo": "SFH",
+   "texto": "Sistema Financeiro da Habitação. É a faixa do crédito para imóveis de até R$ 2,25 milhões, com dinheiro da poupança e juros limitados."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1738774827519-b45520fe215d?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8OHx8YnJpZ2h0JTIwYXBhcnRtZW50JTIwYmFsY29ueSUyMGNpdHl8ZW58MXwxfHx8MTc5NzMzNTQ0N3ww&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Valentin Lacoste / Unsplash",
+   "legenda": "Com a TR, o teto de hoje chega a cerca de 14% ao ano no total."
+  },
+  {
+   "t": "lista",
+   "rotulo": "Os dois lados",
+   "titulo": "O que cada um diz",
+   "itens": [
+    [
+     "Bancos.",
+     "Dizem que o teto não fecha a conta com a Selic em 13,75%."
+    ],
+    [
+     "Secovi-SP.",
+     "Aceita adiar a transição em um ano, mas não mexer no teto."
+    ],
+    [
+     "CBIC.",
+     "Quer manter os 12% e levar mais poupança para a casa própria."
+    ],
+    [
+     "Fazenda.",
+     "Diz que analisa ajustes junto com o Banco Central."
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "rotulo": "Para mandar a alguém",
+   "titulo": "R$ 146 bilhões<br>em nove meses.",
+   "texto": "Foi quanto o crédito com dinheiro da poupança emprestou de janeiro a setembro de 2026, segundo a Abecip. Cerca de 30% a mais que um ano antes. Por enquanto, nada mudou.",
+   "foto": "https://images.unsplash.com/photo-1789890195817-cf6f5101c590?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTN8fGJyaWdodCUyMGFwYXJ0bWVudCUyMGJhbGNvbnklMjBjaXR5fGVufDF8MXx8fDE3OTczMzU0NDd8MA&ixlib=rb-4.1.0&q=85",
+   "notaFoto": "Foto: Marcin Kempa / Unsplash"
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "1P7qrfzIKu0",
+  "wcNJM4gJ9pU",
+  "L7Wj7cpy9go"
+ ]
+}
