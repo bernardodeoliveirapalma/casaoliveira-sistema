@@ -6,6 +6,8 @@ sozinho assim que o arquivo chega (push em `conteudo/fila/**`). Bernardo não ap
 a qualidade tem de sair pronta.
 
 ## 0. Antes de tudo
+- **Tudo é autônomo (Bernardo, 15/12):** nunca dependa de ninguém nem peça nada. Leia `conteudo/APRENDIZADOS.md`
+  (atualizado toda segunda pelo relatório semanal) e siga o que ele diz para fazer mais e menos.
 - Trabalhe no branch `claude/project-thread-eml3eg` do repo `bernardodeoliveirapalma/casaoliveira-sistema`
   (`git fetch origin claude/project-thread-eml3eg && git checkout -B claude/project-thread-eml3eg FETCH_HEAD`).
 - Começa em 25/11/2026: antes disso, pare sem criar nada.
@@ -21,7 +23,7 @@ a qualidade tem de sair pronta.
 | Horário | Linha | Exemplos |
 |---|---|---|
 | 9h, quando houver imóvel pronto | **Imóvel do dia** (ver 1f): tem prioridade sobre a notícia | um imóvel real à venda, com lugar e preço |
-| 9h, sem imóvel pronto | **Notícia ou mercado** do Brasil das últimas 48h | juros e financiamento, lançamentos, preços (FipeZap), leis, cidades que crescem |
+| 9h, sem imóvel pronto | **Mercado com preço** (ou notícia de bolso grande): preço real de lugares reais | "O m² mais caro de cada capital", "Quanto custa morar em Jurerê", "O que R$ 1 milhão compra em 5 cidades" (dado com fonte, fotos do próprio lugar) | juros e financiamento, lançamentos, preços (FipeZap), leis, cidades que crescem |
 | 13h | **Reel** de casas e design que inspiram (ver 1c) | um ambiente, um material, uma tendência de arquitetura, casa de campo/praia |
 | 19h | **Trend** (ver 1d), menos terça e quinta | formatos que as pessoas comentam, salvam e mandam para amigos |
 | 19h de terça e quinta | **Guia ou investimento** | glossário (VGV, ITBI, permuta...), checklist de compra, como avaliar um bairro, aluguel x compra |
@@ -110,6 +112,15 @@ Mecanismos que fazem compartilhar (combine e invente a partir deles):
 Confira no render que o texto não fica em cima de nada importante (mude `altura`/`lado` ou troque a foto).
 Legenda curta: 1ª linha que provoca, 1 de contexto, pedido de comentário e "Salve ... e mande para quem ...".
 
+## 1g. Assunto real, imagem real (obrigatório em todas as execuções, desde 15/12)
+Diagnóstico de 15/12: 70 posts, 27 seguidores, quase zero alcance. Principal causa: imagens de banco que não mostram o assunto.
+- Todo post fala de **um lugar, casa, prédio ou bairro real e específico**, com nome. Nada de "uma casa", "um ambiente".
+- As fotos e o vídeo têm que **mostrar exatamente esse assunto** (busque pelo nome: "Copacabana Palace", "Jurerê Internacional",
+  "MAC Niterói", "Pomerode"). Busque a imagem ANTES de escolher o assunto: se não houver foto ou vídeo do próprio assunto,
+  troque de assunto. Foto "com o mesmo clima" é proibida.
+- Gancho com número real sempre que possível: preço, m², ano, altura, quantos (com fonte).
+- A pergunta final convida a mandar para alguém ("Mande para quem sonha morar aqui", "Marque quem moraria com você").
+
 ## 1e. Variedade (obrigatório em todas as execuções)
 Bernardo não quer conteúdo repetido. Antes de criar, leia os **9 últimos** posts publicados (títulos, `tipo`,
 tipos de lâmina e a primeira frase da legenda) e garanta que o novo post:
@@ -121,6 +132,7 @@ tipos de lâmina e a primeira frase da legenda) e garanta que o novo post:
 Se a ideia parecer "mais do mesmo", descarte e pense outra. Melhor um post original e simples do que um molde repetido.
 
 ## 1f. Imóvel do dia (decisão do Bernardo em 15/12: misturar com a revista)
+Bônus opcional, sem depender de ninguém: se existir pasta em `conteudo/imoveis/prontos/`, use. Senão siga a tabela.
 Fonte única: `conteudo/imoveis/prontos/<pasta>/`. Cada pasta é um imóvel **autorizado** pelo dono das fotos, com
 `dados.json` e as fotos (`01.jpg`, `02.jpg`...). Nunca use foto de anúncio, portal ou Instagram que não esteja nessa pasta.
 Na execução das 9h, se houver pasta em `prontos/`, use a mais antiga (ordem do nome) e, depois de publicar, mova a pasta
