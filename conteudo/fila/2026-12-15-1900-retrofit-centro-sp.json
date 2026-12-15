@@ -1,0 +1,55 @@
+{
+ "titulo": "Prédio antigo, 3 anos sem IPTU",
+ "tipo": "carrossel",
+ "legenda": "No centro de São Paulo, prédio antigo reformado fica 3 anos sem pagar IPTU.\nÉ a regra do Requalifica Centro, a lei municipal do retrofit: reformar um prédio inteiro e dar a ele um novo uso. Vale para prédios de até 1992 num perímetro de 6,4 km². O programa já soma 50 prédios e 5.238 moradias, e até o Copan entrou.\n\nVocê moraria num prédio antigo do centro? Conta aqui. Salve para consultar depois e mande para quem está procurando imóvel.\n\nIn downtown São Paulo, old buildings converted by retrofit pay no property tax for three years.\n\nFonte: Prefeitura de São Paulo (Lei 17.577/2021; balanço de 14/8/2026; Copan, 5/2/2026).\nFotos: Mariana Fernandes, Bianca Neves, Caio Arbulu / Unsplash.\n\n#imobiliariobrasil #retrofit #centrodesaopaulo #copan #investimentoimobiliario",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1572099310529-5608218eb6fc?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NHx8Y29wYW4lMjBzYW8lMjBwYXVsb3xlbnwxfDF8fHwxNzk3MzcxNDkzfDA&ixlib=rb-4.1.0&q=85",
+   "rotulo": "Guia",
+   "titulo": "Prédio antigo,<br>3 anos sem IPTU",
+   "marca": false
+  },
+  {
+   "t": "lista",
+   "rotulo": "Retrofit no centro de SP",
+   "titulo": "Como funciona<br>a regra",
+   "itens": [
+    ["Prédio até 1992.", "Construído ou licenciado até 23 de setembro de 1992."],
+    ["Só no centro.", "Num perímetro de 6,4 km² da região central."],
+    ["IPTU zero por 3 anos.", "Depois da obra. Volta aos poucos e fica integral no 6º ano."],
+    ["Sem ITBI.", "E ISS de 2% nos serviços da obra."]
+   ]
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1638280459638-c1186f39af32?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8OXx8Y29wYW4lMjBzYW8lMjBwYXVsb3xlbnwxfDF8fHwxNzk3MzcxNDkzfDA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Bianca Neves / Unsplash",
+   "legenda": "Retrofit é reformar o prédio inteiro e dar a ele um novo uso."
+  },
+  {
+   "t": "numero",
+   "rotulo": "Praça da República",
+   "n": "283",
+   "titulo": "moradias num<br>só prédio antigo",
+   "texto": "É o que o Edifício Chrysler ganhou com o retrofit. Na Sé, o Edifício das Américas trocou os escritórios por 69 apartamentos e lojas no térreo."
+  },
+  {
+   "t": "texto",
+   "escuro": true,
+   "rotulo": "O programa hoje",
+   "titulo": "50 prédios,<br>5.238 moradias",
+   "texto": "Quinze já terminaram a obra. Além dos impostos, a prefeitura paga até 25% da reforma dos projetos escolhidos em seus chamamentos."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1721761602916-47ac2a156ce0?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTl8fGNvcGFuJTIwc2FvJTIwcGF1bG98ZW58MXwxfHx8MTc5NzM3MTQ5M3ww&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Caio Arbulu / Unsplash",
+   "legenda": "Até o Copan entrou: R$ 13,3 milhões da prefeitura para a fachada nova."
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": ["r6TsDbxAZM8", "mVBNdc1dKX0", "5r20EEC0dNM"]
+}
