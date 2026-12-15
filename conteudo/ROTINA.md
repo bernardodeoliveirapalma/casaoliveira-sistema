@@ -58,6 +58,10 @@ Se a função de vídeos responder que falta a chave (`PIXABAY_KEY`), faça o ca
 - Buscar vídeos: `GET https://ejyyarsxwpbwntbqewed.supabase.co/functions/v1/videos?q=<termo em inglês>`
   (ex.: "luxury house", "modern villa pool", "beach apartment aerial", "city skyline sunset", "interior design living room").
   Escolha um vídeo bonito, estável, sem pessoas em destaque, sem marca d'água, com pelo menos 12s (`duracao`).
+  **Regra de 15/12 (obrigatória):** o vídeo tem que mostrar o PRÓPRIO assunto do roteiro (a mesma casa, cidade, material
+  ou ambiente de que o texto fala). Vídeo de banco "com o mesmo clima" mas de outra coisa é proibido: quem assiste sai
+  nos primeiros segundos. Escolha o assunto a partir dos vídeos que existem (busque primeiro, depois escreva o roteiro).
+  Se não houver vídeo do próprio assunto, faça carrossel com fotos dele no lugar do reel.
 - Roteiro: 3 a 4 frases curtas (até ~12 palavras cada), 3 a 4 segundos cada. A 1ª é o gancho (pergunta, valor
   ou curiosidade); a última pede para salvar/compartilhar ou faz uma pergunta. Mesmas regras de fatos e fontes.
 - Formato no JSON:
