@@ -15,10 +15,22 @@
    "rotulo": "Retrofit no centro de SP",
    "titulo": "Como funciona<br>a regra",
    "itens": [
-    ["Prédio até 1992.", "Construído ou licenciado até 23 de setembro de 1992."],
-    ["Só no centro.", "Num perímetro de 6,4 km² da região central."],
-    ["IPTU zero por 3 anos.", "Depois da obra. Volta aos poucos e fica integral no 6º ano."],
-    ["Sem ITBI.", "E ISS de 2% nos serviços da obra."]
+    [
+     "Prédio até 1992.",
+     "Construído ou licenciado até 23 de setembro de 1992."
+    ],
+    [
+     "Só no centro.",
+     "Num perímetro de 6,4 km² da região central."
+    ],
+    [
+     "IPTU zero por 3 anos.",
+     "Depois da obra. Volta aos poucos e fica integral no 6º ano."
+    ],
+    [
+     "Sem ITBI.",
+     "E ISS de 2% nos serviços da obra."
+    ]
    ]
   },
   {
@@ -51,5 +63,14 @@
    "t": "fim"
   }
  ],
- "unsplash": ["r6TsDbxAZM8", "mVBNdc1dKX0", "5r20EEC0dNM"]
+ "unsplash": [
+  "r6TsDbxAZM8",
+  "mVBNdc1dKX0",
+  "5r20EEC0dNM"
+ ],
+ "publicado": {
+  "em": "2026-12-15T21:55:26.990Z",
+  "link": "https://www.instagram.com/p/Dg_Ct2gHfFL/",
+  "media_id": "17948414184393156"
+ }
 }
