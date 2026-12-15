@@ -20,7 +20,8 @@ a qualidade tem de sair pronta.
 ## 1. Linha editorial por horário
 | Horário | Linha | Exemplos |
 |---|---|---|
-| 9h | **Notícia ou mercado** do Brasil das últimas 48h | juros e financiamento, lançamentos, preços (FipeZap), leis, cidades que crescem |
+| 9h, quando houver imóvel pronto | **Imóvel do dia** (ver 1f): tem prioridade sobre a notícia | um imóvel real à venda, com lugar e preço |
+| 9h, sem imóvel pronto | **Notícia ou mercado** do Brasil das últimas 48h | juros e financiamento, lançamentos, preços (FipeZap), leis, cidades que crescem |
 | 13h | **Reel** de casas e design que inspiram (ver 1c) | um ambiente, um material, uma tendência de arquitetura, casa de campo/praia |
 | 19h | **Trend** (ver 1d), menos terça e quinta | formatos que as pessoas comentam, salvam e mandam para amigos |
 | 19h de terça e quinta | **Guia ou investimento** | glossário (VGV, ITBI, permuta...), checklist de compra, como avaliar um bairro, aluguel x compra |
@@ -118,6 +119,25 @@ tipos de lâmina e a primeira frase da legenda) e garanta que o novo post:
 - muda o **tema e o lugar**: não repita cidade, material, estilo de casa ou assunto de mercado da última semana;
 - muda o **gancho da capa** (pergunta, número, afirmação, curiosidade) em relação ao post anterior.
 Se a ideia parecer "mais do mesmo", descarte e pense outra. Melhor um post original e simples do que um molde repetido.
+
+## 1f. Imóvel do dia (decisão do Bernardo em 15/12: misturar com a revista)
+Fonte única: `conteudo/imoveis/prontos/<pasta>/`. Cada pasta é um imóvel **autorizado** pelo dono das fotos, com
+`dados.json` e as fotos (`01.jpg`, `02.jpg`...). Nunca use foto de anúncio, portal ou Instagram que não esteja nessa pasta.
+Na execução das 9h, se houver pasta em `prontos/`, use a mais antiga (ordem do nome) e, depois de publicar, mova a pasta
+para `conteudo/imoveis/usados/` no mesmo commit. Se não houver, faça a notícia normal.
+`dados.json`: {"titulo", "cidade", "bairro", "preco" (texto, ex. "R$ 2,9 milhões"; vazio se o dono não autorizou mostrar),
+"area", "quartos", "destaques": ["3 detalhes que surpreendem"], "credito": "Fotos: @perfil", "colaborador": "@perfil",
+"fonte": "quem passou as informações e a data"}.
+Carrossel de 5 a 8 lâminas:
+- `capa` com a melhor foto e o título com **lugar e preço** (ex.: "Lagoa da Conceição<br>R$ 2,9 milhões"), rótulo "Imóvel do dia".
+- 2ª lâmina: o ambiente mais bonito, foto cheia (`foto`), sem texto longo.
+- 2 a 4 lâminas `foto` com uma legenda curta cada, contando um destaque por vez.
+- Penúltima: `texto` com os números (área, quartos, bairro) em frases curtas.
+- `fim`.
+Legenda: 1ª linha com lugar e preço; 2 frases sobre o que torna o imóvel especial; pergunta fácil
+("Você pagaria esse valor?", "Quanto você acha que vale o m² aqui?"); "Salve e mande para quem está procurando casa.";
+`Fotos:` e `Informações:` com o crédito; 3 a 5 hashtags. Nunca prometer visita, nem dizer que somos nós que vendemos.
+No JSON do post, coloque `"colaborador"` com o @ do parceiro (o convite de colaboração ainda é feito pelo app).
 
 ## 2. Fatos (regra de ouro)
 - Número, data, nome ou notícia **só com fonte confiável checada nesta execução** (WebSearch e leitura
