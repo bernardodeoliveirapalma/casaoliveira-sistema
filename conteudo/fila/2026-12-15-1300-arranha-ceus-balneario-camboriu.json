@@ -1,0 +1,42 @@
+{
+ "titulo": "Os 5 prédios mais altos do Brasil numa cidade só",
+ "tipo": "reel",
+ "legenda": "Os cinco prédios mais altos do Brasil estão numa cidade de praia.\nÉ Balneário Camboriú, no litoral de Santa Catarina. O mais alto é o Yachthouse by Pininfarina, com 294 metros, seguido pelo One Tower, com 290. E a cidade quer mais: a Senna Tower, em obras, deve passar dos 500 metros até 2032 ou 2033, com m² médio de cerca de R$ 110 mil.\n\nVocê moraria lá no alto? Conta aqui.\nSalve para lembrar e mande para quem tem medo de altura.\n\nThe five tallest buildings in Brazil stand in one beach city: Balneário Camboriú.\n\nFonte: Estado de Minas, 3/8/2026; Exame, 9/8/2025; Seu Dinheiro, 14/7/2026, consultados em 15/12.\nVídeo: MoonLight1122 / Pixabay\n\n#imobiliariobrasil #balneariocamboriu #arranhaceu #santacatarina #arquitetura",
+ "roteiro": {
+  "estilo": "cinema",
+  "editoria": "Cidades",
+  "video": "https://cdn.pixabay.com/video/2026/02/23/336150_large.mp4",
+  "inicio": 0,
+  "foco": 0.5,
+  "credito": "Vídeo: MoonLight1122 / Pixabay",
+  "musica": "inspired",
+  "cenas": [
+   {
+    "texto": "Os *5 prédios mais altos* do Brasil estão *nesta praia*.",
+    "seg": 3.5
+   },
+   {
+    "rotulo": "Balneário Camboriú",
+    "texto": "O primeiro, o *Yachthouse*, tem *294 metros* de altura.",
+    "seg": 3.5
+   },
+   {
+    "rotulo": "Em obras",
+    "texto": "A *Senna Tower* deve passar dos *500 metros* até 2033.",
+    "seg": 3.5
+   },
+   {
+    "rotulo": "Senna Tower",
+    "texto": "Lá dentro, o m² médio sai por cerca de *R$ 110 mil*.",
+    "seg": 3.5
+   },
+   {
+    "texto": "Você moraria *lá no alto*? Mande para quem *tem medo de altura*.",
+    "seg": 3.5
+   }
+  ]
+ },
+ "pixabay": [
+  336150
+ ]
+}
