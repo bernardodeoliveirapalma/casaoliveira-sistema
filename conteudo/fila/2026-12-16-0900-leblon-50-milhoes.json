@@ -1,0 +1,70 @@
+{
+ "titulo": "R$ 50 milhões por um apê no Leblon",
+ "tipo": "carrossel",
+ "legenda": "R$ 50 milhões por um apartamento no Leblon.\nFoi a venda residencial mais cara do Rio em outubro, segundo a plataforma RioM2. São 646 m² na Avenida Delfim Moreira, a orla do bairro, a R$ 77,4 mil o m². A média de venda na cidade ficou em R$ 8,9 mil.\n\nVocê pagaria esse valor para morar de frente para o Dois Irmãos? Conta aqui. Salve para consultar depois e mande para quem sonha morar no Leblon.\n\nAn apartment on Leblon's beachfront sold for R$ 50 million in October, the priciest home sale in Rio that month.\n\nFonte: Diário do Rio, 13/11, com dados da RioM2. Forbes Brasil, 18/9, com o índice FipeZAP de agosto. Consultados em 16/12.\nFotos: Jennifer Chen, Igor Oliveira Rodrigues, Raphael Souza / Unsplash.\n\n#imobiliariobrasil #mercadoimobiliario #leblon #riodejaneiro #imoveisdeluxo",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1739378976611-fb3552ae17ec?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NHx8bGVibG9uJTIwcmlvfGVufDF8MXx8fDE3OTc0MjE4MTB8MA&ixlib=rb-4.1.0&q=85",
+   "rotulo": "Mercado",
+   "titulo": "R$ 50 milhões<br>por um apê no Leblon",
+   "marca": false
+  },
+  {
+   "t": "texto",
+   "rotulo": "Rio de Janeiro, outubro",
+   "titulo": "646 m² na<br>Delfim Moreira",
+   "texto": "Um apartamento na avenida da orla do Leblon foi vendido por R$ 50 milhões. Foi a venda residencial mais cara do mês no Rio, segundo a RioM2. Cada metro quadrado saiu por R$ 77,4 mil."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1673005908715-1286d0059b30?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Nnx8bGVibG9uJTIwcmlvfGVufDF8MXx8fDE3OTc0MjE4MTB8MA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Igor Oliveira Rodrigues / Unsplash",
+   "legenda": "Ao fundo, o Morro Dois Irmãos, cartão-postal do Leblon."
+  },
+  {
+   "t": "lista",
+   "rotulo": "Preço médio do m² vendido, jan. a out.",
+   "titulo": "Quanto vale<br>cada metro",
+   "itens": [
+    [
+     "Este apartamento.",
+     "R$ 77,4 mil"
+    ],
+    [
+     "Delfim Moreira.",
+     "R$ 54,4 mil"
+    ],
+    [
+     "Leblon inteiro.",
+     "R$ 24,4 mil"
+    ],
+    [
+     "Cidade do Rio.",
+     "R$ 8,9 mil"
+    ]
+   ]
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1605626992366-cba27d225ddc?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NHx8bGVibG9uJTIwYmVhY2h8ZW58MXwxfHx8MTc5NzQyMTg2NXww&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Raphael Souza / Unsplash",
+   "legenda": "No FipeZAP de agosto, o Leblon teve o m² anunciado mais caro do Brasil: R$ 28.751."
+  },
+  {
+   "t": "texto",
+   "escuro": true,
+   "rotulo": "Para mandar a alguém",
+   "titulo": "Um metro<br>vale quase nove",
+   "texto": "Um único metro quadrado desse apartamento, R$ 77,4 mil, paga quase 9 m² pela média de venda da cidade do Rio, que ficou em R$ 8,9 mil."
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "QvtzqTsI_4c",
+  "KUtO3YyiJZc",
+  "k5lTCaL0wRw"
+ ]
+}
