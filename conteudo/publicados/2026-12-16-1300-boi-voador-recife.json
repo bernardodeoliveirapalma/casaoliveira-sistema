@@ -1,0 +1,47 @@
+{
+ "titulo": "O boi que voou para abrir uma ponte",
+ "tipo": "reel",
+ "legenda": "Em 1644, Recife prometeu um boi voando para abrir uma ponte.\nA ponte era a do Recife, hoje Ponte Maurício de Nassau, começada em 1642 e considerada a mais antiga da América Latina. Para pagar a obra, Nassau cobrou pedágio de quem foi ver o espetáculo. O que cruzou o rio, segundo a versão mais aceita, foi um boi empalhado preso a cordas. A ponte de hoje, em concreto, é de 1917. E Recife tem mais de 50 pontes sobre o Capibaribe e o Beberibe.\n\nVocê já cruzou alguma delas? Conta aqui.\nSalve para a próxima viagem e mande para quem ainda não conhece a Veneza brasileira.\n\nIn 1644, Recife promised a flying ox to open its first great bridge.\n\nFonte: Diario de Pernambuco, março de 2019 e 23/12/2024, consultados em 16/12.\nVídeo: plugrafico / Pixabay\n\nMúsica: \"Bossa Antigua\", Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#imobiliariobrasil #recife #pernambuco #arquitetura #historiadobrasil",
+ "roteiro": {
+  "estilo": "cinema",
+  "editoria": "Cidades",
+  "video": "https://cdn.pixabay.com/video/2018/12/20/20171-307814535_large.mp4",
+  "inicio": 0,
+  "foco": 0.5,
+  "credito": "Vídeo: plugrafico / Pixabay",
+  "musica": "bossa-antigua",
+  "cenas": [
+   {
+    "texto": "Em 1644, Recife prometeu um *boi voando* para abrir uma *ponte*.",
+    "seg": 3.5
+   },
+   {
+    "rotulo": "Ponte Maurício de Nassau",
+    "texto": "Nassau cobrou *pedágio* de quem foi ver o *espetáculo*.",
+    "seg": 3.5
+   },
+   {
+    "rotulo": "O truque",
+    "texto": "Um *boi empalhado* cruzou o rio *preso a cordas*.",
+    "seg": 3.5
+   },
+   {
+    "rotulo": "Recife hoje",
+    "texto": "A cidade tem *mais de 50 pontes* sobre o *Capibaribe* e o Beberibe.",
+    "seg": 3.5
+   },
+   {
+    "texto": "Mande para quem *ainda não conhece* a *Veneza brasileira*.",
+    "seg": 3.5
+   }
+  ]
+ },
+ "pixabay": [
+  20171
+ ],
+ "publicado": {
+  "em": "2026-12-16T15:56:57.521Z",
+  "link": "https://www.instagram.com/reel/DhA-coJh4GG/",
+  "media_id": "18660647440034962"
+ }
+}
