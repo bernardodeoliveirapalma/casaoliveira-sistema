@@ -1,0 +1,77 @@
+{
+ "titulo": "Em Paraty, o mar entra na rua",
+ "tipo": "carrossel",
+ "legenda": "Existe uma cidade no Brasil onde o mar entra na rua.\nEm Paraty, nas marés mais altas, perto da lua cheia e da lua nova, a água da baía passa pelas ruas de pedra do centro histórico e depois volta.\n\nVocê já viu a maré chegar em Paraty? Conte nos comentários.\n\nSalve para a próxima viagem e mande para quem iria com você.\n\nIn Paraty, the highest tides flow into the stone streets of the historic centre, a UNESCO World Heritage site since 2019.\n\nFontes: UNESCO, Paraty e Ilha Grande (2019); O Povo, sobre as marés em Paraty, consultados em 16/12.\nFotos: Luiza Braun, Mauro Lima, Felipe Vieira, Gilberto Olimpio / Unsplash\n\n#paraty #centrohistorico #patrimoniomundial #costaverde #imobiliariobrasil",
+ "laminas": [
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1670321809072-47a5d9f99e3d?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8cGFyYXR5fGVufDF8MXx8fDE3OTc0NTc4MTN8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "Existe uma cidade<br>onde o mar<br>entra na rua.",
+   "credito": "Foto: Luiza Braun / Unsplash",
+   "altura": 14,
+   "tamanho": 54
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1670423195187-c126e93a0c1b?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTl8fHBhcmF0eXxlbnwxfDF8fHwxNzk3NDU3ODEzfDA&ixlib=rb-4.1.0&q=85",
+   "texto": "Em Paraty,<br>nas marés de<br>lua cheia e nova,<br>a baía visita<br>o centro.",
+   "credito": "Foto: Luiza Braun / Unsplash",
+   "altura": 81,
+   "tamanho": 50,
+   "lado": "direita"
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1649101380094-6644610c0b09?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTB8fHBhcmF0eSUyMGJyYXppbCUyMHN0cmVldHxlbnwxfDF8fHwxNzk3NDU3ODE0fDA&ixlib=rb-4.1.0&q=85",
+   "texto": "A água entra<br>entre as pedras.<br>Depois, volta<br>para o mar.",
+   "credito": "Foto: Mauro Lima / Unsplash",
+   "altura": 14,
+   "tamanho": 54,
+   "lado": "esquerda"
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1649101384945-4080178fd03b?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8N3x8cGFyYXR5JTIwYnJhemlsJTIwc3RyZWV0fGVufDF8MXx8fDE3OTc0NTc4MTR8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "Os casarões ficam<br>um degrau acima da rua.<br>O mar passa na porta.",
+   "credito": "Foto: Mauro Lima / Unsplash",
+   "altura": 12,
+   "tamanho": 54
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1576191486028-72b35cf62b70?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8N3x8cGFyYXR5fGVufDF8MXx8fDE3OTc0NTc4MTN8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "Daqui embarcava<br>o ouro que descia<br>de Minas Gerais.",
+   "credito": "Foto: Felipe Vieira / Unsplash",
+   "altura": 10,
+   "tamanho": 54,
+   "lado": "esquerda"
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1623194417120-500ddc7558cc?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTN8fHBhcmF0eXxlbnwxfDF8fHwxNzk3NDU3ODEzfDA&ixlib=rb-4.1.0&q=85",
+   "texto": "Desde 2019, Paraty<br>é Patrimônio Mundial<br>da UNESCO.",
+   "credito": "Foto: Gilberto Olimpio / Unsplash",
+   "altura": 14,
+   "tamanho": 54
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1565903665755-7275a57ebd82?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Nnx8cGFyYXR5fGVufDF8MXx8fDE3OTc0NTc4MTN8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "Mande para quem<br>iria ver a maré<br>chegar com você.",
+   "credito": "Foto: Felipe Vieira / Unsplash",
+   "altura": 11,
+   "tamanho": 54,
+   "assinatura": true,
+   "lado": "direita"
+  }
+ ],
+ "unsplash": [
+  "9TiCZc9CyR8",
+  "V1kU0s_bKQw",
+  "s7CDAKdbgIw",
+  "6cP3pAyLRCo",
+  "__yqG24c_j8",
+  "RVL_C3WMets",
+  "6M_TGJ1m3OE"
+ ]
+}
