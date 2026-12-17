@@ -1,0 +1,60 @@
+{
+ "titulo": "Em Ouro Preto, até pintar pede licença",
+ "tipo": "carrossel",
+ "legenda": "Em Ouro Preto, até a cor da fachada passa pelo Iphan.\nO conjunto histórico da cidade é tombado desde 1938 e virou Patrimônio Mundial da Unesco em 1980. Quem compra uma casa ali leva junto as regras do tombamento: reformar, pintar ou restaurar só com autorização prévia. O pedido é gratuito, feito pelo gov.br, com resposta em até 45 dias.\n\nVocê encararia uma casa tombada? Conta aqui. Salve para consultar depois e mande para quem sonha com uma casa histórica.\n\nIn Ouro Preto, a listed town since 1938, even repainting a house needs prior approval from Iphan.\n\nFonte: Decreto-Lei 25/1937 (arts. 17, 19 e 22); gov.br, serviço Obter autorização para intervenções em bens imóveis tombados, 17/12; Unesco; Revista Estudos Históricos (FGV).\nFotos: Charles Assunção, Claiton Conto, Carolina Munemasa / Unsplash.\n\n#imobiliariobrasil #ouropreto #imoveltombado #patrimoniohistorico #comprarimovel",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1648382180519-8e12e0f30b64?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8M3x8b3VybyUyMHByZXRvfGVufDF8MXx8fDE3OTc1NDQyMjF8MA&ixlib=rb-4.1.0&q=85",
+   "rotulo": "Guia",
+   "titulo": "Em Ouro Preto,<br>até pintar<br>pede licença",
+   "marca": false
+  },
+  {
+   "t": "texto",
+   "rotulo": "Ouro Preto, MG",
+   "titulo": "Tombada<br>desde 1938.",
+   "texto": "O conjunto histórico da cidade é protegido pelo Iphan e virou Patrimônio Mundial da Unesco em 1980. Quem compra uma casa ali leva junto a regra: reformar, pintar ou restaurar só com autorização prévia do Iphan."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1708791576744-0653a1ae1435?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTJ8fG91cm8lMjBwcmV0b3xlbnwxfDF8fHwxNzk3NTQ0MjIxfDA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Claiton Conto / Unsplash"
+  },
+  {
+   "t": "numero",
+   "rotulo": "O pedido",
+   "n": "45",
+   "titulo": "dias para<br>a resposta.",
+   "texto": "É o prazo do Iphan para autorizar uma reforma. Restauração leva até 60 dias. O pedido é gratuito e feito pelo gov.br, antes de começar a obra."
+  },
+  {
+   "t": "numero",
+   "rotulo": "A multa",
+   "n": "50%",
+   "titulo": "do dano<br>causado.",
+   "texto": "É a multa da lei de 1937 para quem destrói, demole ou mexe na casa tombada sem autorização."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1585413145330-d093b633f303?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Mnx8b3VybyUyMHByZXRvfGVufDF8MXx8fDE3OTc1NDQyMjF8MA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Carolina Munemasa / Unsplash",
+   "legenda": "Sem dinheiro para conservar? A lei manda avisar o Iphan. Calar custa o dobro do dano."
+  },
+  {
+   "t": "texto",
+   "escuro": true,
+   "rotulo": "O que pouca gente sabe",
+   "titulo": "O governo saiu<br>da fila de compra.",
+   "texto": "Até 2015, União, estado e cidade tinham preferência na venda de um bem tombado. O novo Código de Processo Civil acabou com essa regra. Hoje a casa se vende como qualquer outra."
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "i9Sv2ooZKpM",
+  "rWj3D8PT45U",
+  "FYBJgygqCzM"
+ ]
+}
