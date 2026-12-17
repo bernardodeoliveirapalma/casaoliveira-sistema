@@ -1,0 +1,77 @@
+{
+ "titulo": "Manaus sobe quase o triplo de SP",
+ "tipo": "carrossel",
+ "legenda": "Em Manaus, o preço do m² subiu quase o triplo do de São Paulo em um ano.\nNo FipeZAP de novembro, os imóveis residenciais anunciados na capital do Amazonas ficaram 9,49% mais caros em 12 meses. Em São Paulo, a alta foi de 3,46%. Mesmo assim, o m² de Manaus, R$ 7.888, segue abaixo da média do país, de R$ 10.100.\n\nVocê moraria em Manaus? Conta aqui. Salve para consultar depois e mande para quem pensa em comprar no Norte.\n\nIn Manaus, home prices rose 9.49% in 12 months, almost three times São Paulo's 3.46%, per FipeZAP.\n\nFonte: Índice FipeZAP (Fipe e Grupo OLX), informe de novembro de 2026, consultado em 17/12. A conta de R$ 500 mil é nossa, pelo preço médio do m².\nFotos: Tadeu Jnr, Asafh Kalebe, SoyBreno, Rivail Júnior / Unsplash.\n\n#imobiliariobrasil #mercadoimobiliario #manaus #amazonas #fipezap",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1518464087714-fd4f40eadfcd?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8M3x8TWFuYXVzfGVufDF8MXx8fDE3OTc1MDgyNjl8MA&ixlib=rb-4.1.0&q=85",
+   "rotulo": "Mercado",
+   "titulo": "Manaus subiu quase<br>o triplo de São Paulo",
+   "marca": false
+  },
+  {
+   "t": "numero",
+   "rotulo": "FipeZAP, novembro",
+   "n": "+9,49%",
+   "titulo": "em 12 meses",
+   "texto": "Foi quanto subiu o preço anunciado dos imóveis em Manaus. Em São Paulo, a alta foi de 3,46%. Entre as 22 capitais do índice, só quatro subiram mais."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1659068068213-6d75bb3f1563?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8TWFuYXVzfGVufDF8MXx8fDE3OTc1MDgyNjl8MA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Asafh Kalebe / Unsplash",
+   "legenda": "O Teatro Amazonas, no Centro de Manaus."
+  },
+  {
+   "t": "lista",
+   "rotulo": "Preço médio do m² anunciado, novembro",
+   "titulo": "Ainda abaixo<br>da média",
+   "itens": [
+    [
+     "Manaus.",
+     "R$ 7.888"
+    ],
+    [
+     "Média do Brasil.",
+     "R$ 10.100"
+    ],
+    [
+     "Rio de Janeiro.",
+     "R$ 11.446"
+    ],
+    [
+     "São Paulo.",
+     "R$ 12.290"
+    ],
+    [
+     "Vitória, a mais cara.",
+     "R$ 15.979"
+    ]
+   ]
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1681584893424-888c8dacd3a0?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Nnx8TWFuYXVzfGVufDF8MXx8fDE3OTc1MDgyNjl8MA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: SoyBreno / Unsplash",
+   "legenda": "O Relógio Municipal, um dos símbolos do Centro de Manaus."
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1602163365058-ff9456ea62ea?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NHx8TWFuYXVzfGVufDF8MXx8fDE3OTc1MDgyNjl8MA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Rivail Júnior / Unsplash",
+   "texto": "R$ 500 mil compram<br>cerca de 63 m² em Manaus.<br>Em São Paulo, 41.",
+   "altura": 17,
+   "tamanho": 60
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "S2hf2YQ4nJs",
+  "A301ujLzuTY",
+  "Q2FhTAk0e5c",
+  "9co_9PYEaoY"
+ ]
+}
