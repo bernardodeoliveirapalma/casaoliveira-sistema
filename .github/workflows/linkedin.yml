@@ -1,0 +1,39 @@
+# Agenda no Buffer os posts da página Casa Oliveira no LinkedIn.
+# Roda quando um post novo entra em conteudo-linkedin/fila ou pelo botão "Run workflow".
+name: Agendar no LinkedIn
+
+on:
+  push:
+    paths: ['conteudo-linkedin/fila/**']
+  workflow_dispatch:
+    inputs:
+      so_testar:
+        description: 'Só testar a conexão (não agenda nada)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  id-token: write
+
+concurrency:
+  group: linkedin
+  cancel-in-progress: false
+
+jobs:
+  agendar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Agendar o que está na fila
+        run: |
+          git config user.name "Robô Casa Oliveira"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull -q --rebase || true
+          node conteudo-linkedin/agendar.js
+        env:
+          SO_TESTAR: ${{ inputs.so_testar }}
