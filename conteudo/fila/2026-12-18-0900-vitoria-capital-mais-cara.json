@@ -1,0 +1,61 @@
+{
+ "titulo": "Por que Vitória é a capital mais cara?",
+ "tipo": "carrossel",
+ "legenda": "Vitória tem o metro quadrado mais caro entre as capitais do Brasil.\nNo FipeZAP de novembro, o m² anunciado na cidade chegou a R$ 15.979, acima de Florianópolis e de São Paulo, com alta de 12,6% em um ano. A explicação está no mapa: pouco chão para construir e prédios com limite de altura.\n\nVocê moraria em Vitória? Conta aqui. Salve para consultar depois e mande para quem vive no Espírito Santo.\n\nVitória has Brazil's priciest square meter among state capitals, R$ 15,979 in November, per FipeZAP.\n\nFonte: Índice FipeZAP (Fipe e Grupo OLX), informe de novembro de 2026, via ImobiBrasil e CPG, 2/12. Forbes Brasil, 7/10. Consultados em 18/12.\nFotos: Gergin Photography / Unsplash.\n\n#imobiliariobrasil #mercadoimobiliario #vitoriaes #espiritosanto #fipezap",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1641406750239-e046c8afe11b?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTB8fFZpbGElMjBWZWxoYXxlbnwxfDF8fHwxNzk3NTk0NzIzfDA&ixlib=rb-4.1.0&q=85",
+   "rotulo": "Mercado",
+   "titulo": "Por que Vitória<br>é a capital mais cara?",
+   "marca": false
+  },
+  {
+   "t": "texto",
+   "rotulo": "FipeZAP, novembro",
+   "titulo": "R$ 15.979<br>por metro",
+   "texto": "É o preço médio do m² anunciado em Vitória, o maior entre as 22 capitais do índice. Fica acima de Florianópolis, com R$ 13.747, e de São Paulo, com R$ 12.290. Em um ano, subiu 12,6%."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1641406751620-768d279c061b?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8OXx8VmlsYSUyMFZlbGhhfGVufDF8MXx8fDE3OTc1OTQ3MjN8MA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Gergin Photography / Unsplash",
+   "legenda": "A Terceira Ponte liga Vitória a Vila Velha, por cima da baía."
+  },
+  {
+   "t": "numero",
+   "rotulo": "Motivo",
+   "n": "01",
+   "titulo": "Pouco chão",
+   "texto": "A cidade tem 97 km², cercados pela baía, pelo aeroporto e pelo porto de minério da Vale. Sobra pouca área nova para construir."
+  },
+  {
+   "t": "numero",
+   "rotulo": "Motivo",
+   "n": "02",
+   "titulo": "Prédios com teto",
+   "texto": "Na maior parte da cidade, o plano diretor não deixa os prédios passarem de 20 a 30 andares. Isso limita quantos apartamentos novos cabem em cada terreno."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1648993085384-7bdf1bedfe65?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MjB8fFZpdG9yaWElMjBCcmF6aWx8ZW58MXwxfHx8MTc5NzU5NDY0NHww&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Gergin Photography / Unsplash",
+   "legenda": "O Palácio Anchieta, sede do governo do Espírito Santo, no Centro de Vitória."
+  },
+  {
+   "t": "texto",
+   "escuro": true,
+   "rotulo": "Para mandar a alguém",
+   "titulo": "O bairro que<br>subiu 24,6%",
+   "texto": "Em Jardim da Penha, o m² ficou 24,6% mais caro em um ano, a maior alta entre os dez bairros mais caros da cidade. O topo continua na Praia do Canto: R$ 19.573."
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "XwF62FnEhbU",
+  "S26Uun52Ty4",
+  "Y2KvJtMCH-8"
+ ]
+}
