@@ -1,0 +1,85 @@
+{
+ "titulo": "Tem gente que mora nos Lençóis",
+ "tipo": "carrossel",
+ "legenda": "Você moraria no meio das dunas dos Lençóis Maranhenses?\nSão cerca de 155 mil hectares de areia branca que, depois da chuva de fevereiro a maio, se enchem de lagoas. E tem gente que vive lá dentro: nos oásis de Queimada dos Britos e Baixa Grande moram cerca de 30 famílias.\n\nComente sim ou não.\n\nSalve para a sua lista de viagens e mande para quem iria com você.\n\nWould you live in the middle of Brazil's white dunes? About 30 families do.\n\nFonte: ICMBio (guia do visitante) e Agência Gov (Unesco, jul/2024), conferidos em 18/12.\nFotos: gabriel xu, Sébastien Goldberg, Léo Castro, Seiji Seiji / Unsplash\n\n#lencoismaranhenses #maranhao #casasdobrasil #arquiteturabrasileira #imobiliariobrasil",
+ "laminas": [
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1528384171234-5a844dfc0fd7?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8OHx8bGVuY29pcyUyMG1hcmFuaGVuc2VzfGVufDF8MXx8fDE3OTc2MzA2NTN8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "Você moraria<br>no meio disso?",
+   "credito": "Foto: gabriel xu / Unsplash",
+   "altura": 17,
+   "tamanho": 70
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1550318692-698677192cfd?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NXx8bGVuY29pcyUyMG1hcmFuaGVuc2VzfGVufDF8MXx8fDE3OTc2MzA2NTN8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "São 155 mil hectares<br>de dunas brancas<br>no Maranhão.",
+   "credito": "Foto: Sébastien Goldberg / Unsplash",
+   "altura": 20,
+   "tamanho": 56
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1672271688662-3a03bbb75ec9?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NHx8bGVuY29pcyUyMG1hcmFuaGVuc2VzfGVufDF8MXx8fDE3OTc2MzA2NTN8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "De fevereiro a maio,<br>a chuva vira lagoa<br>entre as dunas.",
+   "credito": "Foto: Léo Castro / Unsplash",
+   "altura": 13,
+   "tamanho": 56,
+   "cor": "escuro"
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1602587557627-1281a7b5a9a2?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8M3x8bGVuY29pcyUyMG1hcmFuaGVuc2VzfGVufDF8MXx8fDE3OTc2MzA2NTN8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "De maio a agosto,<br>as lagoas<br>ficam cheias.",
+   "credito": "Foto: Seiji Seiji / Unsplash",
+   "altura": 72,
+   "tamanho": 52,
+   "lado": "esquerda"
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1574186150360-b77724e79e1f?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTR8fGxlbmNvaXMlMjBtYXJhbmhlbnNlc3xlbnwxfDF8fHwxNzk3NjMwNjUzfDA&ixlib=rb-4.1.0&q=85",
+   "texto": "Nos oásis de Queimada<br>dos Britos e Baixa Grande,<br>vivem cerca de 30 famílias.",
+   "credito": "Foto: Sébastien Goldberg / Unsplash",
+   "altura": 20,
+   "tamanho": 56
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1673526002708-385ae7efe1f5?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8OXx8bGVuY29pcyUyMG1hcmFuaGVuc2VzfGVufDF8MXx8fDE3OTc2MzA2NTN8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "O vizinho mais próximo<br>é uma duna.",
+   "credito": "Foto: Léo Castro / Unsplash",
+   "altura": 15,
+   "tamanho": 56
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1679338585193-fe2edb9f04a4?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Mnx8bGVuY29pcyUyMG1hcmFuaGVuc2VzfGVufDF8MXx8fDE3OTc2MzA2NTN8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "Patrimônio da Humanidade<br>desde 2024.",
+   "credito": "Foto: Léo Castro / Unsplash",
+   "altura": 8,
+   "tamanho": 56,
+   "cor": "escuro"
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1671978773709-d1d5ac8d88e7?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8N3x8bGVuY29pcyUyMG1hcmFuaGVuc2VzfGVufDF8MXx8fDE3OTc2MzA2NTN8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "Comente sim ou não.<br>E mande para quem<br>iria com você.",
+   "credito": "Foto: Léo Castro / Unsplash",
+   "altura": 22,
+   "tamanho": 56,
+   "assinatura": true
+  }
+ ],
+ "unsplash": [
+  "U5_Ssu4XzaI",
+  "0B93Axrl_YQ",
+  "s0EKwK7xzT8",
+  "ZfTyzRFRYIA",
+  "6EbWiWCo6VM",
+  "mJFhLTn7lho",
+  "ynTS0QlCPyI",
+  "17Brn8ZIxyA"
+ ]
+}
