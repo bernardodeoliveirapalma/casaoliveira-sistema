@@ -57,7 +57,7 @@ async function canal() {
   const d = await gql('query { account { organizations { id name } } }');
   const orgs = d.account.organizations as { id: string; name: string }[];
   for (const o of orgs) {
-    const c = await gql('query($o: String!) { channels(input: { organizationId: $o }) { id name service type } }', { o: o.id });
+    const c = await gql(`query { channels(input: { organizationId: ${JSON.stringify(o.id)} }) { id name service type } }`);
     const li = (c.channels as { id: string; name: string; service: string; type: string }[]).find((x) => x.service === 'linkedin');
     if (li) return { organizationId: o.id, canal: li };
   }
