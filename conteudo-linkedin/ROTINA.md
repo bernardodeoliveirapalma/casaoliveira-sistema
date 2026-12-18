@@ -1,7 +1,7 @@
 # Rotina semanal · LinkedIn da Casa Oliveira
 
 Página: linkedin.com/company/casaoliveiracuradoria. Publicação pelo Buffer (plano grátis).
-Uma execução por semana (domingo) prepara os 3 posts da semana seguinte.
+Uma execução por semana (domingo) prepara os 3 posts da PRIMEIRA semana futura que ainda não tem posts em conteudo-linkedin/agendados/ (confira as datas no post.json de cada pasta; se a semana seguinte já estiver agendada, prepare a outra). Nunca agende duas vezes a mesma data.
 
 ## Grade
 - Terça 8h30 (11:30Z) · Mercado de Florianópolis: um dado ou notícia pública da região e a nossa leitura (o que muda para quem compra e para quem vende). Imagem: card (tipo "card").
