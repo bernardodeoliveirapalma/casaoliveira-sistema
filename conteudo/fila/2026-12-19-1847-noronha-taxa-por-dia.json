@@ -1,0 +1,71 @@
+{
+ "titulo": "Em Noronha, até ficar tem preço",
+ "tipo": "carrossel",
+ "legenda": "Em Fernando de Noronha, você paga por cada dia na ilha.\nÉ a Taxa de Preservação Ambiental, criada em 1989 e reajustada todo ano pela inflação. Em 2026, um dia custa R$ 105,79. Uma semana, R$ 672,85. Um mês inteiro, R$ 7.460,56. E as praias do Parque Nacional Marinho, como o Sancho, cobram ingresso à parte.\n\nQuantos dias você ficaria? Comente.\n\nSalve para planejar a viagem e mande para quem sonha com Noronha.\n\nIn Fernando de Noronha, every day on the island has a fee: R$ 105.79 a day in 2026.\n\nFonte: Diario de Pernambuco (jan/2026), Brasilturis e Travel.com.br, conferidos em 19/12.\nFotos: RODOLFO BARRETTO, Matheus Frade, Allan Rodrigues / Unsplash\n\n#fernandodenoronha #noronha #pernambuco #viagembrasil #imobiliariobrasil",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1583078576654-8d59f064b6b1?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8ZmVybmFuZG8lMjBkZSUyMG5vcm9uaGF8ZW58MXwxfHx8MTc5NzcxNzA0MHww&ixlib=rb-4.1.0&q=85",
+   "rotulo": "Destino",
+   "titulo": "Em Noronha, até ficar<br>tem preço",
+   "marca": false
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1583078576664-667ef9c59be4?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8M3x8ZmVybmFuZG8lMjBkZSUyMG5vcm9uaGF8ZW58MXwxfHx8MTc5NzcxNzA0MHww&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: RODOLFO BARRETTO / Unsplash",
+   "legenda": "Quem desce em Noronha paga uma taxa por cada dia na ilha."
+  },
+  {
+   "t": "lista",
+   "rotulo": "Destino",
+   "titulo": "Quanto custa ficar em 2026",
+   "itens": [
+    [
+     "1 dia.",
+     "R$ 105,79."
+    ],
+    [
+     "7 dias.",
+     "R$ 672,85."
+    ],
+    [
+     "30 dias.",
+     "R$ 7.460,56."
+    ],
+    [
+     "Ficou além do previsto?",
+     "Os dias extras saem em dobro."
+    ]
+   ]
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1643197849529-545b16c3c7e0?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Nnx8ZmVybmFuZG8lMjBkZSUyMG5vcm9uaGF8ZW58MXwxfHx8MTc5NzcxNzA0MHww&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Matheus Frade / Unsplash",
+   "legenda": "Sancho, Porcos e Atalaia ainda pedem o ingresso do Parque Nacional Marinho."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1653937265151-623cae17c2cc?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTF8fGZlcm5hbmRvJTIwZGUlMjBub3JvbmhhfGVufDF8MXx8fDE3OTc3MTcwNDB8MA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Allan Rodrigues / Unsplash",
+   "legenda": "A taxa existe desde 1989 e sobe todo ano com a inflação."
+  },
+  {
+   "t": "texto",
+   "escuro": true,
+   "rotulo": "Destino",
+   "titulo": "Um mês no paraíso,<br>R$ 7,4 mil só de taxa.",
+   "texto": "Antes da passagem e da pousada. Quantos dias você ficaria em Noronha? Mande para quem diz que um dia vai morar lá."
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "fqqDOrkRIzw",
+  "CrDYU2_iQEY",
+  "qMo4htItGJw",
+  "HFbjuPEc9l0"
+ ]
+}
