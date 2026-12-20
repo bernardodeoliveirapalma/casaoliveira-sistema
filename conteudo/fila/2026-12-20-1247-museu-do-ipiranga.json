@@ -1,0 +1,21 @@
+{
+ "titulo": "R$ 235 milhões para salvar um palácio",
+ "tipo": "reel",
+ "legenda": "R$ 235 milhões para salvar um palácio de 1890.\nO Museu do Ipiranga, em São Paulo, fechou em 2013 por risco no telhado e ficou nove anos sem receber visitas. A restauração começou em 2019, durou três anos e acrescentou 6.800 m² ao prédio, dobrando a área útil. As salas de exposição passaram de 12 para 49, com mirante e um novo saguão. Reabriu em setembro de 2022, no bicentenário da Independência.\n\nVocê já entrou no novo Ipiranga? Conta aqui.\nSalve para o próximo passeio em São Paulo e mande para quem ama a cidade.\n\nSão Paulo's Ipiranga Museum, an 1890 palace, reopened in 2022 after a R$ 235 million restoration that doubled its usable area.\n\nFonte: Agência FAPESP, Forbes Brasil e Diário do Grande ABC. Consultados em 20/12.\nVídeo: danchucky / Pixabay\n\n#imobiliariobrasil #museudoipiranga #saopaulo #restauro #arquitetura",
+ "roteiro": {
+  "estilo": "cinema",
+  "editoria": "Arquitetura",
+  "video": "https://cdn.pixabay.com/video/2025/08/13/297028_large.mp4",
+  "inicio": 1,
+  "foco": 0.4,
+  "credito": "Vídeo: danchucky / Pixabay",
+  "musica": "lobby-time",
+  "cenas": [
+   {"texto": "*R$ 235 milhões* para salvar um *palácio de 1890*.", "seg": 3.5},
+   {"rotulo": "São Paulo", "texto": "O *Museu do Ipiranga* ficou *nove anos* fechado.", "seg": 3.5},
+   {"rotulo": "A obra", "texto": "Ganhou *6.800 m²* e passou de *12 para 49 salas*.", "seg": 3.5},
+   {"texto": "Você já entrou? Mande para quem *ama São Paulo*.", "seg": 3.5}
+  ]
+ },
+ "pixabay": [297028]
+}
