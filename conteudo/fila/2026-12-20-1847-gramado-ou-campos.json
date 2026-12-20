@@ -1,0 +1,71 @@
+{
+ "titulo": "Natal na serra: Gramado ou Campos?",
+ "tipo": "carrossel",
+ "legenda": "Gramado ou Campos do Jordão: onde você passaria o Natal?\nEm Gramado, o 41º Natal Luz acende quase 4 milhões de pontos de LED e segue até 17 de janeiro de 2027. Em Campos do Jordão, a 1.628 metros, a cidade mais alta do Brasil, o verão fica entre 16 e 25 graus.\n\nComente G ou C.\n\nSalve para planejar a viagem e mande para quem sobe a serra com você.\n\nGramado or Campos do Jordão: where would you spend Christmas in Brazil's mountains?\n\nFonte: Gramadotur (via Jornal do Comércio, out/2026) e Catraca Livre; IBGE e Climatempo (via Estado de Minas), conferidos em 20/12.\nFotos: Edson Junior, Willian Justen de Vasconcellos, Gabriel Ramos / Unsplash\n\n#gramado #camposdojordao #natalluz #serragaucha #imobiliariobrasil",
+ "laminas": [
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1668717342337-7185f43d60ea?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8M3x8R3JhbWFkb3xlbnwxfDF8fHwxNzk3ODAzNDQxfDA&ixlib=rb-4.1.0&q=85",
+   "texto": "Natal na serra.<br>Gramado ou<br>Campos do Jordão?",
+   "credito": "Foto: Edson Junior / Unsplash",
+   "altura": 11,
+   "tamanho": 60,
+   "lado": "esquerda"
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1667401764777-e9be5e4b4c39?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8N3x8R3JhbWFkb3xlbnwxfDF8fHwxNzk3ODAzNDQxfDA&ixlib=rb-4.1.0&q=85",
+   "texto": "Gramado acende<br>quase 4 milhões<br>de pontos de LED.",
+   "credito": "Foto: Willian Justen de Vasconcellos / Unsplash",
+   "altura": 13,
+   "tamanho": 54
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1667401765863-701deaa1518a?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTB8fEdyYW1hZG98ZW58MXwxfHx8MTc5NzgwMzQ0MXww&ixlib=rb-4.1.0&q=85",
+   "texto": "É o 41º Natal Luz.<br>Vai até<br>17 de janeiro.",
+   "credito": "Foto: Willian Justen de Vasconcellos / Unsplash",
+   "altura": 12,
+   "tamanho": 56,
+   "lado": "esquerda"
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1668861711790-17594ba17413?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8Q2FtcG9zJTIwZG8lMjBKb3JkYW98ZW58MXwxfHx8MTc5NzgwMzQ0Mnww&ixlib=rb-4.1.0&q=85",
+   "texto": "Campos do Jordão<br>fica a 1.628 metros.<br>É a cidade mais alta<br>do Brasil.",
+   "credito": "Foto: Gabriel Ramos / Unsplash",
+   "altura": 14,
+   "tamanho": 52,
+   "lado": "esquerda"
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1668861624548-56476d853d0c?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTF8fENhbXBvcyUyMGRvJTIwSm9yZGFvfGVufDF8MXx8fDE3OTc4MDM0NDJ8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "No verão de lá,<br>faz entre<br>16 e 25 graus.",
+   "credito": "Foto: Gabriel Ramos / Unsplash",
+   "altura": 14,
+   "tamanho": 56,
+   "lado": "esquerda",
+   "cor": "escuro"
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1668861678994-bea478d2d298?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8OXx8Q2FtcG9zJTIwZG8lMjBKb3JkYW98ZW58MXwxfHx8MTc5NzgwMzQ0Mnww&ixlib=rb-4.1.0&q=85",
+   "texto": "Comente G ou C.<br>E marque quem<br>sobe a serra<br>com você.",
+   "credito": "Foto: Gabriel Ramos / Unsplash",
+   "altura": 32,
+   "tamanho": 46,
+   "assinatura": true,
+   "lado": "direita",
+   "cor": "escuro"
+  }
+ ],
+ "unsplash": [
+  "CWGGSi5FEhc",
+  "m_SJ_TvNxtU",
+  "pjsxNVO1CdA",
+  "GXcy_NMBvIo",
+  "wrsXACBQ_OU",
+  "3L4csELB06o"
+ ]
+}
