@@ -1,0 +1,71 @@
+{
+ "titulo": "A Catedral de Brasília começa no escuro",
+ "tipo": "carrossel",
+ "legenda": "A Catedral de Brasília começa no escuro.\nVocê desce por um túnel e sai em uma nave cheia de luz. O projeto é de Oscar Niemeyer, com cálculo de Joaquim Cardozo. Os 2.240 m² de vitrais são de Marianne Peretti, que riscou os 16 desenhos em tamanho real.\n\nA estrutura ficou pronta em 21 de abril de 1960, no dia em que a capital nasceu. A inauguração da igreja veio em 31 de maio de 1970.\n\nBrasília's cathedral begins in the dark: a tunnel leads you down, then into the light.\n\nVocê já entrou? Comente sim ou não.\nSalve para a próxima viagem e mande para quem precisa ver essa luz.\n\nFontes: Metrópoles, Gazeta de S. Paulo, Sesc SP e Forbes, consultados em 21/12.\nFotos: Gustavo Leighton, Maick Maciel, Nathana Rebouças, Carlyson Oliveira, João Mansano, João Pedro Sconetto, Marisa Cornelsen / Unsplash\n\n#imobiliariobrasil #brasilia #oscarniemeyer #catedraldebrasilia #arquiteturabrasileira",
+ "laminas": [
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1598383566790-e699aaea2bf3?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NHx8Q2F0ZWRyYWwlMjBNZXRyb3BvbGl0YW5hJTIwQnJhc2lsaWElMjBOaWVtZXllcnxlbnwxfDF8fHwxNzk3ODg5ODkyfDA&ixlib=rb-4.1.0&q=85",
+   "texto": "A Catedral de Brasília<br>começa no escuro.",
+   "credito": "Foto: Gustavo Leighton / Unsplash",
+   "altura": 74
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1616691536547-bd49ab3030aa?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Nnx8Q2F0ZWRyYWwlMjBNZXRyb3BvbGl0YW5hJTIwQnJhc2lsaWElMjBOaWVtZXllcnxlbnwxfDF8fHwxNzk3ODg5ODkyfDA&ixlib=rb-4.1.0&q=85",
+   "texto": "Um túnel leva você<br>para baixo do chão.",
+   "credito": "Foto: Maick Maciel / Unsplash",
+   "altura": 80
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1654478730067-8dae9ac83cb4?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NXx8Q2F0ZWRyYWwlMjBNZXRyb3BvbGl0YW5hJTIwQnJhc2lsaWElMjBOaWVtZXllcnxlbnwxfDF8fHwxNzk3ODg5ODkyfDA&ixlib=rb-4.1.0&q=85",
+   "texto": "Do outro lado,<br>esta luz.",
+   "credito": "Foto: Nathana Rebouças / Unsplash",
+   "altura": 91,
+   "cor": "escuro"
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1738622365526-aac1cae457f5?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTB8fENhdGVkcmFsJTIwTWV0cm9wb2xpdGFuYSUyMEJyYXNpbGlhJTIwTmllbWV5ZXJ8ZW58MXwxfHx8MTc5Nzg4OTg5Mnww&ixlib=rb-4.1.0&q=85",
+   "texto": "Os vitrais foram<br>desenhados à mão, no chão<br>de um ginásio.",
+   "credito": "Foto: João Pedro Sconetto / Unsplash",
+   "altura": 22,
+   "tamanho": 56
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1704225896924-0e54a1a15957?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8M3x8Q2F0ZWRyYWwlMjBNZXRyb3BvbGl0YW5hJTIwQnJhc2lsaWElMjBOaWVtZXllcnxlbnwxfDF8fHwxNzk3ODg5ODkyfDA&ixlib=rb-4.1.0&q=85",
+   "texto": "São 16 colunas.<br>Cada uma pesa<br>90 toneladas.",
+   "credito": "Foto: Carlyson Oliveira / Unsplash",
+   "altura": 13,
+   "cor": "escuro"
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1554644846-39297b7ad56b?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MjB8fENhdGVkcmFsJTIwTWV0cm9wb2xpdGFuYSUyMEJyYXNpbGlhJTIwTmllbWV5ZXJ8ZW58MXwxfHx8MTc5Nzg4OTg5Mnww&ixlib=rb-4.1.0&q=85",
+   "texto": "O concreto ficou pronto<br>em 1960. A igreja só abriu<br>dez anos depois.",
+   "credito": "Foto: João Mansano / Unsplash",
+   "altura": 12,
+   "tamanho": 56
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1641404081217-91504c9ad4dd?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8OHx8Q2F0ZWRyYWwlMjBNZXRyb3BvbGl0YW5hJTIwQnJhc2lsaWElMjBOaWVtZXllcnxlbnwxfDF8fHwxNzk3ODg5ODkyfDA&ixlib=rb-4.1.0&q=85",
+   "texto": "Já entrou aqui?<br>Mande para quem<br>precisa ver essa luz.",
+   "credito": "Foto: Marisa Cornelsen / Unsplash",
+   "altura": 82,
+   "assinatura": true,
+   "tamanho": 50
+  }
+ ],
+ "unsplash": [
+  "RlK5w3agjSA",
+  "7P4QmiIDJnA",
+  "31VHuVa20c4",
+  "_MLV4AmqTOE",
+  "YeOpcKvhfeY",
+  "0KT170NZZYI",
+  "6EB66RJednc"
+ ]
+}
