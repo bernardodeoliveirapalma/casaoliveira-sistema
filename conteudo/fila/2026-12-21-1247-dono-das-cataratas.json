@@ -1,0 +1,20 @@
+{
+ "titulo": "Quem é o dono das Cataratas do Iguaçu?",
+ "tipo": "reel",
+ "legenda": "Quem é o dono das Cataratas do Iguaçu? A resposta ainda está na Justiça.\nSão 1.085 hectares do lado brasileiro, com as quedas e o Hotel das Cataratas. O Paraná diz que comprou a área em 1919, de um particular que a recebeu do Ministério da Guerra em 1910, e tem a matrícula em cartório. A União diz que a terra é federal e pediu o cancelamento em 2018. O TRF-4 deu razão ao Paraná em 2025, mas o STJ suspendeu a decisão em junho de 2026, e a gestão segue com a União até o julgamento final. Em 2024, o parque recebeu mais de 1,9 milhão de visitantes.\n\nPara você, as Cataratas são do Paraná ou do Brasil? Conta aqui.\nSalve e mande para quem já foi a Foz do Iguaçu.\n\nWho owns Iguaçu Falls? Paraná State and Brazil's federal government are still disputing the 1,085 hectares in court.\n\nFonte: InfoMoney (18/03/2025), Agência Estadual de Notícias do Paraná (22/09/2025), Bem Paraná e H2FOZ (julho de 2026). Consultados em 21/12.\nVídeo: Razzak_100 / Pixabay\n\n#imobiliariobrasil #fozdoiguacu #cataratasdoiguacu #parana #imoveis",
+ "roteiro": {
+  "estilo": "cinema",
+  "editoria": "Notícia",
+  "video": "https://cdn.pixabay.com/video/2026/11/15/389193_large.mp4",
+  "inicio": 0,
+  "credito": "Vídeo: Razzak_100 / Pixabay",
+  "musica": "bossa-antigua",
+  "cenas": [
+   {"texto": "Quem é o *dono* das *Cataratas do Iguaçu*?", "seg": 3.5},
+   {"rotulo": "Foz do Iguaçu", "texto": "O *Paraná* diz que *comprou* a área em *1919*.", "seg": 3.5},
+   {"rotulo": "A disputa", "texto": "A *União* diz que é federal. São *1.085 hectares*.", "seg": 3.5},
+   {"texto": "Ainda *sem decisão final*. Mande para quem *já foi lá*.", "seg": 3.5}
+  ]
+ },
+ "pixabay": [389193]
+}
