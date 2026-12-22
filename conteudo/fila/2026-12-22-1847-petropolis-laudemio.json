@@ -1,0 +1,73 @@
+{
+ "titulo": "Em Petrópolis, a venda paga taxa à família imperial",
+ "tipo": "carrossel",
+ "legenda": "Em Petrópolis, vender um imóvel ainda pode render dinheiro à família imperial.\nNa área da antiga Fazenda do Córrego Seco, que inclui o Centro, cada venda paga 2,5% de laudêmio à Companhia Imobiliária de Petrópolis, dirigida por descendentes de Dom Pedro II. Não é imposto: a taxa vem do contrato de uso da terra, do tempo do Império.\n\nVocê sabia dessa? Salve para consultar antes de comprar e mande para quem sonha com uma casa na serra.\n\nIn parts of Petrópolis, every property sale still pays 2.5% to a company run by heirs of Brazil's last emperor.\n\nFonte: InfoMoney; Band; QuintoAndar; Diário do Rio; Aventuras na História; Migalhas; balanço de 2025 da Companhia Imobiliária de Petrópolis; Prefeitura de Petrópolis. Consulta em 22/12.\nFotos: Mauro Lima, Luiz Ernesto, Samuel Nascimento da Silva / Unsplash\n\n#imobiliariobrasil #petropolis #laudemio #comprarimovel #serrafluminense",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1584964437492-356264b6a488?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NHx8cGV0cm9wb2xpcyUyMGJyYXppbHxlbnwxfDF8fHwxNzk3OTc2MjMzfDA&ixlib=rb-4.1.0&q=85",
+   "rotulo": "Guia",
+   "titulo": "Em Petrópolis,<br>a venda paga taxa<br>à família imperial",
+   "marca": false
+  },
+  {
+   "t": "numero",
+   "rotulo": "Petrópolis, RJ",
+   "n": "2,5%",
+   "titulo": "do valor<br>da venda.",
+   "texto": "É o laudêmio, cobrado no Centro e em alguns bairros. Num imóvel de R$ 1 milhão, pode chegar a R$ 25 mil."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1761316955638-99411c9b259d?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTV8fHBldHJvcG9saXN8ZW58MXwxfHx8MTc5Nzk3NjIzM3ww&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Luiz Ernesto / Unsplash",
+   "legenda": "A Catedral guarda o Mausoléu Imperial."
+  },
+  {
+   "t": "texto",
+   "rotulo": "De onde vem",
+   "titulo": "A cidade nasceu<br>numa fazenda.",
+   "texto": "Dom Pedro I comprou o Córrego Seco em 1830. Em 1843, Dom Pedro II cedeu as terras para criar Petrópolis, mas manteve o domínio sobre elas. Quem compra ali leva o uso do terreno e, a cada venda, paga a taxa."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1635982321413-dda50caeee44?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NXx8cXVpdGFuZGluaGF8ZW58MXx8fHwxNzk3OTc2MjQ1fDA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Mauro Lima / Unsplash",
+   "legenda": "Palácio Quitandinha, erguido para ser hotel cassino."
+  },
+  {
+   "t": "lista",
+   "rotulo": "Antes de comprar",
+   "titulo": "Três perguntas<br>na serra.",
+   "itens": [
+    [
+     "O imóvel é foreiro?",
+     "Peça a matrícula atualizada e confira."
+    ],
+    [
+     "Quem paga o laudêmio?",
+     "A regra é o vendedor. Na prática, pode sobrar para você. Combine por escrito."
+    ],
+    [
+     "Já está na conta?",
+     "O pagamento é à vista e sai antes da escritura."
+    ]
+   ]
+  },
+  {
+   "t": "texto",
+   "escuro": true,
+   "rotulo": "O que pouca gente sabe",
+   "titulo": "O dinheiro não vai<br>para o governo.",
+   "texto": "Vai para a Companhia Imobiliária de Petrópolis, empresa privada com sede na Avenida Koeler, no Centro. O presidente que assina o balanço de 2025 é Afonso de Bourbon de Orleans e Bragança."
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "3MK19dgSwn4",
+  "pEdvs7l2L1w",
+  "TJEKvoz4obQ"
+ ]
+}
