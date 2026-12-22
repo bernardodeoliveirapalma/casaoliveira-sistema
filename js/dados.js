@@ -233,6 +233,14 @@ function DadosDemo() {
     },
     removerCliente: function (id) { db.clientes = db.clientes.filter(function (c) { return c.id !== id; }); salvar(); return Promise.resolve(); },
     anotacoes: function (id) { var c = this.cliente(id); return Promise.resolve(c && c.notas ? c.notas.slice().reverse() : []); },
+    acessos: function () { return Promise.resolve((db.acessos || []).slice()); },
+    salvarAcesso: function (a) {
+      db.acessos = db.acessos || [];
+      if (!a.id) { a.id = 'ac' + Date.now(); db.acessos.push(a); }
+      else { var i = db.acessos.findIndex(function (x) { return x.id === a.id; }); if (i >= 0) db.acessos[i] = a; }
+      salvar(); return Promise.resolve(a);
+    },
+    removerAcesso: function (id) { db.acessos = (db.acessos || []).filter(function (a) { return a.id !== id; }); salvar(); return Promise.resolve(); },
     anotar: function (id, texto) {
       var c = this.cliente(id); c.notas = c.notas || [];
       c.notas.push({ texto: texto, autor: eu ? eu.nome : '', criadoEm: new Date().toISOString() }); salvar();
@@ -514,6 +522,17 @@ function DadosSupabase() {
       return sb.from('anotacoes').select('texto, criado_em, perfis(nome)').eq('cliente_id', id).order('criado_em', { ascending: false })
         .then(falhou).then(function (l) { return l.map(function (a) { return { texto: a.texto, criadoEm: a.criado_em, autor: a.perfis ? a.perfis.nome : '' }; }); });
     },
+    acessos: function () {
+      return sb.from('acessos_casa').select('*').order('plataforma').then(falhou).then(function (l) {
+        return l.map(function (a) { return { id: a.id, plataforma: a.plataforma, link: a.link || '', usuario: a.usuario || '', senha: a.senha || '', observacao: a.observacao || '' }; });
+      });
+    },
+    salvarAcesso: function (a) {
+      var linha = { plataforma: a.plataforma, link: a.link || null, usuario: a.usuario || null, senha: a.senha || null, observacao: a.observacao || null, atualizado_em: new Date().toISOString() };
+      var q = a.id ? sb.from('acessos_casa').update(linha).eq('id', a.id).select().single() : sb.from('acessos_casa').insert(linha).select().single();
+      return q.then(falhou).then(function (r) { a.id = r.id; return a; });
+    },
+    removerAcesso: function (id) { return sb.from('acessos_casa').delete().eq('id', id).then(falhou); },
     anotar: function (id, texto) { return sb.from('anotacoes').insert({ cliente_id: id, texto: texto, autor: eu && eu.id }).then(falhou); },
     salvarImovel: function (im) {
       var novo = !im.id;
