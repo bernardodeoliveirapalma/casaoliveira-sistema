@@ -1,0 +1,61 @@
+{
+ "titulo": "Este prédio tem mais casas que 254 cidades",
+ "tipo": "carrossel",
+ "legenda": "Este prédio tem mais casas do que 254 cidades do Brasil.\nÉ o Copan, no Centro de São Paulo, desenhado por Oscar Niemeyer e erguido entre 1952 e 1966. São 1.160 apartamentos em seis blocos, 32 andares e 72 lojas na galeria do térreo. A comparação é com os domicílios de cada município no Censo 2022.\n\nEm qual andar você moraria? Comente um número de 1 a 32.\nSalve para a próxima ida a São Paulo e mande para quem toparia ser seu vizinho.\n\nSão Paulo's Copan building holds 1,160 apartments, more homes than 254 Brazilian towns.\n\nFontes: Agência IBGE Notícias, 28/11/2022; g1, 29/6/2023, via SíndicoNet.\nFotos: Gláuber Sampaio, Darwin Boaventura, Wylkon Cardoso, R Spegel / Unsplash\n\n#edificiocopan #oscarniemeyer #saopaulo #arquiteturabrasileira #centrosp",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1585832617635-5cfd17126261?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NHx8Y29wYW4lMjBuaWVtZXllcnxlbnwxfDF8fHwxNzk4MDYyNjU2fDA&ixlib=rb-4.1.0&q=85",
+   "rotulo": "Arquitetura",
+   "titulo": "Este prédio tem<br>mais casas que<br>254 cidades",
+   "marca": false
+  },
+  {
+   "t": "numero",
+   "rotulo": "Edifício Copan, São Paulo",
+   "n": "1.160",
+   "titulo": "apartamentos<br>num endereço só.",
+   "texto": "Serra da Saudade, em Minas, a cidade menos populosa do país no Censo 2022, tinha 576 domicílios. Cabe duas vezes no Copan."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1564354620109-f815b7c09e40?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Nnx8Y29wYW4lMjBzYW8lMjBwYXVsbyUyMGJ1aWxkaW5nfGVufDF8MXx8fDE3OTgwNjI2NDR8MA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Gláuber Sampaio / Unsplash",
+   "legenda": "No térreo, uma galeria com 72 lojas."
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1727621504082-4026647f6fc5?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8Y29wYW4lMjBidWlsZGluZ3xlbnwxfDB8fHwxNzk4MDYyNjU1fDA&ixlib=rb-4.1.0&q=85",
+   "texto": "Lá dentro, tem de quitinete<br>a cobertura com mais<br>de 200 m².",
+   "credito": "Foto: Darwin Boaventura / Unsplash",
+   "altura": 80,
+   "tamanho": 56
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1603285093892-2470a8c9fde4?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8Y29wYW4lMjBidWlsZGluZ3xlbnwxfDF8fHwxNzk4MDYyNjU1fDA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Wylkon Cardoso / Unsplash",
+   "legenda": "A rede azul veio para proteger quem passa: a fachada soltava pastilhas."
+  },
+  {
+   "t": "texto",
+   "rotulo": "São 32 andares",
+   "titulo": "Em qual deles<br>você moraria?",
+   "texto": "Comente um número de 1 a 32. E mande para quem toparia ser seu vizinho no Copan.",
+   "foto": "https://images.unsplash.com/photo-1598900863486-35aafeb08068?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTd8fGNvcGFuJTIwc2FvJTIwcGF1bG98ZW58MXwwfHx8MTc5ODA2MjY1NXww&ixlib=rb-4.1.0&q=85",
+   "alturaFoto": 560,
+   "posicaoFoto": "left center",
+   "notaFoto": "O Copan à esquerda. Foto: R Spegel / Unsplash"
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "3ugLSp6jNxo",
+  "WGBwYfLgv5I",
+  "aG-2uMcW5VE",
+  "1MPovxF5nd8",
+  "PbXQuH5fj0U"
+ ]
+}
