@@ -52,21 +52,21 @@ function montar(corpo: string, nome: string, botao?: { texto?: string | null; ur
   const pn = primeiroNome(nome);
   const texto = corpo.replace(/\{nome\}/g, pn || 'tudo bem').replace(/\n{3,}/g, '\n\n').trim();
   const paragrafos = texto.split(/\n\n/).map((p) =>
-    '<p style="margin:0 0 16px;font-size:16px;line-height:1.65;color:#3B3328">' + esc(p).replace(/\n/g, '<br>') + '</p>').join('');
+    '<p style="margin:0 0 16px;font-family:Helvetica,Arial,sans-serif;font-size:16px;line-height:1.65;color:#3B2C20">' + esc(p).replace(/\n/g, '<br>') + '</p>').join('');
   const btn = botao?.texto && botao?.url && /^https:\/\//.test(botao.url)
-    ? '<p style="margin:26px 0 8px"><a href="' + esc(botao.url) + '" style="display:inline-block;background:#3F4A3A;color:#F7F3EC;text-decoration:none;padding:13px 26px;border-radius:999px;font-size:15px">' + esc(botao.texto) + '</a></p>'
+    ? '<p style="margin:26px 0 8px"><a href="' + esc(botao.url) + '" style="display:inline-block;background:#3E4A36;color:#F2F0EB;text-decoration:none;padding:14px 28px;border-radius:999px;font-family:Helvetica,Arial,sans-serif;font-size:15px">' + esc(botao.texto) + '</a></p>'
     : '';
   const rodape = sair
-    ? 'Você recebe este e-mail porque tem contato com a Casa Oliveira. <a href="' + esc(sair) + '" style="color:#8A7D6B">Não quero mais receber</a>.'
+    ? 'Você recebe este e-mail porque tem contato com a Casa Oliveira. <a href="' + esc(sair) + '" style="color:#6A5745">Não quero mais receber</a>.'
     : 'Casa Oliveira · Curadoria imobiliária em Florianópolis';
   const html = '<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"></head>' +
-    '<body style="margin:0;background:#F2EEE6;font-family:Georgia,\'Times New Roman\',serif">' +
-    '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#F2EEE6"><tr><td align="center" style="padding:32px 16px">' +
+    '<body style="margin:0;background:#F2F0EB;font-family:Helvetica,Arial,sans-serif">' +
+    '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#F2F0EB"><tr><td align="center" style="padding:32px 16px">' +
     '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px">' +
-    '<tr><td style="padding:0 8px 18px;font-size:22px;letter-spacing:4px;color:#3F4A3A;text-transform:uppercase">Casa Oliveira</td></tr>' +
+    '<tr><td align="center" style="padding:4px 8px 24px"><img src="' + PAINEL + '/assets/marca/horizontal-verde.png" width="250" alt="Casa Oliveira, curadoria imobiliária" style="display:block;width:250px;max-width:80%;height:auto;border:0;font-family:Georgia,serif;font-size:20px;letter-spacing:4px;color:#3E4A36"></td></tr>' +
     '<tr><td style="background:#FFFFFF;border-radius:18px;padding:34px 30px">' + paragrafos + btn +
-    '<p style="margin:22px 0 0;font-size:16px;color:#3B3328">Ane &amp; Bernardo<br><span style="color:#8A7D6B">Casa Oliveira</span></p></td></tr>' +
-    '<tr><td style="padding:18px 8px;font-size:12px;line-height:1.6;color:#8A7D6B;font-family:Arial,sans-serif">' + rodape + '</td></tr>' +
+    '<p style="margin:24px 0 0;font-family:Georgia,\'Times New Roman\',serif;font-size:18px;color:#111F0E">Ane &amp; Bernardo<br><span style="font-family:Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#6A5745">Casa Oliveira</span></p></td></tr>' +
+    '<tr><td style="padding:18px 8px;font-size:12px;line-height:1.6;color:#6A5745;font-family:Helvetica,Arial,sans-serif;text-align:center">' + rodape + '</td></tr>' +
     '</table></td></tr></table></body></html>';
   return { html, texto: texto + (botao?.texto && botao?.url ? '\n\n' + botao.texto + ': ' + botao.url : '') + '\n\nAne & Bernardo, Casa Oliveira' + (sair ? '\n\nNão quer mais receber? ' + sair : '') };
 }
