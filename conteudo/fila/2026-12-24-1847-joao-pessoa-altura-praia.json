@@ -1,0 +1,85 @@
+{
+ "titulo": "Em João Pessoa, prédio na praia tem teto: 12,90 m",
+ "tipo": "carrossel",
+ "legenda": "Em João Pessoa, quem constrói de frente para o mar esbarra num limite: 12,90 metros.\nA proteção da orla está na Constituição da Paraíba desde 1989 e vale para os primeiros 500 metros. A altura sobe aos poucos, até 35 metros no fim da faixa. Em 9 de dezembro, prefeitura e Ministério Público assinaram um acordo para fiscalizar melhor. O m² médio anunciado na cidade está em R$ 8.459.\n\nPrédio baixo na praia: você é a favor ou contra? Salve para consultar depois e mande para quem sonha morar em João Pessoa.\n\nIn João Pessoa, new beachfront buildings start at a 12.9-meter height cap.\n\nFontes: Jornal da Paraíba, 15/02; WSCOM e Paraíba Online, 09/12; FipeZAP, novembro de 2026.\nFotos: thiago japyassu, Hugo Fabricio / Unsplash\n\n#joaopessoa #paraiba #mercadoimobiliario #morarnapraia #urbanismo",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1704659862301-b5420b437ac9?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Mnx8UGFyYWliYSUyMEJyYXppbCUyMGNvYXN0fGVufDF8MHx8fDE3OTgxNDkwNzl8MA&ixlib=rb-4.1.0&q=85&rect=560,0,2700,3373",
+   "rotulo": "Guia",
+   "titulo": "Na praia de João Pessoa,<br>prédio tem teto:<br>12,90 metros",
+   "marca": false
+  },
+  {
+   "t": "texto",
+   "rotulo": "Desde 1989",
+   "titulo": "A orla está na<br>Constituição",
+   "texto": "A Constituição da Paraíba protege uma faixa de 500 metros, contada a partir da linha da maré alta. De frente para o mar, só prédio baixo. Dali para dentro, a altura cresce aos poucos."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1732217164523-d147e04babaf?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8Sm9hbyUyMFBlc3NvYSUyMGNpdHl8ZW58MXwwfHx8MTc5ODE0OTA4MHww&ixlib=rb-4.1.0&q=85&rect=1500,0,1814,2268",
+   "credito": "Foto: Hugo Fabricio / Unsplash",
+   "legenda": "Tambaú vista do alto. A construção redonda, na areia, é o Hotel Tambaú."
+  },
+  {
+   "t": "lista",
+   "rotulo": "A regra",
+   "titulo": "Do mar para dentro",
+   "itens": [
+    [
+     "12,90 metros.",
+     "O limite no começo da faixa, de frente para a praia."
+    ],
+    [
+     "35 metros.",
+     "O máximo permitido no fim dos 500 metros."
+    ],
+    [
+     "Depois da faixa.",
+     "Esse limite deixa de valer. É ali que as torres aparecem."
+    ]
+   ]
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1582741099331-e0918de0565f?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8Sm8lQzMlQTNvJTIwUGVzc29hJTIwQnJhemlsfGVufDF8MHx8fDE3OTgxNDkwODB8MA&ixlib=rb-4.1.0&q=85&rect=1000,0,2751,3439",
+   "credito": "Foto: thiago japyassu / Unsplash",
+   "legenda": "Baixo na frente, alto atrás: a regra desenha a cidade."
+  },
+  {
+   "t": "texto",
+   "escuro": true,
+   "rotulo": "Novidade de dezembro",
+   "titulo": "Agora a obra é<br>medida 5 vezes",
+   "texto": "Prefeitura e Ministério Público assinaram um acordo no dia 9. A altura será conferida em cinco etapas, do terreno até o habite-se. A cidade tem um ano para enviar uma nova lei à Câmara."
+  },
+  {
+   "t": "lista",
+   "rotulo": "Para salvar",
+   "titulo": "Vai comprar na praia?<br>Pergunte antes",
+   "itens": [
+    [
+     "O que pode subir ao lado?",
+     "A prefeitura informa o limite de altura do terreno vizinho."
+    ],
+    [
+     "O prédio tem habite-se?",
+     "É o documento que libera a obra pronta para morar."
+    ],
+    [
+     "O que pode na cobertura?",
+     "Na orla de João Pessoa, o acordo proíbe pérgola fixa no topo."
+    ]
+   ]
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "BJyWjbVqcUM",
+  "9ZYaoUjx6zQ",
+  "FVK9Kb5C5XQ"
+ ]
+}
