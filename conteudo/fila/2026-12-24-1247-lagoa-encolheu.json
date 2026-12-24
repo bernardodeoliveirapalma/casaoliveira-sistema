@@ -1,0 +1,21 @@
+{
+ "titulo": "A Lagoa do Rio já foi quase o dobro",
+ "tipo": "reel",
+ "legenda": "A Lagoa Rodrigo de Freitas já foi quase o dobro do que você vê hoje.\nEm 1809, o espelho d'água tinha 4,1 km². Em 2024, eram 2,2 km²: 46% a menos. O resto virou chão, aterro por aterro. A sede do Flamengo, parte do Jockey Club, a Sociedade Hípica e a Selva de Pedra ficam onde antes havia água. Em 1975, depois de protestos de moradores e de arquitetos como Oscar Niemeyer e Lucio Costa, a Lagoa e sua orla foram tombadas, e o contorno da água ficou protegido.\n\nVocê sabia que o Flamengo fica em cima da antiga Lagoa? Conta aqui.\nSalve e mande para quem ama o Rio.\n\nRio's Rodrigo de Freitas Lagoon has lost 46% of its water surface to landfills since 1809.\n\nFonte: Agência O Globo, com dados do Instituto Pereira Passos (17/10/2025), revista Oecologia Australis (UFRJ) e Diário do Rio. Consultados em 24/12.\nVídeo: Kililla / Pixabay\n\n#imobiliariobrasil #lagoarodrigodefreitas #riodejaneiro #urbanismo #historiadorio",
+ "roteiro": {
+  "estilo": "cinema",
+  "editoria": "Cidades",
+  "video": "https://cdn.pixabay.com/video/2021/06/10/77236-561602373_large.mp4",
+  "inicio": 0,
+  "foco": 0.15,
+  "credito": "Vídeo: Kililla / Pixabay",
+  "musica": "inspired",
+  "cenas": [
+   {"texto": "A *Lagoa do Rio* já foi quase *o dobro*.", "seg": 3},
+   {"rotulo": "Desde 1809", "texto": "Eram *4,1 km²* de água. Hoje são *2,2 km²*.", "seg": 3.3},
+   {"rotulo": "Os aterros", "texto": "A *sede do Flamengo* fica onde antes *era Lagoa*.", "seg": 3.3},
+   {"texto": "Mande para quem *ama o Rio*.", "seg": 3}
+  ]
+ },
+ "pixabay": [77236]
+}
