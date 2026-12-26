@@ -1,0 +1,81 @@
+{
+ "titulo": "Este elevador já foi o mais alto do mundo",
+ "tipo": "carrossel",
+ "legenda": "Este elevador já foi o mais alto do mundo. E fica em Salvador.\nO Elevador Lacerda abriu em 8 de dezembro de 1873, com 63 metros. Na reforma de 1930 ganhou o desenho art déco e chegou a 72. A viagem entre a Cidade Baixa e a Cidade Alta leva cerca de 30 segundos. O Iphan tombou o elevador em 2006.\n\nVocê já subiu? Conte o ano aqui.\n\nSalve para a próxima ida à Bahia e mande para quem subiria com você.\n\nThis elevator in Salvador, Brazil, opened in 1873 as the tallest in the world.\n\nFonte: Correios (edital do selo dos 150 anos, 2023), Bahia Notícias (8/12/2023) e Oeste Geral (17/12/2026), conferidos em 26/12.\nFotos: José Maldonado, Cleverson Magalhães, Caio Arbulu, Michael Douglas, Gabriel Santos, Stefany Sá / Unsplash\n\n#elevadorlacerda #salvador #bahia #arquiteturabrasileira #artdeco",
+ "laminas": [
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1787156156725-af81ebbe0f60?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Nnx8TGFjZXJkYSUyMGVsZXZhdG9yJTIwU2FsdmFkb3IlMjBCYWhpYXxlbnwxfDF8fHwxNzk4MzIxODg5fDA&ixlib=rb-4.1.0&q=85",
+   "texto": "Este elevador<br>já foi o mais<br>alto do mundo.",
+   "credito": "Foto: José Maldonado / Unsplash",
+   "altura": 10,
+   "tamanho": 60,
+   "lado": "direita",
+   "posicao": "30% 42%",
+   "cor": "escuro"
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1603237568326-e7c5adde84ff?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8TGFjZXJkYSUyMGVsZXZhdG9yJTIwU2FsdmFkb3IlMjBCYWhpYXxlbnwxfDF8fHwxNzk4MzIxODg5fDA&ixlib=rb-4.1.0&q=85",
+   "texto": "Ele abriu<br>em Salvador, em<br>8 de dezembro de<br>1873, com 63 metros.",
+   "credito": "Foto: Cleverson Magalhães / Unsplash",
+   "altura": 13,
+   "tamanho": 50,
+   "lado": "direita",
+   "posicao": "top"
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1721761603553-b167fe8aabbf?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTB8fEVsZXZhZG9yJTIwTGFjZXJkYXxlbnwxfDF8fHwxNzk4MzIxODYzfDA&ixlib=rb-4.1.0&q=85",
+   "texto": "Antes dele,<br>o caminho<br>era ladeira<br>e guindaste.",
+   "credito": "Foto: Caio Arbulu / Unsplash",
+   "altura": 22,
+   "tamanho": 60,
+   "lado": "direita"
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1708397440521-e28f1ac020a0?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8M3x8TGFjZXJkYSUyMGVsZXZhdG9yJTIwU2FsdmFkb3IlMjBCYWhpYXxlbnwxfDF8fHwxNzk4MzIxODg5fDA&ixlib=rb-4.1.0&q=85",
+   "texto": "O rosto art déco<br>veio em 1930.<br>Ele cresceu para 72 metros.",
+   "credito": "Foto: Michael Douglas / Unsplash",
+   "altura": 12,
+   "tamanho": 56,
+   "posicao": "top"
+  },
+  {
+   "t": "numero",
+   "rotulo": "Salvador",
+   "n": "30 segundos",
+   "titulo": "É o tempo entre<br>duas cidades.",
+   "texto": "Embaixo, a Cidade Baixa, com o Mercado Modelo e o porto. Em cima, a Cidade Alta, a poucos passos do Pelourinho. No meio, uma encosta inteira."
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1674168461553-4cb7abb2f8ce?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8OHx8RWxldmFkb3IlMjBMYWNlcmRhfGVufDF8MHx8fDE3OTgzMjE5MDd8MA&ixlib=rb-4.1.0&q=85",
+   "texto": "Em um único dia<br>de 2019, 33.850<br>pessoas passaram<br>por aqui.",
+   "credito": "Foto: Gabriel Santos / Unsplash",
+   "altura": 15,
+   "tamanho": 56,
+   "lado": "direita",
+   "posicao": "14% center",
+   "cor": "escuro"
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1647181670585-38e5e843ca11?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTJ8fEVsZXZhZG9yJTIwTGFjZXJkYXxlbnwxfDF8fHwxNzk4MzIxODYzfDA&ixlib=rb-4.1.0&q=85",
+   "texto": "E lá de cima, isto.<br>Mande para quem<br>subiria com você.",
+   "credito": "Foto: Stefany Sá / Unsplash",
+   "altura": 17,
+   "tamanho": 60,
+   "assinatura": true
+  }
+ ],
+ "unsplash": [
+  "VPmFZnjQwQc",
+  "JfMZZqioMSU",
+  "mKjIUdMUC0Y",
+  "xpczLXmqcxE",
+  "hbTIABh_Tdc",
+  "p0O37qNGS7c"
+ ]
+}
