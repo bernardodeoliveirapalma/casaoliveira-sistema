@@ -1,0 +1,21 @@
+{
+ "titulo": "O castelo de pedra na porta do Rio",
+ "tipo": "reel",
+ "legenda": "Quem chega ao Rio pelo mar passa por este castelo de pedra.\nÉ a Fortaleza de Santa Cruz da Barra, em Niterói, na entrada da Baía de Guanabara. Os franceses puseram os primeiros canhões aqui em 1555. Hoje são mais de 7 mil m² construídos, 45 canhões dos séculos XVIII e XIX e uma capela de 1612. Em 2024, o Iphan aprovou o tombamento definitivo do conjunto. O Exército ainda administra o lugar, e dá para visitar de terça a domingo, das 9h às 16h, por R$ 10 a inteira. Confirme antes de ir.\n\nVocê já conhecia? Responda sim ou não.\nSalve para o próximo passeio e mande para quem vai ao Rio neste verão.\n\nSanta Cruz Fortress has guarded the entrance to Rio's Guanabara Bay for more than four centuries. Visits cost R$ 10.\n\nFonte: Agência Gov (set/2024), Diário do Rio (03/12/2026) e Fui Ser Viajante. Consultados em 26/12.\nVídeo: MoonLight1122 / Pixabay\n\n#imobiliariobrasil #niteroi #riodejaneiro #patrimoniohistorico #arquitetura",
+ "roteiro": {
+  "estilo": "cinema",
+  "editoria": "Patrimônio",
+  "video": "https://cdn.pixabay.com/video/2026/02/23/336145_large.mp4",
+  "inicio": 6,
+  "foco": 0.47,
+  "credito": "Vídeo: MoonLight1122 / Pixabay",
+  "musica": "gymnopedie-no-1",
+  "cenas": [
+   { "texto": "Um *castelo de pedra* guarda a *porta do Rio*.", "seg": 3.5 },
+   { "rotulo": "Niterói", "texto": "A *Fortaleza de Santa Cruz* tem *45 canhões*.", "seg": 3.5 },
+   { "rotulo": "Por dentro", "texto": "São *7 mil m²* e uma capela de *1612*.", "seg": 3.5 },
+   { "texto": "A visita custa *R$ 10*. Mande para quem *vai ao Rio*.", "seg": 3.5 }
+  ]
+ },
+ "pixabay": [336145]
+}
