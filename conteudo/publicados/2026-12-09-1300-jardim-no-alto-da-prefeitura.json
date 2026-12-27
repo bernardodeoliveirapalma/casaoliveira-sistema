@@ -1,0 +1,40 @@
+{
+ "titulo": "O jardim no alto da Prefeitura de São Paulo",
+ "tipo": "reel",
+ "legenda": "Tem um jardim suspenso no alto deste prédio do centro de São Paulo.\nO Edifício Matarazzo foi construído nos anos 1930 para ser a sede das Indústrias Reunidas Matarazzo, com projeto revisado pelo arquiteto italiano Marcello Piacentini. Na cobertura, um jardim com mais de 400 espécies de plantas de várias partes do mundo, lago com carpas e 3 mirantes sobre a cidade. Desde 2004, o prédio é a sede da Prefeitura, e o jardim entra no roteiro de visitas guiadas.\n\nA rooftop garden with over 400 plant species on top of São Paulo's City Hall, a 1930s building.\n\nVocê subiria para ver essa vista? Salve para consultar depois e mande para quem ama São Paulo.\n\nFontes: Prefeitura de São Paulo e Secretaria Municipal de Turismo, consultados em 9/12.\nVídeo: barrer7 / Pixabay\n\nMúsica: \"Inspired\", Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#arquiteturabrasileira #saopaulo #centrodesaopaulo #jardimsuspenso #imobiliariobrasil",
+ "roteiro": {
+  "estilo": "cinema",
+  "editoria": "Arquitetura",
+  "video": "https://cdn.pixabay.com/video/2020/01/25/31560-387675185_large.mp4",
+  "inicio": 0,
+  "credito": "Vídeo: barrer7 / Pixabay",
+  "musica": "inspired",
+  "cenas": [
+   {
+    "texto": "Tem um *jardim suspenso* no alto deste prédio de *São Paulo*.",
+    "seg": 3
+   },
+   {
+    "rotulo": "Arquitetura",
+    "texto": "O *Edifício Matarazzo* nasceu nos *anos 1930*, sede de uma indústria.",
+    "seg": 3
+   },
+   {
+    "texto": "Lá em cima: *mais de 400 espécies* de plantas, carpas e *3 mirantes*.",
+    "seg": 3
+   },
+   {
+    "texto": "Desde *2004*, é a *sede da Prefeitura*. Você subiria? *Salve* e mande.",
+    "seg": 3
+   }
+  ]
+ },
+ "pixabay": [
+  31560
+ ],
+ "publicado": {
+  "em": "2026-12-09T15:53:17.229Z",
+  "link": "https://www.instagram.com/reel/Dgu8dbFCIKD/",
+  "media_id": "18098200232678765"
+ }
+}

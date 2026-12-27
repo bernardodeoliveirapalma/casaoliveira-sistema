@@ -1,0 +1,44 @@
+{
+ "titulo": "Quem plantou o verde da Casa de Vidro",
+ "tipo": "reel",
+ "legenda": "Quem plantou o verde em volta da Casa de Vidro?\nA própria arquiteta. A casa no Morumbi, em São Paulo, foi a primeira obra construída de Lina Bo Bardi. O terreno era parte de uma antiga fazenda de chá, e Lina planejou e plantou ali um jardim de mais de 7 mil m². Hoje a fachada de vidro parece flutuar sobre os pilares, no meio do verde.\n\nLina Bo Bardi planted the garden that now surrounds her Glass House in São Paulo.\n\nVocê moraria numa casa de vidro? Salve para consultar depois e mande para quem ama arquitetura.\n\nFonte: Sesc São Paulo, \"Casa de Vidro\".\nVídeo ilustrativo: caelan / Pixabay\n\nMúsica: \"Gymnopedie No 1\", Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#casadevidro #linabobardi #arquiteturabrasileira #paisagismo #imobiliariobrasil",
+ "roteiro": {
+  "estilo": "cinema",
+  "editoria": "Arquitetura",
+  "video": "https://cdn.pixabay.com/video/2020/05/17/39270-422620693_large.mp4",
+  "inicio": 0,
+  "credito": "Vídeo: caelan / Pixabay",
+  "musica": "gymnopedie-no-1",
+  "cenas": [
+   {
+    "texto": "Quem plantou o verde em volta da *Casa de Vidro*?",
+    "seg": 3.5
+   },
+   {
+    "rotulo": "Arquitetura",
+    "texto": "*Lina Bo Bardi*, a própria arquiteta. Foi sua *primeira obra construída*.",
+    "seg": 4
+   },
+   {
+    "texto": "O terreno era uma antiga *fazenda de chá*. Lina plantou um jardim de *mais de 7 mil m²*.",
+    "seg": 4.5
+   },
+   {
+    "texto": "Hoje a fachada de vidro parece *flutuar* no meio do verde.",
+    "seg": 3.5
+   },
+   {
+    "texto": "Você moraria aqui? *Salve* e mande para quem *ama arquitetura*.",
+    "seg": 3.5
+   }
+  ]
+ },
+ "pixabay": [
+  39270
+ ],
+ "publicado": {
+  "em": "2026-12-04T15:57:15.450Z",
+  "link": "https://www.instagram.com/reel/DgiE8Two8rl/",
+  "media_id": "17909354118348981"
+ }
+}

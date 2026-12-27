@@ -1,0 +1,45 @@
+{
+ "titulo": "Curitiba guarda chuva em 68 piscinas olímpicas",
+ "tipo": "reel",
+ "legenda": "Curitiba tem espaço para guardar o equivalente a 68 piscinas olímpicas de água da chuva.\nSão cerca de 4 mil projetos aprovados com reservatório em prédios e terrenos privados, somando uns 169 mil m³. Obra que não deixa pelo menos 25% do terreno permeável, ou que impermeabiliza 3 mil m² ou mais, precisa guardar a chuva e soltar aos poucos na rede. Menos água de uma vez na rua, menos alagamento.\n\nNa sua cidade existe uma regra assim? Conta aqui.\nSalve para consultar depois e mande para quem vai construir.\n\nCuritiba holds about 169,000 m³ of rainwater in 4,000 private reservoirs, roughly 68 Olympic pools.\n\nFonte: Prefeitura de Curitiba, 4/3/2026.\nVídeo: Ambient_Nature_Atmosphere / Pixabay (imagem ilustrativa)\n\nMúsica: \"Gymnopedie No 1\", Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#imobiliariobrasil #curitiba #arquitetura #construcaocivil #sustentabilidade",
+ "roteiro": {
+  "estilo": "cinema",
+  "editoria": "Cidade",
+  "video": "https://cdn.pixabay.com/video/2020/07/05/43921-437624370_large.mp4",
+  "inicio": 0,
+  "credito": "Vídeo: Ambient_Nature_Atmosphere / Pixabay",
+  "musica": "gymnopedie-no-1",
+  "cenas": [
+   {
+    "texto": "Curitiba tem espaço para guardar *68 piscinas olímpicas* de chuva.",
+    "seg": 3.5
+   },
+   {
+    "rotulo": "Cidade",
+    "texto": "São cerca de *4 mil projetos* com reservatório de chuva.",
+    "seg": 3.5
+   },
+   {
+    "rotulo": "A regra",
+    "texto": "Obra com pouco *chão permeável* precisa *guardar a água*.",
+    "seg": 3.5
+   },
+   {
+    "texto": "A chuva vai para a rede *aos poucos*. A rua *não enche de uma vez*.",
+    "seg": 4
+   },
+   {
+    "texto": "Na sua cidade tem regra assim? *Salve* e mande para quem *vai construir*.",
+    "seg": 3.5
+   }
+  ]
+ },
+ "pixabay": [
+  43921
+ ],
+ "publicado": {
+  "em": "2026-12-12T15:57:37.969Z",
+  "link": "https://www.instagram.com/reel/Dg2rWL0hlZF/",
+  "media_id": "18063054761802746"
+ }
+}

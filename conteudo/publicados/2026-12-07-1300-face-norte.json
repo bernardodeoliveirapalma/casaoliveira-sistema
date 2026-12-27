@@ -1,0 +1,44 @@
+{
+ "titulo": "Por que a face norte é a queridinha",
+ "tipo": "reel",
+ "legenda": "Por que todo mundo pergunta pela face norte?\nNo Brasil, o sol percorre o lado norte do céu. Por isso o imóvel voltado para o norte costuma receber sol durante boa parte do dia, o ano inteiro. A face sul é mais fria e escura, o que pesa no Sul do país e pode ajudar no Norte e no Nordeste. Sol da manhã é mais suave; o da tarde aquece e, em cidade quente, pode virar estufa.\n\nWhy north-facing homes are the most wanted in Brazil: sun all year round.\n\nQual é a face da sua casa? Salve para consultar depois e mande para quem está procurando imóvel.\n\nFonte: QuintoAndar, guia de orientação solar (atualizado em 25/6/2026), consultado em 7/12.\nVídeo: rodrigokrz / Pixabay\n\nMúsica: \"Inspired\", Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#orientacaosolar #dicasdeimoveis #comprarimovel #arquiteturabrasileira #imobiliariobrasil",
+ "roteiro": {
+  "estilo": "cinema",
+  "editoria": "Casa",
+  "video": "https://cdn.pixabay.com/video/2022/11/11/138603-770315525_large.mp4",
+  "inicio": 0,
+  "credito": "Vídeo: rodrigokrz / Pixabay",
+  "musica": "inspired",
+  "cenas": [
+   {
+    "texto": "Por que todo mundo pergunta pela *face norte*?",
+    "seg": 3
+   },
+   {
+    "rotulo": "Casa",
+    "texto": "No Brasil, o sol passa *pelo lado norte*. Essa face pega sol *o ano inteiro*.",
+    "seg": 4
+   },
+   {
+    "texto": "A face sul é *mais fria e escura*. No Sul do país, isso pesa.",
+    "seg": 3.5
+   },
+   {
+    "texto": "Sol da manhã é *suave*. O da tarde *aquece* e pode virar estufa.",
+    "seg": 3.5
+   },
+   {
+    "texto": "Qual é a face da sua casa? *Salve* para a próxima visita.",
+    "seg": 3
+   }
+  ]
+ },
+ "pixabay": [
+  138603
+ ],
+ "publicado": {
+  "em": "2026-12-07T15:53:35.026Z",
+  "link": "https://www.instagram.com/reel/Dgpy6mIhUoO/",
+  "media_id": "18130820509844309"
+ }
+}
