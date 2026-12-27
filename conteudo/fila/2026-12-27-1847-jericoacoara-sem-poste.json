@@ -1,0 +1,79 @@
+{
+ "titulo": "A vila que não tem poste de luz",
+ "tipo": "carrossel",
+ "legenda": "Em Jericoacoara, no Ceará, não existe poste de luz na rua.\nA energia só chegou em 1998, por rede subterrânea. Antes, a vila se virava com geradores em alguns pontos e lamparina a querosene em casa. As ruas continuam de areia, e o carro particular fica do lado de fora. Quando escurece, sobra céu.\n\nVocê moraria numa rua sem poste? Responda sim ou não.\nSalve para a próxima viagem e mande para quem iria com você.\n\nIn Jericoacoara, Brazil, the streets are sand and there are no lampposts. Power arrived in 1998, underground.\n\nFontes: Diário do Nordeste; Estado de Minas, 30/5/2026; Correio Braziliense; O Povo, 15/10/2026; Gazeta do Povo, 14/12/2026. Consulta em 27/12.\nFotos: André Luís Rocha, Giulia May, Raphael Fernandes, Hugo Miguel, Raphael Nogueira / Unsplash\n\n#jericoacoara #jeri #ceara #vilasdobrasil #praiasdobrasil",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1639489358300-f8297bf9537a?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8SmVyaWNvYWNvYXJhfGVufDF8MXx8fDE3OTgzMjE4NDl8MA&ixlib=rb-4.1.0&q=85",
+   "rotulo": "Jericoacoara",
+   "titulo": "Nesta vila,<br>não existe<br>poste de luz",
+   "marca": false
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1639489363943-a6565abe0cc5?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NXx8SmVyaWNvYWNvYXJhfGVufDF8MXx8fDE3OTgzMjE4NDl8MA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: André Luís Rocha / Unsplash",
+   "legenda": "Jericoacoara, no Ceará. Rua de areia,<br>rede elétrica enterrada."
+  },
+  {
+   "t": "texto",
+   "rotulo": "A luz",
+   "foto": "https://images.unsplash.com/photo-1612043403501-bcb64e16be5f?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTN8fEplcmljb2Fjb2FyYXxlbnwxfDB8fHwxNzk4NDA4MzMzfDA&ixlib=rb-4.1.0&q=85",
+   "alturaFoto": 500,
+   "notaFoto": "Foto: Giulia May / Unsplash",
+   "titulo": "A energia chegou<br>em 1998.",
+   "texto": "Até ali, a vila tinha geradores em alguns pontos e lamparina a querosene em casa. A eletricidade veio enterrada, e a rua seguiu sem poste."
+  },
+  {
+   "t": "lista",
+   "rotulo": "Para salvar",
+   "titulo": "Antes de pisar<br>na areia.",
+   "itens": [
+    [
+     "O carro fica fora.",
+     "Veículo particular não circula na vila. Dentro, anda-se a pé ou de buggy."
+    ],
+    [
+     "A taxa é por pessoa.",
+     "Em 2026, R$ 41,50 para até 10 dias."
+    ],
+    [
+     "O caminho é de areia.",
+     "O trecho final, desde Jijoca, pede 4x4 ou jardineira."
+    ]
+   ]
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1637158529836-381f3e4f3cbf?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTR8fEplcmljb2Fjb2FyYXxlbnwxfDB8fHwxNzk4NDA4MzMzfDA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Raphael Fernandes / Unsplash",
+   "legenda": "Então a tarde cai."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1696219914547-4564a83e36f8?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MjB8fEplcmljb2Fjb2FyYXxlbnwxfDF8fHwxNzk4MzIxODQ5fDA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Hugo Miguel / Unsplash",
+   "legenda": "Escurece, e nenhum poste acende."
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1520257328559-2062fc7de0b3?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTl8fEplcmljb2Fjb2FyYXxlbnwxfDB8fHwxNzk4NDA4MzMzfDA&ixlib=rb-4.1.0&q=85",
+   "texto": "E o teto<br>da vila é este.<br><br>Mande para quem<br>iria com você.",
+   "credito": "Foto: Raphael Nogueira / Unsplash",
+   "altura": 76,
+   "tamanho": 68
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "WmjTN4t5bDY",
+  "Y-mDSA9a0o0",
+  "5j3TQQ-xd44",
+  "S7D2KPhLJSI",
+  "xIO1C7GqgDI",
+  "cok-OxpkrKQ"
+ ]
+}
