@@ -1,0 +1,71 @@
+{
+ "titulo": "46 andares e nenhum morador",
+ "tipo": "carrossel",
+ "legenda": "46 andares. Nenhum morador.\nO mastro da Ponte Estaiada, em São Paulo, tem 138 metros, a altura de um prédio de 46 andares. Dele saem 144 cabos de aço, que seguram duas pistas em curva sobre o rio Pinheiros. A ponte abriu em 10 de maio de 2008 e agora vai passar por obras de preservação, com investimento de mais de R$ 88 milhões.\n\nSalve para olhar com outros olhos na próxima vez e mande para quem já ficou parado na Marginal olhando para ela.\n\nThe mast of São Paulo's cable-stayed bridge is as tall as a 46-storey building.\n\nFonte: Prefeitura de São Paulo, 30/11/2026, conferida em 28/12.\nFotos: Joel Oliveira, Bruno Thethe, Filipe Freitas / Unsplash\n\n#ponteestaiada #saopaulo #marginalpinheiros #arquiteturabrasileira #engenharia",
+ "laminas": [
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1644175446914-2d3fbc77779d?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8OHx8UG9udGUlMjBFc3RhaWFkYSUyMFNhbyUyMFBhdWxvfGVufDF8MXx8fDE3OTg0MDgyNzh8MA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Joel Oliveira / Unsplash",
+   "texto": "46 andares.<br>Nenhum morador.",
+   "altura": 11,
+   "tamanho": 72
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1685709637055-e05f51e9bd9b?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NHx8UG9udGUlMjBFc3RhaWFkYSUyMFNhbyUyMFBhdWxvfGVufDF8MXx8fDE3OTg0MDgyNzh8MA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Bruno Thethe / Unsplash",
+   "texto": "É a altura do mastro<br>da Ponte Estaiada:<br>138 metros.",
+   "altura": 10,
+   "tamanho": 52
+  },
+  {
+   "t": "numero",
+   "rotulo": "São Paulo",
+   "n": "144 cabos",
+   "titulo": "Um único mastro<br>segura duas pistas.",
+   "texto": "Cada pista tem cerca de 900 metros. As duas fazem curva e se cruzam em X sobre o rio Pinheiros."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1629984557791-110bca02b88b?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8UG9udGUlMjBFc3RhaWFkYSUyMFNhbyUyMFBhdWxvfGVufDF8MXx8fDE3OTg0MDgyNzh8MA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Bruno Thethe / Unsplash",
+   "legenda": "Foi inaugurada em 10 de maio de 2008."
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1753920268119-031ca28184d6?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8N3x8UG9udGUlMjBFc3RhaWFkYSUyMFNhbyUyMFBhdWxvfGVufDF8MXx8fDE3OTg0MDgyNzh8MA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Filipe Freitas / Unsplash",
+   "texto": "Repare no vidro.<br>É ela,<br>em reflexo.",
+   "altura": 52,
+   "tamanho": 56,
+   "lado": "direita"
+  },
+  {
+   "t": "texto",
+   "rotulo": "O que vem agora",
+   "titulo": "Aos 18 anos,<br>ela vai entrar em obras.",
+   "texto": "A Prefeitura anunciou mais de R$ 88 milhões para preservar a estrutura. Todos os cabos serão inspecionados. O prazo é de 20 meses, a partir da ordem de serviço.",
+   "escuro": true
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1629984558586-3f27a5266a47?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Mnx8UG9udGUlMjBFc3RhaWFkYSUyMFNhbyUyMFBhdWxvfGVufDF8MXx8fDE3OTg0MDgyNzh8MA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Bruno Thethe / Unsplash",
+   "texto": "Mande para quem<br>já ficou parado<br>na Marginal<br>olhando para ela.",
+   "altura": 12,
+   "tamanho": 46,
+   "cor": "escuro",
+   "lado": "esquerda",
+   "posicao": "top",
+   "assinatura": true
+  }
+ ],
+ "unsplash": [
+  "t-MhwY6yAm4",
+  "78TOw7PrYJ0",
+  "Aj5PSwFrRNM",
+  "RDX2JFhRRME",
+  "T56KAD-Iyag"
+ ]
+}
