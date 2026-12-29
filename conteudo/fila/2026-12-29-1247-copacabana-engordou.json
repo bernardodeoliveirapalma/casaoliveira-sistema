@@ -1,0 +1,60 @@
+{
+ "titulo": "Copacabana engordou 85 metros",
+ "tipo": "carrossel",
+ "legenda": "A praia do Réveillon mais famoso do Brasil engordou 85 metros.\nAté 1969, a areia de Copacabana tinha cerca de 55 metros de largura, em média. A obra terminou em 1970: 3,5 milhões de metros cúbicos de areia, e a faixa chegou perto dos 140 metros. Parte da areia veio por tubos de uns 5 km. A outra parte foi despejada no mar, e as ondas ajudaram a levar até a praia. Na virada deste ano, a Prefeitura do Rio espera 2,5 milhões de pessoas ali.\n\nSalve para contar na virada e mande para quem vai passar o Réveillon no Rio.\n\nCopacabana Beach was widened by about 85 meters in 1970, with 3.5 million cubic meters of sand.\n\nFontes: Daniel Vera-Cruz (LNEC, Lisboa), \"Artificial Nourishment of Copacabana Beach\", 1972; Riotur, 22/12/2026. Consultadas em 29/12.\nFotos: Honório, Alev Takil, Shai Pal, Gabrielle Meschini, cel sky / Unsplash\n\n#copacabana #reveillon2027 #riodejaneiro #imobiliariobrasil #urbanismo",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1630410139620-15d3a0791a5b?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NXx8Q29wYWNhYmFuYSUyMFJpbyUyMGRlJTIwSmFuZWlybyUyMGFlcmlhbHxlbnwxfDF8fHwxNzk4NTU5NTMxfDA&ixlib=rb-4.1.0&q=85",
+   "rotulo": "Rio de Janeiro",
+   "titulo": "Copacabana<br>engordou<br>85 metros",
+   "marca": false
+  },
+  {
+   "t": "numero",
+   "rotulo": "Praia de Copacabana",
+   "n": "55 m",
+   "titulo": "Era a largura média<br>da areia até 1969.",
+   "texto": "Depois da obra, a faixa chegou perto dos 140 metros. A praia mais famosa do Brasil ficou mais de duas vezes mais larga."
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1674732259736-85750e340b21?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NHx8Q29wYWNhYmFuYSUyMGJlYWNofGVufDF8MXx8fDE3OTg1NTk1MzF8MA&ixlib=rb-4.1.0&q=85",
+   "credito": "<span style=\"color:#3B2C20;text-shadow:none\">Foto: Alev Takil / Unsplash</span>",
+   "texto": "3,5 milhões de m³ de areia.<br>Daria para encher<br>1.400 piscinas olímpicas.",
+   "altura": 26
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1763110805195-2d71a775e56d?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8M3x8Q29wYWNhYmFuYSUyMG5ldyUyMHllYXIlMjBmaXJld29ya3N8ZW58MXwxfHx8MTc5ODU1OTUzMnww&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Shai Pal / Unsplash",
+   "legenda": "Parte da areia veio por tubos de uns 5 km. A outra foi despejada no mar, e as ondas ajudaram a levar até a praia."
+  },
+  {
+   "t": "texto",
+   "rotulo": "Réveillon 2027",
+   "titulo": "Onde cabem<br>2,5 milhões",
+   "texto": "É o público que a Prefeitura do Rio espera em Copacabana na virada, com 12 minutos de fogos lançados de 19 balsas.",
+   "foto": "https://images.unsplash.com/photo-1698320856830-246e897b8e9b?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8M3x8Q29wYWNhYmFuYSUyMGJlYWNofGVufDF8MXx8fDE3OTg1NTk1MzF8MA&ixlib=rb-4.1.0&q=85",
+   "alturaFoto": 560,
+   "notaFoto": "Foto: Gabrielle Meschini / Unsplash"
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1678044865436-29d7fcca4ffe?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTV8fENvcGFjYWJhbmElMjBSaW8lMjBkZSUyMEphbmVpcm8lMjBhZXJpYWx8ZW58MXwxfHx8MTc5ODU1OTUzMXww&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: cel sky / Unsplash",
+   "texto": "Mande para quem<br>vai pular sete ondas<br>em Copacabana.",
+   "altura": 24
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "6AcC4emTBvw",
+  "Dqn09pAcDy8",
+  "PjiQ_X3Hg_w",
+  "7Fk-4bv0KMY",
+  "eTQGwB1HqxI"
+ ]
+}
