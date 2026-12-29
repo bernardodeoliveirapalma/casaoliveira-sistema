@@ -1,0 +1,103 @@
+{
+ "titulo": "Um apê em Balneário paga três em Pelotas",
+ "tipo": "carrossel",
+ "legenda": "Um apartamento de 70 m² em Balneário Camboriú paga três do mesmo tamanho em Pelotas. E ainda sobram R$ 76 mil.\nEm novembro, o m² médio foi de R$ 15.323 na cidade catarinense e de R$ 4.744 na gaúcha, a mais barata entre as 56 pesquisadas. A conta usa a média dos preços de anúncio. O valor de cada imóvel muda com a rua, a vista e o estado do prédio.\n\nSalve para comparar cidades antes de comprar e mande para quem sonha com um apê em Balneário.\n\nOne 70 m² apartment in Balneário Camboriú costs as much as three in Pelotas, in southern Brazil.\n\nFonte: Índice FipeZAP de Venda Residencial, informe de novembro de 2026, consultado em 29/12. Patrimônio de Pelotas: Iphan, via Folha Vitória, 15/05/2018. Cálculos nossos, com valores arredondados.\nFotos: Alex Caceres, Enio Pereira da Silva, Merlin Assogba / Unsplash\n\n#balneariocamboriu #pelotas #mercadoimobiliario #precodeimovel #imobiliariobrasil",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1705608043776-f451470353e7?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8M3x8QmFsbmUlQzMlQTFyaW8lMjBDYW1ib3JpJUMzJUJBfGVufDF8MHx8fDE3OTg1ODEwNjh8MA&ixlib=rb-4.1.0&q=85",
+   "rotulo": "Balneário Camboriú",
+   "titulo": "Um apê aqui<br>paga três em Pelotas",
+   "marca": false
+  },
+  {
+   "t": "lista",
+   "rotulo": "A conta",
+   "titulo": "70 m² aqui,<br>70 m² lá.",
+   "itens": [
+    [
+     "R$ 1,07 milhão.",
+     "Um apartamento em Balneário Camboriú (SC)."
+    ],
+    [
+     "R$ 332 mil.",
+     "Um apartamento em Pelotas (RS)."
+    ],
+    [
+     "R$ 996 mil.",
+     "Três apartamentos em Pelotas."
+    ],
+    [
+     "R$ 76 mil.",
+     "É o que ainda sobra."
+    ]
+   ]
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1672778511584-b72389fbe41f?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8QmFsbmUlQzMlQTFyaW8lMjBDYW1ib3JpJUMzJUJBfGVufDF8MHx8fDE3OTg1ODEwNjh8MA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Alex Caceres / Unsplash",
+   "legenda": "Balneário Camboriú: R$ 15.323 por m², em média.<br>Entre 56 cidades, só Vitória é mais cara."
+  },
+  {
+   "t": "texto",
+   "rotulo": "Pelotas",
+   "foto": "https://images.unsplash.com/photo-1793321746260-8f89eba47e84?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8UGVsb3Rhc3xlbnwxfDF8fHwxNzk4NTgxMTA2fDA&ixlib=rb-4.1.0&q=85",
+   "alturaFoto": 560,
+   "notaFoto": "Foto: Enio Pereira da Silva / Unsplash",
+   "titulo": "R$ 4.744 por m².",
+   "texto": "É a média mais baixa entre as 56 cidades da pesquisa FipeZAP. E não falta história: o conjunto histórico e os doces da cidade são patrimônio cultural do Brasil desde 2018."
+  },
+  {
+   "t": "lista",
+   "rotulo": "Para salvar",
+   "titulo": "O que R$ 1,07 milhão<br>compra, em média.",
+   "itens": [
+    [
+     "Balneário Camboriú.",
+     "70 m²"
+    ],
+    [
+     "São Paulo.",
+     "87 m²"
+    ],
+    [
+     "Belo Horizonte.",
+     "100 m²"
+    ],
+    [
+     "Salvador.",
+     "124 m²"
+    ],
+    [
+     "Pelotas.",
+     "226 m²"
+    ]
+   ]
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1672778511552-64b2470cf4e0?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Mnx8QmFsbmUlQzMlQTFyaW8lMjBDYW1ib3JpJUMzJUJBfGVufDF8MHx8fDE3OTg1ODEwNjh8MA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Alex Caceres / Unsplash",
+   "legenda": "A média mistura tudo. Na mesma cidade, a rua, a vista e a idade do prédio mudam o preço."
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1668104494309-1a87c44ba14c?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8N3x8QmFsbmVhcmlvJTIwQ2FtYm9yaXV8ZW58MXwwfHx8MTc5ODU4MTA2OXww&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Merlin Assogba / Unsplash",
+   "texto": "Mande para quem<br>sonha com um apê<br>em Balneário.",
+   "altura": 14,
+   "tamanho": 60
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "GvteIVS0dOo",
+  "f7h1TYbY9t4",
+  "MHKTMkPC_ZA",
+  "4WJZd1MrA10",
+  "gFR1P_y7WUU"
+ ]
+}
