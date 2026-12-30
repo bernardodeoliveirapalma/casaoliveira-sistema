@@ -1,0 +1,17 @@
+{
+ "titulo": "O Buda capixaba maior que o Cristo",
+ "tipo": "reel",
+ "legenda": "Existe um Buda no Espírito Santo maior que o Cristo Redentor.\nO Grande Buda de Ibiraçu tem 35 metros. O Cristo tem 30, sem contar o pedestal. São 350 toneladas de ferro, aço e concreto na beira da BR-101, no Mosteiro Zen Morro da Vargem. A obra levou dois anos, foi inaugurada em agosto de 2021 e, ao lado dela, uma fileira de 15 budas menores acompanha a meditação. O lugar recebe cerca de 500 mil visitantes por ano.\n\nSalve para a próxima viagem pelo Espírito Santo e mande para quem vai passar pela BR-101 neste verão.\n\nBrazil has a 35-metre Buddha, taller than Rio's Christ the Redeemer statue without its pedestal. It sits beside the BR-101 highway in Ibiraçu, Espírito Santo.\n\nFonte: Governo do Espírito Santo (28/08/2021), Bloomberg Línea (29/08/2021) e A Gazeta (07/11/2025). Consultados em 30/12.\nVídeo: AVISOtaON / Pixabay\n\n#imobiliariobrasil #espiritosanto #ibiracu #budadeibiracu #arquitetura",
+ "roteiro": {
+  "estilo": "cinema", "editoria": "Lugares",
+  "video": "https://cdn.pixabay.com/video/2025/07/11/290751_large.mp4", "inicio": 20.7, "foco": 0.5,
+  "credito": "Vídeo: AVISOtaON / Pixabay", "musica": "inspired",
+  "cenas": [
+   {"texto": "Este Buda brasileiro é *maior que o Cristo*.", "seg": 3.5},
+   {"rotulo": "Ibiraçu, Espírito Santo", "texto": "São *35 metros*. O Cristo tem *30*, sem o pedestal.", "seg": 3.8},
+   {"rotulo": "O peso", "texto": "*350 toneladas* de ferro, aço e concreto.", "seg": 3.5},
+   {"texto": "Fica na beira da *BR-101*. Mande para quem *vai pegar a estrada*.", "seg": 3.8}
+  ]
+ },
+ "pixabay": [290751]
+}
