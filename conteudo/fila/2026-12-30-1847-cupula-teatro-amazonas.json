@@ -1,0 +1,62 @@
+{
+ "titulo": "Chamaram esta cúpula de papagaio",
+ "tipo": "carrossel",
+ "legenda": "Chamaram a cúpula mais famosa da Amazônia de papagaio.\nHoje é difícil imaginar Manaus sem ela. São 36 mil peças francesas nas cores da bandeira, no alto do Teatro Amazonas, inaugurado em 31 de dezembro de 1896. Em julho deste ano, ele entrou para a lista do Patrimônio Mundial da Unesco. Agora, completa 130 anos.\n\nConte aqui: qual prédio da sua cidade já foi chamado de feio e hoje é cartão-postal?\nSalve para a próxima viagem e mande para quem é de Manaus.\n\nCritics once called this dome a parrot. The Amazon Theatre, in Manaus, turns 130 on December 31.\n\nFonte: Portal Amazônia, com dados do Patrimônio Belga no Brasil; Agência Brasil (27/07/2026); revista ArtCultura (UFU). Consultados em 30/12.\nFotos: Eduardo Amorim, Asafh Kalebe / Unsplash\n\n#manaus #teatroamazonas #amazonas #arquiteturabrasileira #patrimoniomundial",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1794264106097-4a19ee2a6dd8?ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTh8fFRlYXRybyUyMEFtYXpvbmFzfGVufDF8MHx8fDE3OTg2Njc0NjV8MA&ixlib=rb-4.1.0&rect=900,0,3200,4000",
+   "rotulo": "Manaus",
+   "titulo": "Chamaram esta<br>cúpula de papagaio",
+   "marca": false
+  },
+  {
+   "t": "texto",
+   "rotulo": "Teatro Amazonas",
+   "titulo": "<span style='font-size:112px'>“Aleijão, monstruosidade, papagaio.”</span>",
+   "texto": "Foi assim que um jornal da época descreveu a cúpula do Teatro Amazonas. As cores lembravam a bandeira da República, e os monarquistas da cidade não gostaram nada.",
+   "escuro": true
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1794264084153-5af72e4db69f?ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTd8fFRlYXRybyUyMEFtYXpvbmFzfGVufDF8MHx8fDE3OTg2Njc0NjV8MA&ixlib=rb-4.1.0&rect=3150,0,2400,3000",
+   "credito": "Foto: Eduardo Amorim / Unsplash",
+   "legenda": "São 36 mil peças vindas da Alsácia, na França. A estrutura de ferro veio da Bélgica."
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1656828118680-91d7ef124548?ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Mnx8VGVhdHJvJTIwQW1hem9uYXMlMjBNYW5hdXN8ZW58MXwxfHx8MTc5ODY2NzQ1NHww&ixlib=rb-4.1.0",
+   "texto": "O teatro abriu<br>no último dia<br>de 1896.",
+   "credito": "Foto: Asafh Kalebe / Unsplash",
+   "altura": 63,
+   "tamanho": 70,
+   "lado": "esquerda"
+  },
+  {
+   "t": "texto",
+   "rotulo": "1898",
+   "titulo": "Ela quase saiu do telhado",
+   "texto": "Dois anos depois da estreia, um ofício do governador Fileto Pires previa retirar a cúpula. O pedido ficou aberto por semanas e não foi adiante. Ela também não estava no projeto original.",
+   "foto": "https://images.unsplash.com/photo-1794264106097-4a19ee2a6dd8?ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTh8fFRlYXRybyUyMEFtYXpvbmFzfGVufDF8MHx8fDE3OTg2Njc0NjV8MA&ixlib=rb-4.1.0&rect=3050,750,2200,1530",
+   "notaFoto": "Foto: Eduardo Amorim / Unsplash",
+   "alturaFoto": 640
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1794264084153-5af72e4db69f?ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTd8fFRlYXRybyUyMEFtYXpvbmFzfGVufDF8MHx8fDE3OTg2Njc0NjV8MA&ixlib=rb-4.1.0&rect=1350,0,4331,5414",
+   "credito": "Foto: Eduardo Amorim / Unsplash",
+   "legenda": "Em julho de 2026, o teatro virou Patrimônio Mundial da Unesco, junto com o Theatro da Paz, de Belém."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1794264106097-4a19ee2a6dd8?ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MTh8fFRlYXRybyUyMEFtYXpvbmFzfGVufDF8MHx8fDE3OTg2Njc0NjV8MA&ixlib=rb-4.1.0&rect=1000,0,2000,2500",
+   "credito": "Foto: Eduardo Amorim / Unsplash",
+   "legenda": "<span style='display:block;text-align:center;font-family:Cormorant Garamond;font-variant-numeric:lining-nums;font-size:80px;line-height:1.08'>Em 31 de dezembro,<br>ele faz 130 anos.<br>Mande para quem<br>é de Manaus.</span>"
+  }
+ ],
+ "unsplash": [
+  "K4-zzjmB97M",
+  "k6ZgAKrWWz0",
+  "k_LGs7TuduQ"
+ ]
+}
