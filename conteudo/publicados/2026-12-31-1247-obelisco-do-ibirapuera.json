@@ -1,0 +1,42 @@
+{
+ "titulo": "Existe uma cripta embaixo do Obelisco do Ibirapuera",
+ "tipo": "reel",
+ "legenda": "Embaixo do Obelisco do Ibirapuera existe uma cripta.\nO monumento é um mausoléu. O espaço em forma de cruz grega guarda os restos de mais de 700 combatentes da Revolução de 1932, entre eles os jovens Martins, Miragaia, Dráusio e Camargo, que deram origem à sigla MMDC. O projeto é do escultor Galileo Emendabili. As obras começaram em 1950, houve uma inauguração parcial por volta de 1955 e a conclusão só veio em 1970.\n\nSalve para a próxima ida ao parque e mande para quem passa ali toda semana.\n\nThe Ibirapuera Obelisk in São Paulo is also a mausoleum, with a crypt for over 700 fighters of 1932.\n\nFontes: Assembleia Legislativa de São Paulo e Prefeitura de São Paulo, consultadas em 31/12.\nVídeo: MoonLight1122 / Pixabay\n\nMúsica: \"Gymnopedie No 1\", Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#ibirapuera #saopaulo #arquiteturabrasileira #historiadobrasil",
+ "roteiro": {
+  "estilo": "cinema",
+  "editoria": "Arquitetura",
+  "video": "https://cdn.pixabay.com/video/2026/02/23/336146_large.mp4",
+  "inicio": 0,
+  "foco": 0.475,
+  "credito": "Vídeo: MoonLight1122 / Pixabay",
+  "musica": "gymnopedie-no-1",
+  "cenas": [
+   {
+    "texto": "Embaixo deste *obelisco* existe uma *cripta*.",
+    "seg": 3.5
+   },
+   {
+    "rotulo": "Ibirapuera",
+    "texto": "Ela guarda *mais de 700* combatentes da\n*Revolução de 1932*.",
+    "seg": 3.5
+   },
+   {
+    "rotulo": "As medidas",
+    "texto": "São *72 metros* de altura.\nDa cripta ao topo, *81*.",
+    "seg": 3.5
+   },
+   {
+    "texto": "Mande para quem *passa ali* e nunca soube disso.",
+    "seg": 3.5
+   }
+  ]
+ },
+ "pixabay": [
+  336146
+ ],
+ "publicado": {
+  "em": "2026-12-31T15:57:04.570Z",
+  "link": "https://www.instagram.com/reel/DhnmWiqSu1g/",
+  "media_id": "17888409888630010"
+ }
+}
