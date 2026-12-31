@@ -1,0 +1,87 @@
+{
+ "titulo": "Seis dias de Carnaval, seis meses de aluguel",
+ "tipo": "carrossel",
+ "legenda": "Em Olinda, seis dias de Carnaval renderam mais que seis meses de aluguel.\nUma casa de três quartos com piscina, no Sítio Histórico, sai por R$ 4 mil ao mês. No Carnaval de 2026, foi alugada por R$ 25 mil. É o caso de um proprietário, não a média da cidade. Outro morador conta que quase todo o dinheiro volta para a casa antiga, em pintura e telhado.\n\nEm 2027, a terça de Carnaval cai em 9 de fevereiro. Salve as regras do contrato e mande para quem vai dividir a casa com você.\n\nIn Olinda, six days of Carnival earned one house more than six months of rent.\n\nFonte: Diario de Pernambuco, 01/02/2026; Iphan (Sítio Histórico); Lei 8.245/1991, arts. 48 e 49. Consulta em 31/12.\nFotos: Secret Travel Guide, Constantin Corjinovschi, José Ribamar / Unsplash\n\n#olinda #carnavaldeolinda #aluguelportemporada #mercadoimobiliario #imobiliariobrasil",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1621945956653-54642cf7b301?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8MXx8b2xpbmRhfGVufDF8MXx8fDE3OTg3NTM4ODl8MA&ixlib=rb-4.1.0&q=85",
+   "rotulo": "Olinda",
+   "titulo": "Seis dias de Carnaval,<br>seis meses de aluguel",
+   "marca": false
+  },
+  {
+   "t": "lista",
+   "rotulo": "A mesma casa",
+   "titulo": "Três quartos<br>e piscina.",
+   "itens": [
+    [
+     "R$ 4 mil.",
+     "O aluguel de um mês comum."
+    ],
+    [
+     "R$ 25 mil.",
+     "Os seis dias do Carnaval de 2026."
+    ],
+    [
+     "Seis meses.",
+     "É o tempo que o aluguel comum levaria para somar R$ 24 mil."
+    ]
+   ]
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1658045307167-202486a5321e?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NHx8b2xpbmRhfGVufDF8MXx8fDE3OTg3NTM4ODl8MA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Constantin Corjinovschi / Unsplash",
+   "legenda": "O Sítio Histórico tem 1.500 imóveis<br>em 1,2 km²."
+  },
+  {
+   "t": "texto",
+   "escuro": true,
+   "rotulo": "Para onde vai o dinheiro",
+   "titulo": "O Carnaval paga o telhado.",
+   "texto": "Altair Paixão mora há quase 30 anos na Rua da Boa Hora. Em 2026, alugou a casa por R$ 16 mil, de quinta a quinta. Quase tudo volta para ela: pintura, telhado, o que a casa antiga pedir."
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1583214534445-2b2e5e6d4670?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NXx8b2xpbmRhJTIwcGVybmFtYnVjb3xlbnwxfDF8fHwxNzk4NzUzODg5fDA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: José Ribamar / Unsplash",
+   "legenda": "Telhados de Olinda, com o Recife ao fundo."
+  },
+  {
+   "t": "lista",
+   "rotulo": "Antes de fechar",
+   "titulo": "O que a lei diz sobre temporada",
+   "itens": [
+    [
+     "Até 90 dias.",
+     "É o prazo máximo do contrato."
+    ],
+    [
+     "Pagamento adiantado.",
+     "O dono pode receber tudo de uma vez, antes da estadia."
+    ],
+    [
+     "Casa mobiliada.",
+     "O contrato precisa listar os móveis e o estado de cada um."
+    ]
+   ]
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1583214552082-dff0bb815203?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Nnx8b2xpbmRhJTIwcGVybmFtYnVjb3xlbnwxfDF8fHwxNzk4NzUzODg5fDA&ixlib=rb-4.1.0&q=85",
+   "texto": "Na Boa Hora, a procura<br>pelo próximo Carnaval<br>começa depois do São João.",
+   "credito": "Foto: José Ribamar / Unsplash",
+   "altura": 15
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "DPrvrpPijkU",
+  "IM0G4ubdtHo",
+  "XcFO0BbCuQY",
+  "nftTYsOlzrI"
+ ]
+}
