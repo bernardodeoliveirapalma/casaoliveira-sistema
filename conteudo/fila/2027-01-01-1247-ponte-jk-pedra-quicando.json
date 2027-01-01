@@ -1,0 +1,64 @@
+{
+ "titulo": "A ponte que imita uma pedra quicando",
+ "tipo": "carrossel",
+ "legenda": "Os arcos da Ponte JK imitam uma pedra quicando na água.\nFoi dessa brincadeira de beira de lago que o arquiteto Alexandre Chan tirou o desenho da ponte mais famosa de Brasília, com estrutura do engenheiro Mário Vila Verde. São três saltos de 240 metros sobre o Lago Paranoá, e cada arco cruza a pista na diagonal. Aberta em 15 de dezembro de 2002, rendeu a Chan a Medalha Gustav Lindenthal, nos Estados Unidos, em 2003.\n\nSalve para a próxima ida a Brasília e mande para quem já atravessou a JK sem saber disso.\n\nThe three arches of Brasília's JK Bridge were inspired by a stone skipping across the water.\n\nFonte: Correio Braziliense, Correio 24 Horas, NSC Total e Diário do Poder, consultados em 1/1.\nFotos: Danilo Borges, Daniel Costa / Unsplash\n\n#imobiliariobrasil #brasilia #pontejk #lagoparanoa #arquiteturabrasileira",
+ "laminas": [
+  {
+   "t": "capa",
+   "foto": "https://images.unsplash.com/photo-1615047697890-72f3c04f4cfe?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Mnx8amslMjBicmlkZ2UlMjBicmFzaWxpYXxlbnwxfDF8fHwxNzk4ODE4NjkyfDA&ixlib=rb-4.1.0&q=85",
+   "rotulo": "Arquitetura",
+   "titulo": "A ponte que imita<br>uma pedra quicando",
+   "marca": false
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1593460622437-4f00208ae4e9?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Mnx8amslMjBicmlkZ2UlMjBicmFzaWxpYXxlbnwxfDB8fHwxNzk4ODE4NjkyfDA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Daniel Costa / Unsplash",
+   "legenda": "É a Ponte JK, em Brasília.<br>Cada arco é um salto da pedra sobre o Lago Paranoá."
+  },
+  {
+   "t": "lista",
+   "rotulo": "Arquitetura",
+   "titulo": "O tamanho do salto",
+   "itens": [
+    [
+     "3 arcos de aço.",
+     "Cada um vence 240 metros."
+    ],
+    [
+     "60 metros de altura.",
+     "Algo como um prédio de 20 andares."
+    ],
+    [
+     "1.200 metros de ponta a ponta.",
+     "Seis faixas para carros e duas passarelas."
+    ],
+    [
+     "15 de dezembro de 2002.",
+     "O dia em que a ponte abriu."
+    ]
+   ]
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1594057062687-aa0ce9cccdfc?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8M3x8amslMjBicmlkZ2UlMjBicmFzaWxpYXxlbnwxfDB8fHwxNzk4ODE4NjkyfDA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Daniel Costa / Unsplash",
+   "legenda": "Vista de cima, a surpresa:<br>o arco cruza a pista na diagonal, de um lado ao outro."
+  },
+  {
+   "t": "texto",
+   "escuro": true,
+   "rotulo": "Arquitetura",
+   "titulo": "Premiada pela beleza,<br>não pelo tamanho.",
+   "texto": "Em 2003, o arquiteto Alexandre Chan recebeu nos Estados Unidos a Medalha Gustav Lindenthal, pela beleza do projeto e pela harmonia com a paisagem. Mande para quem já atravessou a JK sem saber da pedra."
+  },
+  {
+   "t": "fim"
+  }
+ ],
+ "unsplash": [
+  "kx2IOyXDgOQ",
+  "HAcGmaV1RYg",
+  "lDNcWMBEUY0"
+ ]
+}
