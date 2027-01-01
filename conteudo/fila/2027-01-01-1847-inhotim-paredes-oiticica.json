@@ -1,0 +1,73 @@
+{
+ "titulo": "O artista nunca viu estas paredes de pé",
+ "tipo": "carrossel",
+ "legenda": "O artista que criou estas paredes nunca as viu de pé.\nHélio Oiticica projetou a obra em 1977 e morreu em 1980. Deixou textos, plantas, maquetes e amostras. Foi com essas instruções que o Inhotim, em Brumadinho, ergueu as nove paredes, num quadrado de 15 por 15 metros. Dá para entrar e andar entre elas.\n\nO museu nasceu numa fazenda, abriu em 2006 e tem 140 hectares de visitação.\n\nSalve para a próxima viagem a Minas e mande para quem passaria um dia inteiro ali.\n\nThe artist designed these walls in 1977. They were only built after his death.\n\nFonte: Instituto Inhotim (acervo) e Agência Brasil, 26/04/2026. Consulta em 01/01.\nFotos: Fernando Dantas, Matheus Viana, Mario Gogh, Carolina Munemasa / Unsplash\n\n#inhotim #brumadinho #heliooiticica #minasgerais #arquiteturabrasileira",
+ "laminas": [
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1684109744437-37a077594ebf?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NHx8SW5ob3RpbSUyMG11c2V1bXxlbnwxfHx8fDE3OTg4NDAzNjV8MA&ixlib=rb-4.1.0&q=85",
+   "credito": "<span style=\"color:#111F0E;text-shadow:none;font-weight:400\">Foto: Fernando Dantas / Unsplash</span>",
+   "texto": "O artista nunca viu<br>estas paredes de pé.",
+   "altura": 17,
+   "tamanho": 76,
+   "posicao": "72% center"
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1631414836211-47ed2534aec2?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Nnx8SW5ob3RpbXxlbnwxfHx8fDE3OTg4NDAzMzZ8MA&ixlib=rb-4.1.0&q=85",
+   "credito": "<span style=\"background:rgba(17,31,14,.75);padding:5px 10px;font-weight:400\">Foto: Matheus Viana / Unsplash</span>",
+   "texto": "Hélio Oiticica<br>criou a obra em 1977.<br>Ela só foi construída<br>depois da morte dele.",
+   "altura": 30,
+   "tamanho": 50,
+   "lado": "esquerda"
+  },
+  {
+   "t": "texto",
+   "rotulo": "Inhotim, Minas Gerais",
+   "titulo": "Ele deixou as instruções.",
+   "texto": "Textos, plantas, maquetes e amostras. Com isso, o museu ergueu nove paredes num quadrado de 15 por 15 metros. As cores mudam com a luz do dia.",
+   "foto": "https://images.unsplash.com/photo-1541745532750-8d069ac3b505?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8OHx8SW5ob3RpbXxlbnwxfHx8fDE3OTg4NDAzMzZ8MA&ixlib=rb-4.1.0&q=85",
+   "notaFoto": "Foto: Mario Gogh / Unsplash",
+   "alturaFoto": 560
+  },
+  {
+   "t": "foto",
+   "foto": "https://images.unsplash.com/photo-1696799582065-7d1e75b0e1f5?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8NHx8SW5ob3RpbXxlbnwxfHx8fDE3OTg4NDAzMzZ8MA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Fernando Dantas / Unsplash",
+   "legenda": "No mesmo museu, 750 esferas de aço se espalham sobre a água.<br>É Narcissus Garden, da japonesa Yayoi Kusama."
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1684109743716-411bca8d9ca3?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8Nnx8SW5ob3RpbSUyMG11c2V1bXxlbnwxfHx8fDE3OTg4NDAzNjV8MA&ixlib=rb-4.1.0&q=85",
+   "credito": "<span style=\"background:rgba(17,31,14,.75);padding:5px 10px;font-weight:400\">Foto: Fernando Dantas / Unsplash</span>",
+   "texto": "O arquiteto chamou<br>esta galeria de prédio cego.<br>Por fora, ela não conta<br>o que há dentro.",
+   "altura": 77,
+   "tamanho": 52,
+   "posicao": "52% center"
+  },
+  {
+   "t": "texto",
+   "escuro": true,
+   "rotulo": "Brumadinho",
+   "titulo": "Antes do museu,<br>era uma fazenda.",
+   "texto": "O Inhotim abriu em 2006 e hoje tem 140 hectares de visitação. A galeria de concreto, de Adriana Varejão, ocupa o terreno de um antigo galpão de manutenção da fazenda."
+  },
+  {
+   "t": "frase",
+   "foto": "https://images.unsplash.com/photo-1567133246472-d74fa2df3d11?crop=entropy&cs=srgb&fm=jpg&ixid=M3wxMTQzOTkzfDB8MXxzZWFyY2h8M3x8SW5ob3RpbXxlbnwxfHx8fDE3OTg4NDAzMzZ8MA&ixlib=rb-4.1.0&q=85",
+   "credito": "Foto: Carolina Munemasa / Unsplash",
+   "texto": "Mande para quem<br>passaria um dia<br>inteiro aqui.",
+   "altura": 80,
+   "tamanho": 60,
+   "assinatura": true
+  }
+ ],
+ "unsplash": [
+  "kMLrGxU-KlY",
+  "r0mGYQIozy0",
+  "NdZcWcmIvks",
+  "LOeCVDaIPaU",
+  "xJ_oSqFTcBE",
+  "cLcwPN-amSE"
+ ]
+}
