@@ -1,0 +1,43 @@
+{
+ "titulo": "O Leblon já foi um quilombo",
+ "tipo": "reel",
+ "legenda": "O bairro mais caro do Brasil já foi um quilombo.\nNos anos 1880, o Leblon era uma área isolada, de chácaras. Uma delas pertencia ao português José de Seixas Magalhães, fabricante de malas. Ali ele abrigava pessoas que fugiam da escravidão e, com elas, cultivava camélias. A flor virou o código secreto dos abolicionistas, usada na lapela e plantada nos jardins. As camélias do Leblon chegavam até o palácio da princesa Isabel.\n\nHoje, o m² no bairro custa em média R$ 28.985. Em agosto, era o maior valor entre os bairros pesquisados no país.\n\nSalve esta história e mande para quem ama o Rio.\n\nIn the 1880s, Leblon, now Brazil's most expensive neighbourhood, sheltered people escaping slavery. They grew camellias there, the secret symbol of the abolitionists.\n\nFonte: revista Topoi (UFRJ), sobre o livro \"As camélias do Leblon\", de Eduardo Silva; Outras Palavras; índice FipeZap, via Forbes Brasil (18/09 e dezembro de 2026). Consultados em 2/1.\nVídeo: MoonLight1122 / Pixabay\n\nMúsica: \"Bossa Antigua\", Kevin MacLeod (incompetech.com), CC BY 4.0\n\n#imobiliariobrasil #leblon #riodejaneiro #historiadobrasil #mercadoimobiliario",
+ "roteiro": {
+  "estilo": "cinema",
+  "editoria": "Lugares",
+  "video": "https://cdn.pixabay.com/video/2026/02/23/336132_large.mp4",
+  "inicio": 8,
+  "foco": 0.35,
+  "credito": "Vídeo: MoonLight1122 / Pixabay",
+  "musica": "bossa-antigua",
+  "cenas": [
+   {
+    "texto": "O bairro *mais caro do Brasil* já foi um *quilombo*.",
+    "seg": 3.5
+   },
+   {
+    "rotulo": "Leblon, anos 1880",
+    "texto": "Uma chácara abrigava quem *fugia da escravidão*.",
+    "seg": 3.8
+   },
+   {
+    "rotulo": "O código secreto",
+    "texto": "Ali cresciam *camélias*, a flor dos abolicionistas.",
+    "seg": 3.8
+   },
+   {
+    "rotulo": "Hoje",
+    "texto": "O m² custa quase *R$ 29 mil*. Mande a quem *ama o Rio*.",
+    "seg": 4
+   }
+  ]
+ },
+ "pixabay": [
+  336132
+ ],
+ "publicado": {
+  "em": "2027-01-02T15:57:15.642Z",
+  "link": "https://www.instagram.com/reel/DhswAhio3fx/",
+  "media_id": "18109657202346605"
+ }
+}
